@@ -369,8 +369,9 @@
   }
   function renderPortal() {
     renderSectionBar();
+    const cp = $("#charterPortal"); if (cp) cp.hidden = false;
     if (S.openId != null) {
-      if (articleById(S.openId)) { renderDetail(S.openId); return; }
+      if (articleById(S.openId)) { if (cp) cp.hidden = true; renderDetail(S.openId); return; }
       S.openId = null;
     }
     $("#portalIndex").hidden = false;
