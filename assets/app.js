@@ -355,12 +355,56 @@
   $$(".bottom-nav button").forEach(b => b.addEventListener("click", () => switchMod(b.dataset.mod)));
 
   /* ── ① 독자 포털 ─────────────────────────────── */
+  const TV_SECTION = "아름다운학교TV";
+  const TV_PROGRAMS = Object.freeze([
+    { id: "SJDyRKmTyXE", group: "학교의 변화", title: "우리가 학교를 바꾼 날", blurb: "제27회 아름다운학교대상. 학교를 바꿔 온 학생과 교사의 실천을 만납니다." },
+    { id: "VFUed4-oKFk", group: "학교의 변화", title: "도안초등학교 I-SAC 교육과정", blurb: "수상학교 교육과정을 소개하는 현장 영상입니다." },
+    { id: "QrQ6gTXoqMM", group: "학교의 변화", title: "부산개성중학교 이야기", blurb: "제27회 아름다운학교대상 수상학교의 이야기를 만나봅니다." },
+    { id: "Odhhu2yzmYw", group: "지속가능한 내일", title: "오늘을 바꾸는 손", blurb: "제5회 대한민국 ESG경영대상의 실천을 소개하는 영상입니다." },
+    { id: "KMrs03ef6kE", group: "지속가능한 내일", title: "고려대학교의 지속가능경영", blurb: "고려대학교의 지속가능경영 실천을 담은 소개 영상입니다." },
+    { id: "lJUaL_gXTn8", channel: "시민의빛TV", group: "지속가능한 내일", title: "AI, 학교 에너지 전문가가 되다", blurb: "학교 시설 담당자가 AI로 에너지 사용을 살피고 절감 방안을 기획하는 교육을 소개합니다." },
+    { id: "CT475StNFX4", group: "AI와 배움", title: "점수에 증거를 더하다", blurb: "학습이력관리 2급 공개 강의. 점수만으로 드러나지 않는 배움의 증거를 살펴봅니다." }
+  ]);
+  let tvSelected = 0;
+
+  function renderTV(play = false) {
+    const item = TV_PROGRAMS[tvSelected];
+    $("#portalClips").innerHTML = "";
+    const mast = $("#portalLead");
+    mast.innerHTML = `
+      <section class="tv-station" aria-labelledby="tvHeading">
+        <div class="tv-station-head"><span>아름다운학교운동본부 · 영상 편성</span><h2 id="tvHeading">아름다운학교TV</h2>
+        <p>좋은 학교의 변화를 발견하고, 지속가능한 실천과 AI 시대의 배움을 나눕니다.</p></div>
+        <div class="tv-layout">
+          <article class="tv-screen">
+            <div class="tv-video">${play ?
+              '<iframe src="https://www.youtube-nocookie.com/embed/' + item.id + '?autoplay=1" title="' + esc(item.title) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>' :
+              '<button class="tv-start" type="button" aria-label="' + esc(item.title) + ' 재생"><img src="https://i.ytimg.com/vi/' + item.id + '/hqdefault.jpg" alt="" width="480" height="360"><span aria-hidden="true">▶</span></button>'}</div>
+            <div class="tv-caption"><span class="tv-group">${esc(item.group)}</span>
+            <h3>${esc(item.title)}</h3><p>${esc(item.blurb)}</p>
+            <small>영상 출처: ${esc(item.channel || "아름다운학교운동본부")} · YouTube 플레이어</small>
+            <a href="https://www.youtube.com/watch?v=${item.id}" target="_blank" rel="noopener noreferrer">YouTube 원본 보기 ↗</a></div>
+          </article>
+          <aside class="tv-schedule" aria-label="편성표"><h3>편성표</h3>
+            <ol>${TV_PROGRAMS.map((v, index) => `<li><button type="button" data-tv-program="${index}" aria-pressed="${index === tvSelected}"><span>${String(index + 1).padStart(2, "0")}</span><span><small>${esc(v.group)}</small><strong>${esc(v.title)}</strong></span></button></li>`).join("")}</ol>
+          </aside>
+        </div>
+      </section>`;
+    const b = mast.querySelector(".tv-start");
+    if (b) b.addEventListener("click", () => { renderTV(true); mast.querySelector("iframe").focus(); });
+    mast.querySelectorAll("[data-tv-program]").forEach(el => el.addEventListener("click", () => {
+      tvSelected = Number(el.dataset.tvProgram);
+      renderTV();
+      mast.querySelector('[data-tv-program="' + tvSelected + '"]').focus();
+    }));
+  }
+
   function renderSectionBar() {
     const sections = DATA.sections || ["전체"];
-    const countOf = (s) => s === "전체" ? DATA.articles.length : DATA.articles.filter(a => a.section === s).length;
+    const countOf = (s) => s === TV_SECTION ? TV_PROGRAMS.length : s === "전체" ? DATA.articles.length : DATA.articles.filter(a => a.section === s).length;
     $("#sectionBar").innerHTML = sections.map(s =>
       `<button class="secbtn" type="button" data-sec="${esc(s)}" aria-pressed="${s === S.section}">${esc(s)}<small>${countOf(s)}</small></button>`).join("");
-    $$("#sectionBar .secbtn").forEach(b => b.addEventListener("click", () => { S.section = b.dataset.sec; S.openId = null; renderPortal(); }));
+    $$("#sectionBar .secbtn").forEach(b => b.addEventListener("click", () => { S.section = b.dataset.sec; S.openId = null; if (history.replaceState) history.replaceState(null, "", S.section === TV_SECTION ? "#tv" : location.pathname + location.search); renderPortal(); }));
   }
   function openArticle(id) {
     S.openId = Number(id); S.detail = { summary: true, marks: false, tv: true, badge: true };
@@ -376,6 +420,7 @@
     }
     $("#portalIndex").hidden = false;
     $("#articleDetail").hidden = true;
+    if (S.section === TV_SECTION) { if (cp) cp.hidden = true; renderTV(); return; }
     const list = (DATA.articles || []).filter(a => S.section === "전체" || a.section === S.section);
     if (!list.length) {
       $("#portalLead").innerHTML = "";
@@ -1171,6 +1216,7 @@
   rebuildData();
   updateStats();
   renderCharters();
+  if (location.hash === "#tv") S.section = TV_SECTION;
   switchMod("portal");
   window.BnewsApp = { state: S, data: DATA, persist: PERSIST };
 })();

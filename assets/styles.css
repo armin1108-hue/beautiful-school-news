@@ -624,3 +624,29 @@ footer .foot-links a{color:var(--ink-2)}
   .phil-grid,.charter.compact .phil-grid{grid-template-columns:1fr 1fr}
   .snap-top .scorebar{margin-left:0;width:100%}
 }
+
+/* 아름다운학교TV: 뉴스 목록과 독립된 주문형 편성 화면 */
+.tv-station{margin:1rem 0 2rem}
+.tv-station-head{border-top:3px solid var(--rule-strong);padding:1.35rem 0 1rem}
+.tv-station-head span,.tv-group{font-size:.8rem;font-weight:700;letter-spacing:.04em;color:var(--green)}
+.tv-station-head h2{font:800 clamp(2rem,5vw,3.5rem)/1.1 var(--serif);margin:.22em 0}
+.tv-station-head p,.tv-caption p{margin:.25rem 0 .7rem;color:var(--ink-2)}
+.tv-layout{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);gap:1rem}
+.tv-screen,.tv-schedule{min-width:0;background:var(--card);border:1px solid var(--rule)}
+.tv-video{aspect-ratio:16 / 9;background:#171512}
+.tv-video iframe,.tv-start{display:block;width:100%;height:100%;border:0}
+.tv-start{position:relative;cursor:pointer;padding:0;background:#171512}
+.tv-start img{width:100%;height:100%;display:block;object-fit:cover}
+.tv-start span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#171512e8;color:white;padding:.55em .9em;border-radius:4px;font-size:1.5rem}
+.tv-caption,.tv-schedule{padding:1rem}
+.tv-caption h3,.tv-schedule h3{font-family:var(--serif);margin:.15rem 0 .5rem}
+.tv-caption small,.tv-caption a{display:block}
+.tv-caption small{color:var(--ink-3);margin-bottom:.35rem}
+.tv-schedule ol{list-style:none;margin:0;padding:0}
+.tv-schedule li+li{border-top:1px solid var(--rule)}
+.tv-schedule button{width:100%;text-align:left;display:grid;grid-template-columns:auto minmax(0,1fr);gap:.65rem;align-items:center;background:transparent;color:var(--ink);border:0;padding:.7rem .45rem;cursor:pointer;font:inherit}
+.tv-schedule button[aria-pressed=true]{box-shadow:inset 3px 0 var(--green);background:var(--wash)}
+.tv-schedule button small,.tv-schedule button strong{display:block}
+.tv-schedule button small{color:var(--green)}
+.tv-start:focus-visible,.tv-schedule button:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+@media(max-width:730px){.tv-layout{grid-template-columns:1fr}}
