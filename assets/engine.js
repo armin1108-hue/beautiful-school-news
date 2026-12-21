@@ -463,7 +463,7 @@
     return trim(s, 46);
   }
   function headlineNumber(sentences) {
-    const spansOf = (s) => numSnippets(s, 5, true).filter(x => !/^제\s*\d+\s*회/.test(x));
+    const spansOf = (s) => numSnippets(s, 5, true).filter(x => !/^제\s*\d+\s*회/.test(x) && !/^제\s*\d+\s*부/.test(x));
     if (!sentences.length) return "";
     let best = sentences[0], bestScore = -1;
     for (const s of sentences) {
@@ -478,10 +478,11 @@
       if (spans.length === 1) t = spans[0] + (action ? " " + action : "");
       else {
         t = spans.slice(0, 2).join("·");
-        if (spans.length >= 3) t += "… " + spans[2];
+        const extra = spans.slice(2).filter(x => !/^제\s*\d+\s*부/.test(x));
+        if (extra.length) t += "… " + extra[0];
         if (action) t += " " + action;
       }
-      return trim(t.replace(/\s+/g, " ").trim(), 46);
+      return trim(t.replace(/\s+/g, " ").replace(/…\s*$/, "").trim(), 46);
     }
     let clause = best.split(/(?<=[다요.])\s+|,\s*/)[0].trim().replace(/\.$/, "");
     return trim(clause, 46);
