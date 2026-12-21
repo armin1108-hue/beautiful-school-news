@@ -1,0 +1,229 @@
+{
+ "site": "세듀넷",
+ "site_url": "https://sedunet-education.vercel.app",
+ "title": "세듀넷 뉴스·공지",
+ "description": "세듀넷의 공지, 보도·뉴스, 인증·표준, 행사 소식을 실제 날짜와 함께 안내합니다.",
+ "page_url": "https://sedunet-education.vercel.app/education/news",
+ "language": "ko",
+ "updated": "2026-12-22T05:45:00+09:00",
+ "count": 8,
+ "categories": [
+  "공지",
+  "보도·뉴스",
+  "인증·표준",
+  "행사"
+ ],
+ "items": [
+  {
+   "id": "news-2026-12-18-openbadges-3-0",
+   "date": "2026-12-18",
+   "category": "인증·표준",
+   "title": "세듀넷, 1EdTech Open Badges 3.0 국제표준 인증 사전 준비 착수",
+   "summary": "1EdTech 디지털 자격증명·배지 연합 회원 자격과 Test Suite 요건을 정리하고, 인증 사전준비 가이드·배지 자격증명 샘플 JSON·서명(signer) 템플릿 3종을 마련했습니다. 인증은 아직 취득 전입니다.",
+   "body": "세듀넷이 2026년 12월 18일 1EdTech Open Badges 3.0 국제표준 인증을 위한 사전 준비에 들어갔습니다. 인증 사전준비 가이드, 배지 자격증명(credential) 샘플 JSON, 서명(signer) 템플릿 3종을 산출물로 마련했습니다.\n\n1EdTech 인증은 Digital Credentials and Badges Alliance 회원(Alliance 이상, 교육기관은 Affiliate) 자격과 회원 기관이 지정한 대표자의 Conformance Test Suite 수행이 요건입니다. 별도 심사비 없이 연회비에 포함된다는 안내를 확인했으며, 2026년 공개표 기준으로 기술 공급사 Alliance 연 573~2,292유로, 교육기관 Affiliate 연 1,500유로 수준입니다. 실제 견적은 가입 명의와 매출 구간에 따라 달라질 수 있고, 확정 견적은 아직 받지 않았습니다.\n\n가입 명의 법인(에듀블록플랫폼㈜·한국교육연구소·아름다운학교운동본부), 회원 등급, 제품명 SeduNet, 고정 도메인, 지정 대표자는 아직 정해지지 않았습니다. 인증 취득 전이며, 현재 세듀넷 배지는 자체 원장(Supabase)에 발급 기록을 남기는 방식으로 운영됩니다.",
+   "url": "https://sedunet-education.vercel.app/education/news#news-2026-12-18-openbadges-3-0",
+   "links": [
+    {
+     "label": "디지털 배지 서비스",
+     "url": "https://sedunet-education.vercel.app/education/school-badges"
+    },
+    {
+     "label": "배지 운영·발급 안내",
+     "url": "https://sedunet-education.vercel.app/education/issuance-guide"
+    }
+   ],
+   "tags": [
+    "세듀넷",
+    "Open Badges 3.0",
+    "1EdTech",
+    "디지털 배지",
+    "인증",
+    "표준"
+   ]
+  },
+  {
+   "id": "news-2026-12-18-badge-recipient-email-verification",
+   "date": "2026-12-18",
+   "category": "공지",
+   "title": "배지를 받으려면 이메일 인증 회원이어야 합니다 — 수령 전 가입·인증 안내",
+   "summary": "세듀넷 자체 배지는 이메일 인증을 마친 기존 회원에게만 발급됩니다. 수신자 계정이 없으면 발급이 진행되지 않으므로, 먼저 회원가입과 이메일 인증을 마쳐야 합니다.",
+   "body": "세듀넷 자체 배지 발급은 수신자가 이메일 인증을 마친 기존 회원일 때만 진행됩니다. 수신자 계정이 없으면 발급 요청은 \"수신자가 인증된 기존 계정이어야 한다\"는 안내와 함께 중단되며, 발급 관리자가 대신 계정을 만들 수는 없습니다.\n\n배지를 받을 분은 먼저 회원가입과 이메일 인증을 마쳐야 합니다. 로그인·마이페이지에서 네이버·카카오·구글 간편로그인으로 가입하거나, 아름다운학교(school1004.net)·한국교육연구소(keri21.kr) 회원가입으로 세듀넷 계정을 만들 수 있습니다.\n\n과정 수료 배지는 발급 관리자가 과정·기준과 수신자 명단을 확인한 뒤 명시적으로 승인해 순차 발급합니다. 발급 시 수신자에게 자동 안내 메일은 가지 않으므로, 받은 배지는 마이페이지의 내 배지에서 직접 확인하고 본인이 선택한 배지만 공개 확인번호를 만들어 공유할 수 있습니다.",
+   "url": "https://sedunet-education.vercel.app/education/news#news-2026-12-18-badge-recipient-email-verification",
+   "links": [
+    {
+     "label": "로그인·마이페이지",
+     "url": "https://sedunet-education.vercel.app/education/member"
+    },
+    {
+     "label": "배지 운영·발급 안내",
+     "url": "https://sedunet-education.vercel.app/education/issuance-guide"
+    },
+    {
+     "label": "배지 확인번호 조회",
+     "url": "https://sedunet-education.vercel.app/education/verify-badge"
+    }
+   ],
+   "tags": [
+    "세듀넷",
+    "디지털 배지",
+    "회원가입",
+    "이메일 인증",
+    "공지"
+   ]
+  },
+  {
+   "id": "news-2026-12-17-awards-ceremony",
+   "date": "2026-12-17",
+   "category": "행사",
+   "title": "제27회 아름다운학교대상·제5회 대한민국 ESG경영대상 공동 시상식 개최",
+   "summary": "12월 17일 14:00~16:00 고려대학교 백주년기념삼성관 지하 1층 국제원격회의실(B1)에서 열렸습니다. 11월 25일 최종 발표에 따라 아름다운학교대상 28개교와 ESG경영대상 12개 기관, 모두 40곳을 시상했습니다.",
+   "body": "아름다운학교운동본부 주최·주관으로 2026년 12월 17일(목) 14:00~16:00(등록 13:30) 고려대학교 백주년기념삼성관 지하 1층 국제원격회의실(B1)에서 제27회 아름다운학교대상·제5회 대한민국 ESG경영대상 공동 시상식이 열렸습니다.\n\n2026년 11월 25일 최종 심사 결과에 따라 아름다운학교대상 28개교와 대한민국 ESG경영대상 12개 기관, 모두 40곳이 수상했습니다. 아름다운학교대상에는 교육부장관상 3개교(도안초·부산개성중·청원여고), 기후에너지환경부장관상 1개교(양도중) 등이 선정됐고, ESG경영대상에는 기후에너지환경부장관상에 고려대학교가 선정됐습니다.\n\n리플렛에 안내된 식순은 14:10 환영사(이인규 대표), 1부 대한민국 ESG경영대상 시상, 2부 아름다운학교대상 시상, 15:40 공헌 디지털 배지 안내, 15:45 전체 기념촬영, 16:00 종료 순으로 편성됐습니다. 운동본부 소개 영상에 따르면 역대 누적 수상은 아름다운학교대상 572건, 대한민국 ESG경영대상 64건, 합계 636건입니다.\n\n수상 학교·기관의 배지는 세듀넷 수상기관 배지 페이지에서 기관명으로 찾아 활용할 수 있습니다.",
+   "url": "https://sedunet-education.vercel.app/education/news#news-2026-12-17-awards-ceremony",
+   "links": [
+    {
+     "label": "수상기관 배지 찾기",
+     "url": "https://sedunet-education.vercel.app/education/award-badges"
+    },
+    {
+     "label": "아름다운학교운동본부",
+     "url": "https://www.school1004.net"
+    }
+   ],
+   "tags": [
+    "아름다운학교대상",
+    "ESG경영대상",
+    "시상식",
+    "디지털 배지",
+    "아름다운학교운동본부"
+   ]
+  },
+  {
+   "id": "news-2026-12-15-badge-issuance-fee-1000",
+   "date": "2026-12-15",
+   "category": "공지",
+   "title": "디지털 배지 발급비, 부가세 포함 건당 1,000원으로 확정",
+   "summary": "기관당 최초 10건 무료는 1회로 유지하며 월·연 갱신하지 않습니다. 2026년 12월 11일에 안내한 건당 330원 기준을 대체합니다.",
+   "body": "세듀넷 디지털 배지 발급비가 2026년 12월 15일 부가세 포함 건당 1,000원(공급가 909원 + 부가세 91원)으로 확정됐습니다. 2026년 12월 11일 기준 건당 330원 안내를 대체합니다.\n\n기관당 최초 10건 무료는 1회 무료로 유지하며 월·연 단위로 갱신하지 않습니다. 처음으로 500건을 발급하는 기관은 10건 무료, 490건 유료로 490,000원이 됩니다. 무료 수량을 모두 사용한 기관은 500건에 500,000원입니다.\n\n발급비는 플랫폼·교육 이용료와 별도이며, 계약에 포함된 발급비는 중복 청구하지 않습니다. 안내되는 금액은 예상 비용 계산이며, 실제 결제와 배지 발급은 기관 승인 절차를 따릅니다.",
+   "url": "https://sedunet-education.vercel.app/education/news#news-2026-12-15-badge-issuance-fee-1000",
+   "links": [
+    {
+     "label": "배지 발급 요금 안내",
+     "url": "https://sedunet-education.vercel.app/education/badge-pricing#issuance-fee"
+    }
+   ],
+   "tags": [
+    "세듀넷",
+    "디지털 배지",
+    "발급비",
+    "요금",
+    "공지"
+   ]
+  },
+  {
+   "id": "news-2026-12-15-community-open",
+   "date": "2026-12-15",
+   "category": "보도·뉴스",
+   "title": "회원 커뮤니티 '함께 나누는 배움' 문 열어 — 질문과 도움·수업 나눔·배움 이야기",
+   "summary": "수업의 고민과 배움의 경험을 나누는 세듀넷 회원 커뮤니티가 12월 15일 운영 환경에 활성화됐습니다. 이메일 인증을 마친 아름다운학교 회원이 글과 댓글·공감으로 참여합니다.",
+   "body": "세듀넷이 회원 커뮤니티 '함께 나누는 배움'을 열었습니다. 질문과 도움, 수업 나눔, 배움 이야기의 3개 게시판으로 운영됩니다.\n\n이메일 인증을 마친 아름다운학교(Supabase) 회원이 글·댓글·공감으로 참여할 수 있습니다. 한국교육연구소 쿠키 계정의 프로필·커뮤니티 연동은 별도 지원 범위입니다.\n\n게시판은 실제 저장된 수치만 표시하며 처음에는 빈 게시판으로 시작합니다. 작성자에게는 표시 이름과 프로필 사진만 보이고 이메일 주소는 표시하지 않습니다. 하루 글 10개·댓글 100개 등 참여 한도를 두고, 신고와 운영자 조회 기능을 함께 제공합니다.",
+   "url": "https://sedunet-education.vercel.app/education/news#news-2026-12-15-community-open",
+   "links": [
+    {
+     "label": "회원 커뮤니티",
+     "url": "https://sedunet-education.vercel.app/education/community"
+    },
+    {
+     "label": "로그인",
+     "url": "https://sedunet-education.vercel.app/education/member"
+    }
+   ],
+   "tags": [
+    "세듀넷",
+    "커뮤니티",
+    "회원",
+    "수업 나눔"
+   ]
+  },
+  {
+   "id": "news-2026-12-14-badge-guidance-learning-record",
+   "date": "2026-12-14",
+   "category": "보도·뉴스",
+   "title": "배지 안내에 '활동 하나 → 학습기록 → 포트폴리오' 흐름 설명 추가",
+   "summary": "배지 소개 페이지에 활동을 학습기록과 포트폴리오로 잇는 설명을 보강했습니다. 본인 작성 기록은 미검토 상태이고, 새 배지 발급은 별도 검토를 거칩니다.",
+   "body": "세듀넷 배지 안내 페이지에 '활동 하나 → 학습기록 → 선택한 기록·받은 배지를 포트폴리오로 → 새 배지는 별도 검토' 구도를 설명하는 내용을 더했습니다. NotebookLM 공유 자료 「기록이 나의 증명이 되는 법」의 공개 소개를 참고해 세듀넷의 실제 기능만으로 독자적으로 구성했습니다.\n\n탄소중립, AI 출처 확인, 진로 경로 비교의 세 가지 예시를 펼쳐 볼 수 있습니다. 학습자 진입은 내 학습공간으로 연결되며, 이미 받은 배지를 포트폴리오에 함께 담아도 발급기관이 포트폴리오 전체를 인증한 것은 아닙니다.\n\n본인 작성 학습기록은 미검토 상태이며, 포트폴리오는 본인이 선택한 자료입니다. 새 배지 발급은 운영 과정의 기준·근거·담당자 승인 절차를 따릅니다.",
+   "url": "https://sedunet-education.vercel.app/education/news#news-2026-12-14-badge-guidance-learning-record",
+   "links": [
+    {
+     "label": "디지털 배지 안내",
+     "url": "https://sedunet-education.vercel.app/education/badges"
+    },
+    {
+     "label": "내 학습공간",
+     "url": "https://sedunet-education.vercel.app/education/learning-workspace"
+    },
+    {
+     "label": "배지 운영·발급 안내",
+     "url": "https://sedunet-education.vercel.app/education/issuance-guide"
+    }
+   ],
+   "tags": [
+    "세듀넷",
+    "디지털 배지",
+    "학습기록",
+    "포트폴리오"
+   ]
+  },
+  {
+   "id": "news-2026-12-07-award-badge-lookup",
+   "date": "2026-12-07",
+   "category": "보도·뉴스",
+   "title": "수상기관 배지 검색 공개 — 공식 최종 명단 기준 39곳 등록",
+   "summary": "11월 25일 공식 최종 발표문을 기준으로 수상 학교·기관의 배지를 기관명으로 찾고 확인 링크를 활용할 수 있게 했습니다. 12월 7일 대조 기준으로 아름다운학교대상 28개교와 ESG경영대상 11개 기관, 39곳의 배지가 등록됐습니다.",
+   "body": "2026년 11월 25일 공식 최종 발표문에 기재된 선정 내역을 기준으로 수상기관 배지 검색과 확인 링크를 세듀넷에 공개했습니다. 대조일은 2026년 12월 7일입니다.\n\n배지가 등록된 곳은 아름다운학교대상 28개교와 대한민국 ESG경영대상 11개 기관, 모두 39곳입니다. 아름다운학교대상과 ESG경영대상의 공식 최종 발표는 ESG경영대상 12개 기관을 포함한 40곳이며, 39곳은 12월 7일 대조 시점에 세듀넷에 배지가 등록된 수입니다.\n\n도안초등학교·강원명진학교·고려대학교·서민금융진흥원 4곳은 기관별 사례형 그래픽 배지를, 나머지 35곳은 공통형 배지를 제공합니다. 사례형 그래픽은 공개 활동을 표현한 창작 일러스트로 실제 인물·시설 사진이나 심사 공적 전체를 의미하지 않습니다.\n\n배지 PNG와 SVG 파일은 기관 홈페이지·소식지에 활용할 수 있고, 홈페이지 게시 코드를 복사하면 배지를 눌러 수상 내역과 공식 발표를 확인할 수 있습니다. 공식 상격은 발표문을 따릅니다.",
+   "url": "https://sedunet-education.vercel.app/education/news#news-2026-12-07-award-badge-lookup",
+   "links": [
+    {
+     "label": "수상기관 배지 찾기",
+     "url": "https://sedunet-education.vercel.app/education/award-badges"
+    },
+    {
+     "label": "아름다운학교대상 공식 최종 발표",
+     "url": "https://www.school1004.net/notice.html?post=16"
+    },
+    {
+     "label": "ESG경영대상 공식 최종 발표",
+     "url": "https://www.school1004.net/notice.html?post=15"
+    }
+   ],
+   "tags": [
+    "세듀넷",
+    "수상기관 배지",
+    "아름다운학교대상",
+    "ESG경영대상",
+    "디지털 배지"
+   ]
+  },
+  {
+   "id": "news-2026-11-11-climate-energy-seminar",
+   "date": "2026-11-11",
+   "category": "행사",
+   "title": "기후·에너지 협력 현장 투어·세미나 — 참여 인증 디지털 배지 선착순 100명 한정",
+   "summary": "11월 11일 13:30~17:00 향린교회 1층 세미나실에서 열린 세미나입니다. 참가신청 선착순 100명 중 실제 참석이 확인된 분에게 참여 인증 디지털 배지를 발급합니다.",
+   "body": "2026년 11월 11일(수) 13:30~17:00 서울 종로구 향린교회 1층 세미나실에서 '낭만에서 현실로, 한반도 탄소중립 협력 사업'을 주제로 기후·에너지 협력 현장 투어·세미나가 열렸습니다. (재)한반도평화번영시민재단·(사)지역경제녹색얼라이언스가 공동주최하고 아름다운학교운동본부가 후원했습니다.\n\n1부 향린교회 제로에너지 시설 투어, 2부 남북 기후·에너지 협력 세미나, 3부 기후테크 쇼케이스가 진행됐습니다.\n\n참가신청 선착순 100명 중 실제 참석이 확인된 분에게는 행사 종료 후 담당자 승인을 거쳐 아름다운학교운동본부 명의의 무료 참여 인증 디지털 배지가 발급됩니다. 참여 인증은 행사 참석 사실의 기록이며 전문자격·연수학점·법정교육 인정을 의미하지 않습니다. 세미나 참가비는 무료이며 사전 참가신청이 필요했습니다.",
+   "url": "https://sedunet-education.vercel.app/education/news#news-2026-11-11-climate-energy-seminar",
+   "links": [
+    {
+     "label": "세미나 안내 페이지",
+     "url": "https://sedunet-education.vercel.app/events/climate-energy-20261111"
+    }
+   ],
+   "tags": [
+    "세듀넷",
+    "행사",
+    "탄소중립",
+    "기후·에너지",
+    "디지털 배지"
+   ]
+  }
+ ]
+}

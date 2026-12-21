@@ -35,6 +35,14 @@ for key, items in raw.items():
         y=dict(x); y['fit']=sc; y['section']=r['section']; y['matches']=r['matches']; y['topValue']=r['topValue']; y['values']=r['values']
         selected.append(y)
     print(f'{key:16s} cand={len(cand):3d} took={len(take):2d} scores={[c[0] for c in take]}')
+# 세듀넷: 라이브 뉴스·공지 피드(/news.json)의 날짜 있는 게시물
+try:
+    from update_sedunet_snapshot import fetch_sedunet_items
+    sed_items = fetch_sedunet_items(ctx)
+    selected.extend(sed_items)
+    print(f'{"sedunet":16s} live feed took={len(sed_items):2d} scores={[x["fit"] for x in sed_items]}')
+except Exception as e:
+    print('sedunet live feed skipped:', e)
 print('TOTAL snapshot', len(selected))
 EN_SRC={'unesco','unicef','oecd_edu','1edtech','un_news_climate','un_news_edu'}
 for x in selected:

@@ -31,7 +31,7 @@
 | 01 | **독자 포털** | 7개 면(**전체 · 아름다운학교대상 · ESG·지속가능 · AI·에듀테크 · 지역·현장학교 · 정책·교육청 · 아름다운학교TV**), **시드 기사 73건**(제27회 아름다운학교대상·제5회 대한민국 ESG경영대상 보도자료 41건 + 2026-12-22 수집 실제 배포 뉴스 32건, 대표 사진 15장), 기사별 **운동본부 철학 연계 태그(5대 가치)**, AI 3줄 요약, 노란 형광펜, **아름다운학교TV 유튜브 임베드**, 「이 기자 응원하기」(기자 85% 정산), **Open Badges 3.0 JSON** |
 | 02 | **AI 지식검색** | 아름다운학교신문 자사 기사 73건 원문만 검색·종합 — 한국어 토크나이징 + BM25 + 핵심 문장 추출(RAG), 인용번호 `[1]`·출처 카드·일치도, 근거가 없으면 답하지 않음(환각 0%) |
 | 03 | **AI 뉴스룸 CMS + Google AI Studio** | 4단계 직무(수습→전임→전문→편집데스크), 메모 → 제목 3종·본문·형광펜·3줄 요약·60초 대본·설명란·영문 요약·OB 3.0 배지 2종·교차검증·ESG 지표·팩트체크 7항목 + **운동본부 철학 적합도(5대 가치)** → 즉시 발행. Gemini 프롬프트에 **5대 핵심 가치·보도헌장 원칙** 포함. NotebookLM 다중 제작 도우미(인포그래픽·CSV·PPT·만화) |
-| 04 | **교육·정책·환경·AI·글로벌 자동 수집** | **취재원 30종(국내외)** — 대한민국 정책브리핑, 교육부, 9개 시·도교육청(서울·경기·인천·부산·경남·경북·충남·전북·제주), KEDI, KERIS, 국가교육위원회, 한국교육연구소, 기후에너지환경부, 산림청, 국립공원공단, 기상청, 유네스코한국위원회, 과학기술정보통신부, NIPA, 1EdTech, 세듀넷, UN News(기후·교육), UNESCO, UNEP, UNICEF, OECD Education. **2026-12-22 수집 실제 배포 뉴스 스냅샷 156건**. **취재원 카테고리·기관별 필터** + 뉴스별 **운동본부 철학 적합도 점수·매칭 가치** 표시. 5대 가치 적합도 30점 필터 → 「아름다운학교신문 시각」(철학 관점 해설) → 데스크 검수 대기/자동 업로드 |
+| 04 | **교육·정책·환경·AI·글로벌 자동 수집** | **취재원 30종(국내외)** — 대한민국 정책브리핑, 교육부, 9개 시·도교육청(서울·경기·인천·부산·경남·경북·충남·전북·제주), KEDI, KERIS, 국가교육위원회, 한국교육연구소, 기후에너지환경부, 산림청, 국립공원공단, 기상청, 유네스코한국위원회, 과학기술정보통신부, NIPA, 1EdTech, 세듀넷, UN News(기후·교육), UNESCO, UNEP, UNICEF, OECD Education. **2026-12-22 수집 실제 배포 뉴스 스냅샷 164건**(세듀넷 뉴스·공지 8건 포함). **취재원 카테고리·기관별 필터** + 뉴스별 **운동본부 철학 적합도 점수·매칭 가치** 표시. 5대 가치 적합도 30점 필터 → 「아름다운학교신문 시각」(철학 관점 해설) → 데스크 검수 대기/자동 업로드 |
 | 05 | **학교·기관·기자 수익공유 허브** | 6대 프로그램, A트랙(수습 6개월 320,000원 / 정식 연 560,000원), B트랙(후원 85%·광고 R/S 20~30%·2단계 협동조합), 시장가 광고 단가표, 참여·상담 신청 |
 
 ## 폴더 구조
@@ -47,11 +47,12 @@ assets/
   icon.svg
   photos/               최적화 대표 사진 15장
 data/
-  bnews-data.js         시드 데이터 (기사 73건 · 검수 대기 5건 · 스냅샷 156건 · 소스 30종 · 철학 메타)
+  bnews-data.js         시드 데이터 (기사 73건 · 검수 대기 5건 · 스냅샷 164건 · 소스 30종 · 철학 메타)
 api/                    Vercel 서버리스 확장
 build/
   collect_all.py        다층 취재원 수집 스크립트(공개 피드·보도자료 목록·1EdTech 뉴스 페이지)
   select_snapshot.py    취재원별 스냅샷 선별(5대 가치 적합도 상위·최신순)
+  update_sedunet_snapshot.py  세듀넷 라이브 뉴스·공지(/news.json)를 sedunet 스냅샷으로 반영
   new_articles.py       신규 시드 기사 32건(실제 보도·보도자료 기반 재구성 원고)
   translations.py       국제기구 스냅샷 한국어 제목·요약
   build_v2.py           build/base_v1.json(기사 41건) + 신규 기사 + 스냅샷 → data/bnews-data.js
@@ -60,7 +61,7 @@ build/
 
 ## 데이터 갱신
 
-`python3 build/select_snapshot.py && python3 build/build_v2.py` — 수집 원본 `work/tmp/bnews2/sources_raw.json`(collect_all.py 출력)에서 스냅샷을 다시 선별하고 `data/bnews-data.js`를 재생성합니다.
+`python3 build/select_snapshot.py && python3 build/build_v2.py` — 수집 원본 `work/tmp/bnews2/sources_raw.json`(collect_all.py 출력)에서 스냅샷을 다시 선별하고 `data/bnews-data.js`를 재생성합니다. 세듀넷은 `select_snapshot.py`가 라이브 뉴스·공지 피드(`https://sedunet-education.vercel.app/news.json`)의 날짜 있는 게시물을 자동으로 읽어 `build/sedunet_news_feed.json`에 보관합니다. 세듀넷만 다시 받으려면 `python3 build/update_sedunet_snapshot.py && python3 build/build_v2.py`.
 
 - `articles`: `{id, slug, section, title, dek, body, author, published_at, source_url, source_name, source_type, youtube_url, tags[], summary[], highlights[], photo, phil_values[], phil_score}`
 - `feedSnapshot`: `{source_key, source_name, source_kind, category, title, title_ko, link, date, desc, desc_ko, lang}`
@@ -91,6 +92,6 @@ build/
 ## 참고
 
 - 기사 원문: 제27회 아름다운학교대상·제5회 대한민국 ESG경영대상 보도자료 및 수상 사례(41건) + 2026-12-22 수집 실제 배포 뉴스(32건: 대한민국 정책브리핑 부처 보도자료, 교육부·시도교육청·KEDI·KERIS·NIPA·기상청 등 공개 보도, UN News, UNESCO, 1EdTech).
-- 글로벌·정책 피드: 29개 취재원 공개 피드·보도자료 스냅샷 156건(2026-12-22 수집).
+- 글로벌·정책 피드: 30개 취재원 공개 피드·보도자료 스냅샷 164건(2026-12-22 수집, 세듀넷 뉴스·공지 8건 포함).
 - 배지: Open Badges 3.0(`VerifiableCredential` + `OpenBadgeCredential`) JSON 미리보기. 발급기관 `아름다운학교신문 × 아름다운학교운동본부`, 학습기록 플랫폼 **세듀넷** 연계를 준비하고 있습니다.
 - 원칙: 이 저장소는 기존 `school1004.net`(`beautiful-school-website`), `lenews.kr`, `armin1108-hue/lenews-ai-website`와 별개의 독립 저장소이며 기존 사이트는 수정하지 않습니다.

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""아름다운학교신문 데이터 v2.0 빌드 — 시드 41 → 74건, 취재원 30종·스냅샷 150건, 운동본부 철학 반영"""
+"""아름다운학교신문 데이터 v2.0 빌드 — 시드 41 → 73건, 취재원 30종·스냅샷 164건, 운동본부 철학 반영"""
 import json, os, re, sys, quickjs, hashlib
 sys.path.insert(0, '/workspace/work/beautiful-school-news/build')
 from new_articles import ARTICLES
@@ -162,7 +162,7 @@ SOURCES = [
  ('msit', '과학기술정보통신부', '국내 국가기관', 'AI·디지털배지·에듀테크', 'gov', '과학기술정보통신부 AI·디지털 정책 보도 — 공개 피드'),
  ('nipa', '정보통신산업진흥원(NIPA)', '국내 공공기관', 'AI·디지털배지·에듀테크', 'gov', '정보통신산업진흥원(NIPA) AI·가상융합·데이터 보도 — 공개 피드'),
  ('1edtech', '1EdTech', '국제 표준기구', 'AI·디지털배지·에듀테크', 'global', '1EdTech 공식 News & Articles 페이지 직접 수집 — Open Badges 표준 기구(영문)'),
- ('sedunet', '세듀넷(SeDuNet)', '자사 연계 플랫폼', 'AI·디지털배지·에듀테크', 'platform', '아름다운학교운동본부·한국교육연구소 연계 학습기록·디지털 배지 플랫폼 — 공지 게시판 개설 시 자동 수집(현재 공개 페이지에서 과정·발급 요금 안내)'),
+ ('sedunet', '세듀넷(SeDuNet)', '자사 연계 플랫폼', 'AI·디지털배지·에듀테크', 'platform', '아름다운학교운동본부·한국교육연구소 연계 학습기록·디지털 배지 플랫폼 — 공개 뉴스·공지(/education/news · /news.json)의 날짜 있는 게시물 자동 수집'),
  ('un_news_climate', 'UN News 기후·환경', '국제기구', '국제기구·글로벌', 'global', 'UN News Climate and Environment 공식 RSS(영문)'),
  ('un_news_edu', 'UN News 교육·문화', '국제기구', '국제기구·글로벌', 'global', 'UN News Culture and Education 공식 RSS(영문)'),
  ('unesco', 'UNESCO 유네스코', '국제기구', '국제기구·글로벌', 'global', 'UNESCO 교육·기후교육 공개 보도(영문, Google News RSS)'),
@@ -210,14 +210,14 @@ phil_meta['source'] = 'school1004.net (운동본부 소개·미션과 비전·�
 fit_pass = sum(1 for x in snap if js('BnewsEngine.fitScore(%s,%s).score' % (js_s(x['title_ko'] or x['title']), js_s((x['desc_ko'] or x['desc'] or '')[:400]))) >= 30)
 meta = dict(app='아름다운학교신문 · 아름다운학교TV AI 웹/앱', version='web-2.0', generated_at='2026-12-22', collected_at='2026-12-22',
             source_count=len(sources), snapshot_count=len(snap), philosophy=phil_meta,
-            last_ingest=dict(at='2026-12-22T05:30:00+09:00', mode='review', fetched=len(snap), passed_fit=fit_pass,
+            last_ingest=dict(at='2026-12-22T05:55:00+09:00', mode='review', fetched=len(snap), passed_fit=fit_pass,
                              filtered_out=len(snap) - fit_pass, processed=0, published=0, queued=0, errors=[],
-                             message='29개 취재원 공개 피드·보도자료 %d건 분석 → 운동본부 철학 적합도 통과 %d건 → 데스크 검수 대기열에 %d건 대기' % (len(snap), fit_pass, len(queue))))
+                             message='%d개 취재원 공개 피드·보도자료 %d건 분석 → 운동본부 철학 적합도 통과 %d건 → 데스크 검수 대기열에 %d건 대기' % (len(sources), len(snap), fit_pass, len(queue))))
 
 payload = dict(meta=meta, sections=OLD.get('sections', ["전체", "아름다운학교대상", "ESG·지속가능", "AI·에듀테크", "지역·현장학교", "정책·교육청", "아름다운학교TV"]),
                articles=final_sorted, queue=queue, feedSnapshot=snap, sources=sources, inquiries=[])
 
-jsout = "/* 아름다운학교신문 · 아름다운학교TV AI 웹/앱 — 시드 데이터 v2.0\n   생성: 2026-12-22 · 원본: 제27회 아름다운학교대상·제5회 대한민국 ESG경영대상 보도자료 및 수상 사례, 학습이력관리·세듀넷 자료,\n   29개 국내외 취재원 실제 배포 뉴스 스냅샷 150건, 아름다운학교운동본부 철학·보도헌장 */\n(function(root){\nconst DATA = " + json.dumps(payload, ensure_ascii=False, indent=1) + ";\nif (typeof module !== 'undefined' && module.exports) module.exports = DATA;\nelse root.BNEWS_SEED = DATA;\n})(typeof globalThis !== 'undefined' ? globalThis : this);\n"
+jsout = "/* 아름다운학교신문 · 아름다운학교TV AI 웹/앱 — 시드 데이터 v2.0\n   생성: 2026-12-22 · 원본: 제27회 아름다운학교대상·제5회 대한민국 ESG경영대상 보도자료 및 수상 사례, 학습이력관리·세듀넷 자료,\n   %d개 국내외 취재원 실제 배포 뉴스 스냅샷 %d건, 아름다운학교운동본부 철학·보도헌장 */\n(function(root){\nconst DATA = " % (len(sources), len(snap)) + json.dumps(payload, ensure_ascii=False, indent=1) + ";\nif (typeof module !== 'undefined' && module.exports) module.exports = DATA;\nelse root.BNEWS_SEED = DATA;\n})(typeof globalThis !== 'undefined' ? globalThis : this);\n"
 open(os.path.join(ROOT, 'data/bnews-data.js'), 'w', encoding='utf-8').write(jsout)
 print('written', len(jsout), 'bytes; articles', len(final_sorted), 'snap', len(snap), 'queue', len(queue), 'sources', len(sources))
 print('photos', sum(1 for x in final_sorted if x.get('photo')))

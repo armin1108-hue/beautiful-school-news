@@ -1,6 +1,6 @@
 /* 아름다운학교신문 · 아름다운학교TV AI 웹/앱 — 시드 데이터 v2.0
    생성: 2026-12-22 · 원본: 제27회 아름다운학교대상·제5회 대한민국 ESG경영대상 보도자료 및 수상 사례, 학습이력관리·세듀넷 자료,
-   29개 국내외 취재원 실제 배포 뉴스 스냅샷 150건, 아름다운학교운동본부 철학·보도헌장 */
+   30개 국내외 취재원 실제 배포 뉴스 스냅샷 164건, 아름다운학교운동본부 철학·보도헌장 */
 (function(root){
 const DATA = {
  "meta": {
@@ -9,7 +9,7 @@ const DATA = {
   "generated_at": "2026-12-22",
   "collected_at": "2026-12-22",
   "source_count": 30,
-  "snapshot_count": 156,
+  "snapshot_count": 164,
   "philosophy": {
    "name": "아름다운학교운동본부 철학 · 보도헌장",
    "slogan": "학교를 아름답게, 미래를 지속가능하게",
@@ -128,16 +128,16 @@ const DATA = {
    "source": "school1004.net (운동본부 소개·미션과 비전·시상 기준·AI 교육혁신), 제27회 아름다운학교대상 보도자료 참고자료"
   },
   "last_ingest": {
-   "at": "2026-12-22T05:30:00+09:00",
+   "at": "2026-12-22T05:55:00+09:00",
    "mode": "review",
-   "fetched": 156,
-   "passed_fit": 153,
+   "fetched": 164,
+   "passed_fit": 161,
    "filtered_out": 3,
    "processed": 0,
    "published": 0,
    "queued": 0,
    "errors": [],
-   "message": "29개 취재원 공개 피드·보도자료 156건 분석 → 운동본부 철학 적합도 통과 153건 → 데스크 검수 대기열에 5건 대기"
+   "message": "30개 취재원 공개 피드·보도자료 164건 분석 → 운동본부 철학 적합도 통과 161건 → 데스크 검수 대기열에 5건 대기"
   }
  },
  "sections": [
@@ -5862,6 +5862,110 @@ const DATA = {
    "desc": "",
    "desc_ko": "",
    "lang": "en"
+  },
+  {
+   "source_key": "sedunet",
+   "source_name": "세듀넷(SeDuNet)",
+   "source_kind": "platform",
+   "category": "AI·디지털배지·에듀테크",
+   "title": "세듀넷, 1EdTech Open Badges 3.0 국제표준 인증 사전 준비 착수",
+   "title_ko": "세듀넷, 1EdTech Open Badges 3.0 국제표준 인증 사전 준비 착수",
+   "link": "https://sedunet-education.vercel.app/education/news#news-2026-12-18-openbadges-3-0",
+   "date": "2026-12-18",
+   "desc": "1EdTech 디지털 자격증명·배지 연합 회원 자격과 Test Suite 요건을 정리하고, 인증 사전준비 가이드·배지 자격증명 샘플 JSON·서명(signer) 템플릿 3종을 마련했습니다. 인증은 아직 취득 전입니다.",
+   "desc_ko": "1EdTech 디지털 자격증명·배지 연합 회원 자격과 Test Suite 요건을 정리하고, 인증 사전준비 가이드·배지 자격증명 샘플 JSON·서명(signer) 템플릿 3종을 마련했습니다. 인증은 아직 취득 전입니다.",
+   "lang": "ko"
+  },
+  {
+   "source_key": "sedunet",
+   "source_name": "세듀넷(SeDuNet)",
+   "source_kind": "platform",
+   "category": "AI·디지털배지·에듀테크",
+   "title": "배지를 받으려면 이메일 인증 회원이어야 합니다 — 수령 전 가입·인증 안내",
+   "title_ko": "배지를 받으려면 이메일 인증 회원이어야 합니다 — 수령 전 가입·인증 안내",
+   "link": "https://sedunet-education.vercel.app/education/news#news-2026-12-18-badge-recipient-email-verification",
+   "date": "2026-12-18",
+   "desc": "세듀넷 자체 배지는 이메일 인증을 마친 기존 회원에게만 발급됩니다. 수신자 계정이 없으면 발급이 진행되지 않으므로, 먼저 회원가입과 이메일 인증을 마쳐야 합니다.",
+   "desc_ko": "세듀넷 자체 배지는 이메일 인증을 마친 기존 회원에게만 발급됩니다. 수신자 계정이 없으면 발급이 진행되지 않으므로, 먼저 회원가입과 이메일 인증을 마쳐야 합니다.",
+   "lang": "ko"
+  },
+  {
+   "source_key": "sedunet",
+   "source_name": "세듀넷(SeDuNet)",
+   "source_kind": "platform",
+   "category": "AI·디지털배지·에듀테크",
+   "title": "제27회 아름다운학교대상·제5회 대한민국 ESG경영대상 공동 시상식 개최",
+   "title_ko": "제27회 아름다운학교대상·제5회 대한민국 ESG경영대상 공동 시상식 개최",
+   "link": "https://sedunet-education.vercel.app/education/news#news-2026-12-17-awards-ceremony",
+   "date": "2026-12-17",
+   "desc": "12월 17일 14:00~16:00 고려대학교 백주년기념삼성관 지하 1층 국제원격회의실(B1)에서 열렸습니다. 11월 25일 최종 발표에 따라 아름다운학교대상 28개교와 ESG경영대상 12개 기관, 모두 40곳을 시상했습니다.",
+   "desc_ko": "12월 17일 14:00~16:00 고려대학교 백주년기념삼성관 지하 1층 국제원격회의실(B1)에서 열렸습니다. 11월 25일 최종 발표에 따라 아름다운학교대상 28개교와 ESG경영대상 12개 기관, 모두 40곳을 시상했습니다.",
+   "lang": "ko"
+  },
+  {
+   "source_key": "sedunet",
+   "source_name": "세듀넷(SeDuNet)",
+   "source_kind": "platform",
+   "category": "AI·디지털배지·에듀테크",
+   "title": "디지털 배지 발급비, 부가세 포함 건당 1,000원으로 확정",
+   "title_ko": "디지털 배지 발급비, 부가세 포함 건당 1,000원으로 확정",
+   "link": "https://sedunet-education.vercel.app/education/news#news-2026-12-15-badge-issuance-fee-1000",
+   "date": "2026-12-15",
+   "desc": "기관당 최초 10건 무료는 1회로 유지하며 월·연 갱신하지 않습니다. 2026년 12월 11일에 안내한 건당 330원 기준을 대체합니다.",
+   "desc_ko": "기관당 최초 10건 무료는 1회로 유지하며 월·연 갱신하지 않습니다. 2026년 12월 11일에 안내한 건당 330원 기준을 대체합니다.",
+   "lang": "ko"
+  },
+  {
+   "source_key": "sedunet",
+   "source_name": "세듀넷(SeDuNet)",
+   "source_kind": "platform",
+   "category": "AI·디지털배지·에듀테크",
+   "title": "회원 커뮤니티 '함께 나누는 배움' 문 열어 — 질문과 도움·수업 나눔·배움 이야기",
+   "title_ko": "회원 커뮤니티 '함께 나누는 배움' 문 열어 — 질문과 도움·수업 나눔·배움 이야기",
+   "link": "https://sedunet-education.vercel.app/education/news#news-2026-12-15-community-open",
+   "date": "2026-12-15",
+   "desc": "수업의 고민과 배움의 경험을 나누는 세듀넷 회원 커뮤니티가 12월 15일 운영 환경에 활성화됐습니다. 이메일 인증을 마친 아름다운학교 회원이 글과 댓글·공감으로 참여합니다.",
+   "desc_ko": "수업의 고민과 배움의 경험을 나누는 세듀넷 회원 커뮤니티가 12월 15일 운영 환경에 활성화됐습니다. 이메일 인증을 마친 아름다운학교 회원이 글과 댓글·공감으로 참여합니다.",
+   "lang": "ko"
+  },
+  {
+   "source_key": "sedunet",
+   "source_name": "세듀넷(SeDuNet)",
+   "source_kind": "platform",
+   "category": "AI·디지털배지·에듀테크",
+   "title": "배지 안내에 '활동 하나 → 학습기록 → 포트폴리오' 흐름 설명 추가",
+   "title_ko": "배지 안내에 '활동 하나 → 학습기록 → 포트폴리오' 흐름 설명 추가",
+   "link": "https://sedunet-education.vercel.app/education/news#news-2026-12-14-badge-guidance-learning-record",
+   "date": "2026-12-14",
+   "desc": "배지 소개 페이지에 활동을 학습기록과 포트폴리오로 잇는 설명을 보강했습니다. 본인 작성 기록은 미검토 상태이고, 새 배지 발급은 별도 검토를 거칩니다.",
+   "desc_ko": "배지 소개 페이지에 활동을 학습기록과 포트폴리오로 잇는 설명을 보강했습니다. 본인 작성 기록은 미검토 상태이고, 새 배지 발급은 별도 검토를 거칩니다.",
+   "lang": "ko"
+  },
+  {
+   "source_key": "sedunet",
+   "source_name": "세듀넷(SeDuNet)",
+   "source_kind": "platform",
+   "category": "AI·디지털배지·에듀테크",
+   "title": "수상기관 배지 검색 공개 — 공식 최종 명단 기준 39곳 등록",
+   "title_ko": "수상기관 배지 검색 공개 — 공식 최종 명단 기준 39곳 등록",
+   "link": "https://sedunet-education.vercel.app/education/news#news-2026-12-07-award-badge-lookup",
+   "date": "2026-12-07",
+   "desc": "11월 25일 공식 최종 발표문을 기준으로 수상 학교·기관의 배지를 기관명으로 찾고 확인 링크를 활용할 수 있게 했습니다. 12월 7일 대조 기준으로 아름다운학교대상 28개교와 ESG경영대상 11개 기관, 39곳의 배지가 등록됐습니다.",
+   "desc_ko": "11월 25일 공식 최종 발표문을 기준으로 수상 학교·기관의 배지를 기관명으로 찾고 확인 링크를 활용할 수 있게 했습니다. 12월 7일 대조 기준으로 아름다운학교대상 28개교와 ESG경영대상 11개 기관, 39곳의 배지가 등록됐습니다.",
+   "lang": "ko"
+  },
+  {
+   "source_key": "sedunet",
+   "source_name": "세듀넷(SeDuNet)",
+   "source_kind": "platform",
+   "category": "AI·디지털배지·에듀테크",
+   "title": "기후·에너지 협력 현장 투어·세미나 — 참여 인증 디지털 배지 선착순 100명 한정",
+   "title_ko": "기후·에너지 협력 현장 투어·세미나 — 참여 인증 디지털 배지 선착순 100명 한정",
+   "link": "https://sedunet-education.vercel.app/education/news#news-2026-11-11-climate-energy-seminar",
+   "date": "2026-11-11",
+   "desc": "11월 11일 13:30~17:00 향린교회 1층 세미나실에서 열린 세미나입니다. 참가신청 선착순 100명 중 실제 참석이 확인된 분에게 참여 인증 디지털 배지를 발급합니다.",
+   "desc_ko": "11월 11일 13:30~17:00 향린교회 1층 세미나실에서 열린 세미나입니다. 참가신청 선착순 100명 중 실제 참석이 확인된 분에게 참여 인증 디지털 배지를 발급합니다.",
+   "lang": "ko"
   }
  ],
  "sources": [
@@ -6102,8 +6206,8 @@ const DATA = {
    "category": "AI·디지털배지·에듀테크",
    "cat_code": "ai",
    "kind": "platform",
-   "desc": "아름다운학교운동본부·한국교육연구소 연계 학습기록·디지털 배지 플랫폼 — 공지 게시판 개설 시 자동 수집(현재 공개 페이지에서 과정·발급 요금 안내)",
-   "count": 0
+   "desc": "아름다운학교운동본부·한국교육연구소 연계 학습기록·디지털 배지 플랫폼 — 공개 뉴스·공지(/education/news · /news.json)의 날짜 있는 게시물 자동 수집",
+   "count": 8
   },
   {
    "key": "un_news_climate",
