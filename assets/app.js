@@ -409,7 +409,33 @@
   function openArticle(id) {
     S.openId = Number(id); S.detail = { summary: true, marks: false, tv: true, badge: true };
     S.supMsg = ""; S.supAmount = 5000;
+    const a = articleById(Number(id));
+    if (a) { try { history.replaceState(null, "", "#" + (a.slug || ("article-" + a.id))); } catch (e) { /* ignore */ } }
     renderPortal(); window.scrollTo({ top: 0, behavior: "auto" });
+  }
+  /* 기사 공유 주소(#슬러그 또는 #article-번호)로 바로 열기 — school1004.net 등 외부 연결용 */
+  function articleByHash() {
+    const raw = String(location.hash || "").replace(/^#/, "");
+    let h = raw; try { h = decodeURIComponent(raw); } catch (e) { /* ignore */ }
+    h = h.trim(); if (!h) return null;
+    const list = DATA.articles || [];
+    return list.find(a => String(a.slug) === h) || list.find(a => ("article-" + a.id) === h) || (/^\d+$/.test(h) ? articleById(Number(h)) : null) || null;
+  }
+  function openFromHash() {
+    const a = articleByHash();
+    if (a) {
+      S.mod = "portal"; S.section = "전체"; S.openId = a.id;
+      S.detail = { summary: true, marks: false, tv: true, badge: true };
+      switchMod("portal");
+      return true;
+    }
+    if (location.hash === "#tv") { S.mod = "portal"; S.section = TV_SECTION; S.openId = null; switchMod("portal"); return true; }
+    return false;
+  }
+  function clearArticleHash() {
+    if (!location.hash) return;
+    if (!articleByHash()) return; /* #tv 편성표 해시는 유지 */
+    try { history.replaceState(null, "", location.pathname + location.search); } catch (e) { /* ignore */ }
   }
   function renderPortal() {
     renderSectionBar();
@@ -418,6 +444,7 @@
       if (articleById(S.openId)) { if (cp) cp.hidden = true; renderDetail(S.openId); return; }
       S.openId = null;
     }
+    clearArticleHash();
     $("#portalIndex").hidden = false;
     $("#articleDetail").hidden = true;
     if (S.section === TV_SECTION) { if (cp) cp.hidden = true; renderTV(); return; }
@@ -1216,7 +1243,14 @@
   rebuildData();
   updateStats();
   renderCharters();
-  if (location.hash === "#tv") S.section = TV_SECTION;
+  const hashArticle = articleByHash();
+  if (hashArticle) {
+    S.section = "전체"; S.openId = hashArticle.id;
+    S.detail = { summary: true, marks: false, tv: true, badge: true };
+  } else if (location.hash === "#tv") {
+    S.section = TV_SECTION;
+  }
   switchMod("portal");
+  window.addEventListener("hashchange", openFromHash);
   window.BnewsApp = { state: S, data: DATA, persist: PERSIST };
 })();
