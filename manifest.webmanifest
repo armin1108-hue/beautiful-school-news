@@ -1,0 +1,19 @@
+{
+  "name": "아름다운학교신문 · 아름다운학교TV — AI 신문방송 웹/앱",
+  "short_name": "아름다운학교신문",
+  "description": "사단법인 아름다운학교운동본부 공식 AI 신문방송 — 독자 포털 · AI 지식검색 · 4단계 AI 뉴스룸 · NotebookLM 제작 도우미 · 교육·정책·글로벌 자동 수집 · 학교·기관·기자 수익공유 허브",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4efe4",
+  "theme_color": "#171512",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
