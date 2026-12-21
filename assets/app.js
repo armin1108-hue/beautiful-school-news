@@ -363,7 +363,8 @@
     { id: "Odhhu2yzmYw", group: "지속가능한 내일", title: "오늘을 바꾸는 손", blurb: "제5회 대한민국 ESG경영대상의 실천을 소개하는 영상입니다." },
     { id: "KMrs03ef6kE", group: "지속가능한 내일", title: "고려대학교의 지속가능경영", blurb: "고려대학교의 지속가능경영 실천을 담은 소개 영상입니다." },
     { id: "hGBCaRFZ4lc", channel: "시민의빛TV", group: "지속가능한 내일", title: "에너지 절감의 숨겨진 힘", blurb: "일상적인 에너지 낭비를 찾아 줄이는 방법을 살펴봅니다." },
-    { id: "CT475StNFX4", group: "AI와 배움", title: "점수에 증거를 더하다", blurb: "학습이력관리 2급 공개 강의. 점수만으로 드러나지 않는 배움의 증거를 살펴봅니다." }
+    { id: "CT475StNFX4", group: "AI와 배움", title: "점수에 증거를 더하다", blurb: "학습이력관리 2급 공개 강의. 점수만으로 드러나지 않는 배움의 증거를 살펴봅니다." },
+    { id: "x9LZYQlncVk", channel: "쉼표한잔TV", group: "AI와 배움", title: "자서전을 쓴다는 건", blurb: "평범한 하루와 작은 만남을 한 사람의 이야기로 남기는 자서전 쓰기를 노래로 만납니다." }
   ]);
   let tvSelected = 0;
 
