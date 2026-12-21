@@ -362,7 +362,7 @@
     { id: "QrQ6gTXoqMM", group: "학교의 변화", title: "부산개성중학교 이야기", blurb: "제27회 아름다운학교대상 수상학교의 이야기를 만나봅니다." },
     { id: "Odhhu2yzmYw", group: "지속가능한 내일", title: "오늘을 바꾸는 손", blurb: "제5회 대한민국 ESG경영대상의 실천을 소개하는 영상입니다." },
     { id: "KMrs03ef6kE", group: "지속가능한 내일", title: "고려대학교의 지속가능경영", blurb: "고려대학교의 지속가능경영 실천을 담은 소개 영상입니다." },
-    { id: "lJUaL_gXTn8", channel: "시민의빛TV", group: "지속가능한 내일", title: "AI, 학교 에너지 전문가가 되다", blurb: "학교 시설 담당자가 AI로 에너지 사용을 살피고 절감 방안을 기획하는 교육을 소개합니다." },
+    { id: "hGBCaRFZ4lc", channel: "시민의빛TV", group: "지속가능한 내일", title: "에너지 절감의 숨겨진 힘", blurb: "일상적인 에너지 낭비를 찾아 줄이는 방법을 살펴봅니다." },
     { id: "CT475StNFX4", group: "AI와 배움", title: "점수에 증거를 더하다", blurb: "학습이력관리 2급 공개 강의. 점수만으로 드러나지 않는 배움의 증거를 살펴봅니다." }
   ]);
   let tvSelected = 0;
@@ -379,7 +379,7 @@
           <article class="tv-screen">
             <div class="tv-video">${play ?
               '<iframe src="https://www.youtube-nocookie.com/embed/' + item.id + '?autoplay=1" title="' + esc(item.title) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>' :
-              '<button class="tv-start" type="button" aria-label="' + esc(item.title) + ' 재생"><img src="https://i.ytimg.com/vi/' + item.id + '/hqdefault.jpg" alt="" width="480" height="360"><span aria-hidden="true">▶</span></button>'}</div>
+              '<button class="tv-start" type="button" aria-label="' + esc(item.title) + ' 재생"><img src="https://i.ytimg.com/vi/' + item.id + '/mqdefault.jpg" alt="" width="320" height="180"><span aria-hidden="true">▶</span></button>'}</div>
             <div class="tv-caption"><span class="tv-group">${esc(item.group)}</span>
             <h3>${esc(item.title)}</h3><p>${esc(item.blurb)}</p>
             <small>영상 출처: ${esc(item.channel || "아름다운학교운동본부")} · YouTube 플레이어</small>
