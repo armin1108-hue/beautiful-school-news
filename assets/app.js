@@ -36,6 +36,59 @@
   };
   let ALL_QUEUE = [];
 
+  /* ── 운동본부 철학·보도헌장 및 5대 핵심 가치 ── */
+  const PHIL = E.PHILOSOPHY;
+  const FIT_CACHE = {};
+  function snapFit(f) {
+    const k = f.link || (f.title + f.date);
+    if (!FIT_CACHE[k]) FIT_CACHE[k] = E.fitScore(f.title_ko || f.title, f.desc_ko || f.desc || "");
+    return FIT_CACHE[k];
+  }
+  function valueChips(values) {
+    if (!values || !values.length) return "";
+    return '<span class="phil-tags">' + values.map(v => '<span class="phil-tag">' + esc(v) + '</span>').join("") + '</span>';
+  }
+  function charterHTML(mode) {
+    if (!PHIL) return "";
+    const compact = (mode === "portal");
+    const valCount = {};
+    (DATA.feedSnapshot || []).forEach(f => { const fs = snapFit(f); (fs.matches || []).forEach(v => { valCount[v] = (valCount[v] || 0) + 1; }); });
+    const values = PHIL.values.map(v => `<div class="phil-value"><div class="phil-head"><b>${esc(v.key)}</b><span class="en">${esc(v.en)}</span></div><p>${esc(v.line)}</p><span class="phil-count">스냅샷 매칭 ${valCount[v.key] || 0}건</span></div>`).join("");
+    const charter = PHIL.charter.map(c => `<li><b>${c.no}. ${esc(c.title)}</b> — ${esc(c.text)}</li>`).join("");
+    const steps = PHIL.steps.map(st => `<span class="phil-step"><b>${esc(st.no)}</b> ${esc(st.name)} — ${esc(st.text)}</span>`).join("");
+    const ar = PHIL.areas || {};
+    return `<section class="charter ${compact ? "compact" : ""}" id="charter-${mode}" aria-label="${esc(PHIL.name)}">
+      <div class="charter-top">
+        <div class="charter-kicker">사단법인 아름다운학교운동본부 · ${esc(PHIL.name)}</div>
+        <h2>“${esc(PHIL.slogan)}”</h2>
+        <p class="charter-mission">${esc(PHIL.mission)}</p>
+        <div class="phil-steps">${steps}</div>
+      </div>
+      <div class="phil-grid">${values}</div>
+      <details class="charter-details" ${compact ? "" : "open"}>
+        <summary>운동본부 철학·보도헌장 전문 보기 — 보도헌장 ${PHIL.charter.length}조 · 시상·평가 영역 · 운영방식</summary>
+        <div class="charter-body">
+          <p class="charter-origin">${esc(PHIL.origin)}</p>
+          <h4>보도헌장</h4>
+          <ol class="charter-list">${charter}</ol>
+          <h4>운영방식 — 시상·평가 영역</h4>
+          <ul class="charter-areas">
+            <li><b>아름다운학교대상</b> ${esc((ar.award || []).join(" · "))}</li>
+            <li><b>대한민국 ESG경영대상</b> ${esc((ar.esg || []).join(" / "))}</li>
+            <li><b>AI 교육혁신 역량</b> ${esc((ar.ai || []).join(" · "))}</li>
+            <li><b>성장 경로(4 STEP)</b> ${esc((ar.path || []).join(" → "))}</li>
+          </ul>
+          <p class="tiny">근거: 아름다운학교운동본부 공개 누리집(school1004.net — 운동본부 소개·미션과 비전·시상 기준·AI 교육혁신) 및 제27회 아름다운학교대상 보도자료 참고자료</p>
+        </div>
+      </details>
+    </section>`;
+  }
+  function renderCharters() {
+    const p = $("#charterPortal"); if (p) p.innerHTML = charterHTML("portal");
+    const i = $("#charterIngest"); if (i) i.innerHTML = charterHTML("ingest");
+    const h = $("#charterSupport"); if (h) h.innerHTML = charterHTML("support");
+  }
+
   function rebuildData() {
     const seedArts = (SEED.articles || []).map(a => Object.assign({}, a));
     const seen = new Set(seedArts.map(a => a.slug));
@@ -62,6 +115,7 @@
 
   const S = {
     mod: "portal", section: "전체", openId: null,
+    snapCat: "전체", snapSrc: "", snapSort: "fit",
     cardSummary: new Set(), cardMark: new Set(),
     detail: { summary: true, marks: false, tv: true, badge: true },
     level: 1, generated: null, chosenTitle: 0, published: null,
@@ -290,6 +344,7 @@
     $$(".view").forEach(v => v.classList.remove("on"));
     const v = $("#view-" + mod); if (v) v.classList.add("on");
     if (mod === "portal") renderPortal();
+    if (mod === "ingest") renderCharters();
     if (mod === "research") renderResearch();
     if (mod === "newsroom") renderNewsroom();
     if (mod === "ingest") renderIngest();
@@ -338,6 +393,7 @@
       <article class="lead">
         <div>
           <div class="kicker"><span class="tag">리드 기사</span><span>${esc(lead.section)}</span><span>${esc(lead.published_at)}</span>${feedTag(lead)}${supportChipHTML(lead.id)}</div>
+          ${(lead.phil_values || []).length ? '<div class="phil-line">운동본부 철학 연결 ' + valueChips(lead.phil_values) + '</div>' : ""}
           <button class="hit" type="button" data-open="${lead.id}" aria-label="${esc(lead.title)} 기사 열기">
             <h2>${esc(lead.title)}</h2>
           </button>
@@ -367,6 +423,7 @@
     return `<article class="clip">
       <button class="clip-hit" type="button" data-open="${a.id}" aria-label="${esc(a.title)} 기사 열기"></button>
       <div class="kicker"><span class="tag ${a.source_type === "bnews" ? "green" : ""}">${esc(a.section)}</span><span>${esc(a.published_at)}</span>${feedTag(a)}${supportChipHTML(a.id)}</div>
+      ${(a.phil_values || []).length ? '<div class="phil-line">' + valueChips(a.phil_values) + '</div>' : ""}
       ${a.photo ? `<div class="clip-photo"><img src="${esc(a.photo)}" alt="${esc(a.photo_alt || a.title)}" loading="lazy"></div>` : ""}
       <h3>${esc(a.title)}</h3>
       <p class="dek">${esc(a.dek)}</p>
@@ -474,6 +531,12 @@
             <div class="evidence-url">${esc(a.source_url || "")}</div>
             <details class="jsonbox"><summary>Open Badges 3.0 JSON 미리보기</summary><pre class="json">${esc(JSON.stringify(ob3For(a), null, 2))}</pre></details>
           </div>` : ""}
+          ${(a.phil_values || []).length ? `<div class="side-box phil-side">
+            <h4>운동본부 철학 연결</h4>
+            <p>${valueChips(a.phil_values)}</p>
+            <p class="tiny">이 기사는 아름다운학교운동본부 5대 핵심 가치(발견·격려·지속가능·미래역량·공동체) 관점에서 재구성되었습니다.</p>
+            <button class="btn ghost sm" type="button" id="goCharter">철학·보도헌장 보기</button>
+          </div>` : ""}
           <div class="side-box">
             <h4>이 기사 한눈에</h4>
             <p><b>면</b> ${esc(a.section)}　<b>날짜</b> ${esc(a.published_at)}</p>
@@ -491,6 +554,7 @@
     $$("#articleDetail .sup-amt").forEach(b => b.addEventListener("click", () => { S.supAmount = Number(b.dataset.amt); renderDetail(id); }));
     const msgEl = $("#supMsg"); if (msgEl) msgEl.addEventListener("input", () => { S.supMsg = msgEl.value; });
     const sendBtn = $("#supSend"); if (sendBtn) sendBtn.addEventListener("click", () => sendSupport(id));
+    const gc = $("#goCharter"); if (gc) gc.addEventListener("click", () => { S.openId = null; renderPortal(); const el = $("#charter-portal"); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); });
   }
 
   /* ── ② AI 지식검색 ─────────────────────────────── */
@@ -651,6 +715,7 @@
     let html = `<div class="result-sheet">
       <div class="kicker"><span class="tag">AI 뉴스룸 생성 결과</span><span>${esc(d.level_info.name)}</span><span>추천 면: ${esc(d.section)}</span>${d.gemini_refined ? '<span class="tag feed">Gemini 다듬기 반영</span>' : ""}</div>
       <h3>${esc(chosen)}</h3>
+      ${d.philosophy ? `<div class="phil-line"><span class="badge">운동본부 철학 적합도 ${d.philosophy.score}</span> ${valueChips(d.philosophy.matches)} <span class="tiny">${esc((PHIL ? PHIL.values.find(v => v.key === d.philosophy.topValue)?.line : "") || "")}</span></div>` : ""}
       <p class="tip">${esc(d.note || "")}</p>
 
       <div class="block"><h4>① 추천 제목 3종 <span class="hint">하나를 골라 발행 제목으로 씁니다</span></h4>
@@ -866,8 +931,11 @@
       sl.dataset.bound = "1";
       const savedSrc = (() => { try { return JSON.parse(loadStore("bnews.ingest.sources") || "null"); } catch (e) { return null; } })();
       const srcs = DATA.sources || [];
-      sl.innerHTML = srcs.map(s => `<label class="src-item"><input type="checkbox" value="${esc(s.key)}" ${(!savedSrc || savedSrc.includes(s.key)) ? "checked" : ""}>
-          <span><b>${esc(s.name)}<span class="scope">${esc(s.scope)}</span></b><small>${esc(s.desc)}</small></span></label>`).join("");
+      const cats = [];
+      srcs.forEach(s => { if (!cats.includes(s.category)) cats.push(s.category); });
+      sl.innerHTML = cats.map(c => `<div class="src-cat"><h4>${esc(c)} <small>${srcs.filter(s => s.category === c).reduce((n, s) => n + (s.count || 0), 0)}건 · ${srcs.filter(s => s.category === c).length}개 취재원</small></h4>
+          ${srcs.filter(s => s.category === c).map(s => `<label class="src-item"><input type="checkbox" value="${esc(s.key)}" ${(!savedSrc || savedSrc.includes(s.key)) ? "checked" : ""}>
+          <span><b>${esc(s.name)}<span class="scope">${esc(s.scope)}</span>${s.count ? '<span class="scope">' + s.count + '건</span>' : '<span class="scope">연계</span>'}</b><small>${esc(s.desc)}</small></span></label>`).join("")}</div>`).join("");
       $$("#sourceList input").forEach(i => i.addEventListener("change", () => {
         saveStore("bnews.ingest.sources", JSON.stringify($$("#sourceList input:checked").map(x => x.value)));
       }));
@@ -875,7 +943,44 @@
       $$("#modeRow input").forEach(r => { r.checked = (r.value === savedMode); r.addEventListener("change", () => saveStore("bnews.ingest.mode", r.value)); });
       $("#ingestBtn").addEventListener("click", runIngest);
     }
-    drawQueue(); drawRecent(); drawIngestRun();
+    drawQueue(); drawRecent(); drawIngestRun(); renderSnapshotBrowser();
+  }
+  function renderSnapshotBrowser() {
+    const box = $("#snapshotBrowser"); if (!box) return;
+    const snaps = DATA.feedSnapshot || [];
+    const cats = ["전체", "교육·정책·연구", "환경·생태·ESG", "AI·디지털배지·에듀테크", "국제기구·글로벌"];
+    const catCount = (c) => c === "전체" ? snaps.length : snaps.filter(f => f.category === c).length;
+    const srcInCat = (DATA.sources || []).filter(s => (S.snapCat === "전체" || s.category === S.snapCat) && (s.count || 0) > 0);
+    const list = snaps.filter(f => (S.snapCat === "전체" || f.category === S.snapCat) && (!S.snapSrc || f.source_key === S.snapSrc))
+      .map(f => Object.assign({ _fs: snapFit(f) }, f))
+      .sort((a, b) => S.snapSort === "date" ? String(b.date).localeCompare(String(a.date)) : ((b._fs.score - a._fs.score) || String(b.date).localeCompare(String(a.date))));
+    const shown = list.slice(0, 60);
+    box.innerHTML = `
+      <div class="snap-filter">
+        <div class="snap-cats" role="group" aria-label="취재원 카테고리">
+          ${cats.map(c => `<button type="button" class="chip snap-cat" data-cat="${esc(c)}" aria-pressed="${S.snapCat === c}">${esc(c)} <small>${catCount(c)}</small></button>`).join("")}
+        </div>
+        <div class="snap-controls">
+          <label class="snap-sel"><span>취재원</span>
+            <select id="snapSrc"><option value="">전체 기관 (${list.length})</option>${srcInCat.map(s => `<option value="${esc(s.key)}" ${S.snapSrc === s.key ? "selected" : ""}>${esc(s.name)} (${s.count || 0})</option>`).join("")}</select>
+          </label>
+          <button type="button" class="btn ghost sm" id="snapSortBtn">${S.snapSort === "fit" ? "정렬: 철학 적합도순" : "정렬: 최신순"}</button>
+        </div>
+      </div>
+      <div class="snap-list">
+        ${shown.map(f => { const fs = f._fs; const title = f.title_ko || f.title; return `<article class="snap-item">
+          <div class="snap-top"><span class="tag">${esc(f.source_name)}</span><span>${esc(f.date)}</span>${valueChips(fs.matches)}
+            <span class="scorebar">철학 적합도 ${fs.score} <i style="--v:${fs.score}"></i></span></div>
+          <h4>${esc(title)}</h4>
+          ${(f.desc_ko || f.desc) ? `<p class="snap-desc">${esc((f.desc_ko || f.desc || "").slice(0, 170))}${(f.desc_ko || f.desc || "").length > 170 ? "…" : ""}</p>` : ""}
+          <div class="snap-foot"><span class="tiny">${esc(f.category)}</span> · <a href="${esc(f.link)}" target="_blank" rel="noopener">원문 보기</a></div>
+        </article>`; }).join("")}
+      </div>
+      ${list.length > shown.length ? `<p class="tip">적합도 상위 ${shown.length}건 표시 — 취재원 필터로 좁혀 보세요 (총 ${list.length}건).</p>` : ""}
+      ${!list.length ? '<div class="empty-note">이 조건의 스냅샷이 없습니다. 다른 카테고리·취재원을 골라 보세요.</div>' : ""}`;
+    $$("#snapshotBrowser .snap-cat").forEach(b => b.addEventListener("click", () => { S.snapCat = b.dataset.cat; S.snapSrc = ""; renderSnapshotBrowser(); }));
+    const sel = $("#snapSrc"); if (sel) sel.addEventListener("change", () => { S.snapSrc = sel.value; renderSnapshotBrowser(); });
+    const sb = $("#snapSortBtn"); if (sb) sb.addEventListener("click", () => { S.snapSort = S.snapSort === "fit" ? "date" : "fit"; renderSnapshotBrowser(); });
   }
   function runIngest() {
     const keys = $$("#sourceList input:checked").map(x => x.value);
@@ -901,7 +1006,7 @@
       const nt = norm(f.title);
       if (knownUrls.has(f.link) || qUrls.has(f.link) || knownTitles.has(nt) || qTitles.has(nt)) continue;
       if (fs.score < E.FIT_THRESHOLD || !fs.section) { filtered++; continue; }
-      scored.push(Object.assign({}, f, { _score: fs.score, _section: fs.section }));
+      scored.push(Object.assign({}, f, { _score: fs.score, _section: fs.section, _fits: fs }));
     }
     scored.sort((a, b) => b._score - a._score);
     const picked = scored.slice(0, max);
@@ -909,7 +1014,7 @@
     for (const it of picked) {
       const koTitle = it.title_ko || (it.lang === "en" ? E.fallbackTitleKo(it.title) : it.title);
       const koDesc = it.desc_ko || (it.lang === "en" ? "" : (it.desc || ""));
-      const tr = E.transformCandidate(it, it._score, it._section, koTitle, koDesc);
+      const tr = E.transformCandidate(it, it._score, it._section, koTitle, koDesc, it._fits);
       const rawId = E.sha1(it.link + it.title).slice(0, 16);
       if (ALL_QUEUE.some(q => q.raw_id === rawId)) continue;
       const qid = ++PERSIST.seq.queue;
@@ -954,10 +1059,11 @@
     return `<div class="queue-item">
       <div class="q-top">
         <span class="kicker"><span class="tag">${esc(it.section)}</span><span>${esc(it.source_name || "")}</span><span>${esc(it.published_at || "")}</span></span>
-        <span class="scorebar">적합도 ${Math.round(it.score || 0)} <i style="--v:${Math.round(it.score || 0)}"></i></span>
+        <span class="scorebar">철학 적합도 ${Math.round(it.score || 0)} <i style="--v:${Math.round(it.score || 0)}"></i></span>
         ${it.status === "published" ? '<span class="pill ok">발행됨</span>' : '<span class="pill wait">검수 대기</span>'}
       </div>
       <h4>${esc(it.title_ko || it.title || "")}</h4>
+      ${(it.phil_values || []).length ? '<div class="phil-line">매칭 가치 ' + valueChips(it.phil_values) + '</div>' : ""}
       ${(it.original_title && it.original_title !== it.title_ko) ? `<p class="orig">원제: ${esc(it.original_title)} ${link ? '· <a href="' + esc(link) + '" target="_blank" rel="noopener">원문 보기</a>' : ""}</p>` : (link ? `<p class="orig"><a href="${esc(link)}" target="_blank" rel="noopener">원문 보기</a></p>` : "")}
       <ol class="q-sum">${(it.summary || []).map(s => "<li>" + esc(s) + "</li>").join("")}</ol>
       ${it.perspective ? `<div class="q-persp"><b>아름다운학교신문 시각</b> — ${esc(it.perspective)}</div>` : ""}
@@ -1063,6 +1169,7 @@
   setMastDate();
   rebuildData();
   updateStats();
+  renderCharters();
   switchMod("portal");
   window.BnewsApp = { state: S, data: DATA, persist: PERSIST };
 })();

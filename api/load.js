@@ -5,7 +5,7 @@ module.exports = function (req, res) {
   send(res, 200, {
     ok: true, app: "아름다운학교신문 AI 신문방송 시스템", version: DATA.meta.version, sections: DATA.sections,
     articles: DATA.articles, queue: DATA.queue, recent_ingest: DATA.recent_ingest,
-    last_ingest: DATA.meta.last_ingest || null, sources: DATA.sources,
-    stats: { articles: DATA.articles.length, by_section, queue_pending: DATA.queue.length, threshold: E.FIT_THRESHOLD }
+    last_ingest: DATA.meta.last_ingest || null, sources: DATA.sources, philosophy: DATA.meta.philosophy || null, feed_snapshot: DATA.feedSnapshot,
+    stats: { articles: DATA.articles.length, by_section, queue_pending: DATA.queue.length, threshold: E.FIT_THRESHOLD, sources: DATA.sources.length, snapshot: DATA.feedSnapshot.length }
   });
 };

@@ -742,20 +742,63 @@
       ];
     }
     if (level === 1) extras.tags = finalTags;
+    const philosophy = fitScore(titles[0] || "", clean);
     return {
       ok: true, level, level_info: LEVEL_INFO[level], section, titles: titles.slice(0, 3), body, highlights, summary,
       youtube: yt, english_summary: enBrief, badges, tags: finalTags, keywords: kws, extras,
+      philosophy: { score: philosophy.score, values: philosophy.values, topValue: philosophy.topValue, matches: philosophy.matches },
       article_url_placeholder: placeholderUrl,
       meta: { author: author || "", org: org || "", youtube_url: youtubeUrl || "", date: today() },
       note: "이 결과는 입력하신 메모·보도자료의 사실만으로 내장 AI 엔진(추출·요약·재구성)이 생성했습니다. 새 사실을 지어내지 않으며, 최종 발행 전 데스크 확인을 권장합니다."
     };
   }
 
-  /* ── 글로벌·국가기관 자동 수집: 적합도 필터 + 재구성 ── */
+  /* ── 아름다운학교운동본부 철학·보도헌장 (school1004.net 공개 자료 근거) ── */
+  const PHILOSOPHY = {
+    name: "아름다운학교운동본부 철학 · 보도헌장",
+    slogan: "학교를 아름답게, 미래를 지속가능하게",
+    mission: "좋은 학교를 찾아 응원하고, 그 경험을 더 넓게 나눕니다. 비판보다 발견을, 경쟁보다 확산을.",
+    origin: "1990년대 말 '교실붕괴·학교붕괴'의 대안을 찾는 교육운동으로 시작해 2000년 5월 27개 교육단체 연합으로 창립했습니다. 2002년 비영리민간단체로 등록했고, 2022년 대한민국 ESG경영대상을 신설해 학교교육의 변화와 조직·지역사회의 지속가능한 변화를 함께 다룹니다.",
+    steps: [
+      { no: "01", name: "발견", text: "잘하고 있는 학교와 교사를 찾습니다." },
+      { no: "02", name: "격려", text: "현장의 의미 있는 변화를 응원합니다." },
+      { no: "03", name: "확산", text: "한 학교의 경험을 다른 학교와 나눕니다." }
+    ],
+    values: [
+      { key: "발견", en: "DISCOVERY", line: "비판보다 발견을 — 어려운 여건 속에서도 좋은 교육을 만들어가는 학교와 교사의 변화를 찾아 기록합니다.",
+        keys: { "학교":1, "학교교육":2, "교실":2, "수업":2, "수업혁신":3, "교육과정":3, "학생":1, "학생자치":3, "자치":2, "공간":1, "공간혁신":3, "학교공간":2, "작은학교":3, "농어촌":2, "도서벽지":3, "교육격차":3, "기초학력":3, "학력":2, "배움":2, "현장":1, "사례":1, "우수사례":2, "개선":1, "인성":2, "진로":2, "독서":1, "토론":1, "프로젝트":2, "탐구":2, "질문":1, "융합":1, "창의":1, "예술":1, "동아리":2, "방과후":2, "돌봄":2, "유아":2, "특수교육":2, "다문화":2, "장애":1, "소규모":2, "유학":2, "연수":1, "교원":1, "교사":2, "수업혁신":3, "평가":1, "기록":1, "성장":1, "회복":2, "관계회복":3, "학교문화":3, "책임규약":3, "민주":1, "어휘":1, "교과":1, "학습":1, "학습코칭":2, "공교육":2, "교육과정":3 } },
+      { key: "격려", en: "ENCOURAGEMENT", line: "경쟁보다 확산을 — 교사의 열정과 학생의 참여, 공동체의 협력을 응원하고 우수사례가 다른 학교의 출발점이 되게 나눕니다.",
+        keys: { "시상":3, "수상":3, "선정":2, "표창":3, "장관상":3, "교육감상":3, "대통령상":3, "국무총리상":3, "대상":2, "최우수":3, "우수":2, "장려":2, "공모":2, "공모전":2, "도전":1, "성과":2, "성과공유":3, "나눔":2, "확산":3, "사례공유":3, "우수사례":3, "격려":2, "축하":1, "발굴":2, "도약":1, "혁신":2, "협력":2, "연대":2, "봉사":1, "기부":1, "캠페인":1, "응원":1, "지원사업":1, "선도":2, "시범":1, "도입":1, "간담회":1, "성과공유회":3, "시상식":3 } },
+      { key: "지속가능", en: "SUSTAINABILITY", line: "배운 오늘이 지속가능한 내일로 — ESG·SDGs·탄소중립·생태전환교육, 기후위기 대응을 학교 현장의 실천과 연결합니다.",
+        keys: { "기후":3, "기후변화":3, "기후위기":4, "탄소":3, "탄소중립":4, "온실가스":3, "감축":2, "재생에너지":3, "태양광":3, "에너지":2, "전기요금":2, "자립":2, "생태":3, "생태전환":4, "생태계":3, "생물다양성":4, "환경":2, "환경교육":4, "환경안전":3, "친환경":3, "순환경제":4, "재활용":2, "자원순환":3, "폐기물":2, "플라스틱":2, "미세먼지":2, "대기":1, "수질":2, "물":1, "해양":2, "갯벌":2, "산림":2, "산불":2, "숲":1, "국립공원":2, "기상":2, "엘니뇨":3, "라니냐":3, "가뭄":2, "홍수":2, "이상기상":3, "재난":2, "esg":4, "sdgs":4, "지속가능":3, "지속가능발전":4, "지속가능경영":3, "사회적책임":3, "지배구조":2, "녹색":2, "그린":1, "넷제로":3, "climate":3, "carbon":3, "emission":3, "biodiversity":3, "ocean":2, "renewable":2, "environment":2, "water":2, "wildfire":3, "flood":2, "el niño":3, "el nino":3, "sustainability":3, "sustainable":3 } },
+      { key: "미래역량", en: "FUTURE CAPABILITY", line: "현장의 경험을 AI 시대의 역량으로 — AI·디지털·에듀테크, 학습이력·디지털 배지가 배움과 수업을 바꾸는 실제와 윤리를 함께 봅니다.",
+        keys: { "ai":4, "인공지능":4, "생성형":3, "챗봇":2, "에이전틱":3, "에듀테크":4, "디지털":2, "디지털교육":4, "디지털배지":4, "디지털 배지":4, "배지":2, "open badges":4, "학습이력":4, "학습이력관리":5, "세듀넷":5, "온라인교육":2, "온라인 과정":2, "자격":2, "자격증":2, "sw":2, "소프트웨어":2, "코딩":2, "컴퓨팅":2, "정보교육":3, "데이터":2, "로봇":2, "피지컬":2, "반도체":2, "해커톤":3, "플랫폼":1, "스마트":2, "인공지능기본법":4, "ai기본법":4, "모두의 ai":4, "모두아이":3, "프롬프트":2, "메타버스":2, "가상융합":2, "xr":2, "vr":1, "클라우드":1, "사이버보안":2, "개인정보":2, "딥페이크":3, "연구개발":1, "특허":1, "스타트업":1, "창업":1, "인공지능":4, "artificial intelligence":4, "digital":1, "edtech":4, "badge":2, "data":1, "robot":2 } },
+      { key: "공동체", en: "COMMUNITY", line: "함께 만드는 학교 — 학생·교직원·학부모·지역사회가 함께 참여하고 존중·협력하는 학교공동체의 목소리를 담습니다.",
+        keys: { "공동체":3, "학교공동체":4, "마을":2, "지역":2, "지역사회":3, "주민":2, "학부모":2, "학부모회":2, "지자체":2, "지방정부":2, "협력":2, "협약":2, "협의체":2, "거버넌스":2, "돌봄":2, "통합돌봄":3, "복지":2, "인권":2, "장애인":2, "다문화":2, "포용":2, "평화":3, "공존":3, "연대":2, "세대":1, "시민":1, "참여":2, "자원봉사":2, "봉사":1, "기부":1, "나눔":1, "교육청":2, "대학":1, "기관":1, "국제교류":2, "세계시민":3, "인성":1, "존중":2, "배려":2, "회복":1, "소통":2, "주민자치":2, "공청회":1, "패널":1, "위원회":1, "유네스코학교":3, "유니세프":2, "unicef":2, "oecd":1, "유네스코":1, "unesco":1, "코뮌":1, "community":2, "peace":2, "inclusion":2, "volunteer":1 } }
+    ],
+    charter: [
+      { no: 1, title: "비판보다 발견", text: "문제가 있는 학교를 지적하기보다, 어려운 여건 속에서도 아이들을 위해 좋은 교육을 만들어가는 학교와 교사를 찾아 보도한다." },
+      { no: 2, title: "경쟁보다 확산", text: "한 학교의 좋은 변화를 다른 학교가 이어갈 수 있도록 사실과 맥락을 충실히 전하고, 수상·순위 경쟁을 부추기지 않는다." },
+      { no: 3, title: "배운 오늘이 지속가능한 내일로", text: "기후위기·탄소중립·ESG·SDGs·생태전환교육을 학교 현장의 실천과 연결해 보도한다." },
+      { no: 4, title: "현장의 경험을 AI 시대의 역량으로", text: "AI·디지털·에듀테크, 학습이력·디지털 배지가 학생의 배움과 교사의 수업을 어떻게 바꾸는지 그 실제와 윤리를 함께 보도한다." },
+      { no: 5, title: "함께 만드는 학교", text: "학생·교사·학부모·지역사회가 함께 참여하고 서로 존중하는 학교공동체의 목소리를 담는다." },
+      { no: 6, title: "사실만, 출처와 함께", text: "확인된 공개 자료의 사실만 사용하고, 출처 기관·원문 링크·날짜를 밝히며, 확인되지 않은 내용은 '확인 필요'로 표시한다." },
+      { no: 7, title: "AI 활용의 투명성", text: "AI는 수집·정리·번역·재구성을 돕는 도구이며, 최종 책임은 편집데스크와 발행인에게 있다. AI가 재구성한 기사임을 밝히고 새 사실을 지어내지 않는다." },
+      { no: 8, title: "투명한 운영과 독립성", text: "후원·광고는 보도·심사·수상에 영향을 주지 않으며, 기사와 광고를 구분해 표시한다." }
+    ],
+    areas: {
+      award: ["교육과정", "학교공동체", "시설환경", "생태·환경교육"],
+      esg: ["보고서 보유 기관: 환경·사회·지배구조 공시", "보고서 미보유 기관: 추진동기·적합성·독창성·참여·지속가능성·변화와 기대효과"],
+      ai: ["수업설계", "업무혁신", "콘텐츠 제작", "윤리·안전"],
+      path: ["교육", "자격", "프로젝트", "활동"]
+    }
+  };
+  const VALUE_SECTION = { "발견": "지역·현장학교", "격려": "아름다운학교대상", "지속가능": "ESG·지속가능", "미래역량": "AI·에듀테크", "공동체": "지역·현장학교" };
+  /* 섹션 분류용 그룹 (면 배정) */
   const FIT_GROUPS = {
-    "ESG·지속가능": { "기후":3, "기후변화":3, "기후위기":4, "탄소":3, "탄소중립":4, "온실가스":3, "재생에너지":3, "태양광":2, "산불":3, "산림":2, "생물다양성":3, "미세먼지":2, "폐기물":2, "해양":2, "생태":2, "환경":2, "esg":4, "지속가능":3, "지속가능경영":3, "사회적책임":3, "상생":2, "지배구조":2, "climate":3, "carbon":3, "emission":3, "biodiversity":3, "ocean":2, "renewable":2, "environment":2, "climate action":3, "water":2, "wildfire":3, "flood":2, "el niño":3, "el nino":3, "엘니뇨":3, "가뭄":2, "홍수":2 },
-    "AI·에듀테크": { "ai":4, "인공지능":4, "에듀테크":4, "디지털교육":4, "디지털":2, "해커톤":3, "소프트웨어":2, "sw":2, "학습이력":4, "학습이력관리":5, "세듀넷":5, "디지털배지":4, "디지털 배지":4, "badge":2, "open badges":3, "온라인교육":2, "온라인 과정":2, "자격증":2, "챗gpt":2, "notebooklm":2, "artificial intelligence":4, "digital":1, "정보교육":3, "컴퓨팅":2, "로봇":2, "데이터":2 },
-    "정책·교육청": { "교육부":4, "교육청":4, "시도교육청":5, "교육감":3, "정책":3, "제도":2, "개정":2, "법안":2, "예산":2, "정부":2, "정책브리핑":3, "공고":2, "협약":2, "공시":2, "재정":3, "교부금":3, "수능":2, "입시":2, "학사":2, "교육계획":3, "교육":2, "발표":1, "추진":1, "policy":2, "ministry of education":3, "출범":1, "위원회":1 },
+    "ESG·지속가능": { "기후":3, "기후변화":3, "기후위기":4, "탄소":3, "탄소중립":4, "온실가스":3, "재생에너지":3, "태양광":2, "산불":3, "산림":2, "생물다양성":3, "미세먼지":2, "폐기물":2, "해양":2, "생태":2, "환경":2, "esg":4, "지속가능":3, "지속가능경영":3, "사회적책임":3, "상생":2, "지배구조":2, "climate":3, "carbon":3, "emission":3, "biodiversity":3, "ocean":2, "renewable":2, "environment":2, "climate action":3, "water":2, "wildfire":3, "flood":2, "el niño":3, "el nino":3, "엘니뇨":3, "가뭄":2, "홍수":2, "순환경제":3, "생태관광":2, "지속가능발전":4, "sdgs":4 },
+    "AI·에듀테크": { "ai":4, "인공지능":4, "에듀테크":4, "디지털교육":4, "디지털":2, "해커톤":3, "소프트웨어":2, "sw":2, "학습이력":4, "학습이력관리":5, "세듀넷":5, "디지털배지":4, "디지털 배지":4, "badge":2, "open badges":3, "온라인교육":2, "온라인 과정":2, "자격증":2, "챗gpt":2, "notebooklm":2, "artificial intelligence":4, "digital":1, "정보교육":3, "컴퓨팅":2, "로봇":2, "데이터":2, "피지컬":2, "에이전틱":3, "디지털 배지":4, "배지":2 },
+    "정책·교육청": { "교육부":4, "교육청":4, "시도교육청":5, "교육감":3, "정책":3, "제도":2, "개정":2, "법안":2, "예산":2, "정부":2, "정책브리핑":3, "공고":2, "협약":2, "공시":2, "재정":3, "교부금":3, "수능":2, "입시":2, "학사":2, "교육계획":3, "교육":2, "발표":1, "추진":1, "policy":2, "ministry of education":3, "출범":1, "위원회":1, "공청회":2, "기본법":2, "국가교육위원회":4, "인구전략":2 },
     "지역·현장학교": { "학교":2, "학생":2, "교사":2, "교원":2, "학부모":2, "수업":2, "교육과정":3, "공간혁신":3, "마을":2, "지역":2, "현장":2, "작은학교":2, "도서벽지":2, "돌봄":1, "진로":2, "독서":1, "생태학교":2, "여름방학":1, "방과후":2, "동아리":2, "유니세프":3, "unicef":3, "아동":2, "어린이":2, "청소년":2, "school":2, "education":3, "student":2, "teacher":2, "learning":2, "refugee":1, "children":1, "초등":2, "중학":2, "고등":2, "학년":1 },
     "아름다운학교대상": { "아름다운학교":5, "아름다운학교대상":6, "esg경영대상":5, "시상식":3, "수상":2, "선정":2, "장관상":3, "교육감상":3 }
   };
@@ -770,33 +813,65 @@
     }
     return countOcc(text, k);
   }
-  function fitScore(title, desc) {
+  /* 5대 핵심 가치별 점수(운동본부 철학 적합도) */
+  function valueScore(title, desc) {
     const text = ((title || "") + " " + (desc || "")).toLowerCase();
     const tLow = (title || "").toLowerCase();
+    const raw = {}, norm = {};
+    for (const v of PHILOSOPHY.values) {
+      let s = 0;
+      for (const kw of Object.keys(v.keys)) {
+        const k = kw.toLowerCase();
+        const c = countKw(text, k);
+        if (c) { const ct = countKw(tLow, k); const w = v.keys[kw]; s += w * Math.min(4, ct * 2 + (c - ct)); }
+      }
+      raw[v.key] = s;
+    }
+    const maxRaw = Math.max.apply(null, Object.keys(raw).map(k => raw[k]).concat([0]));
+    let total = 0;
+    for (const v of PHILOSOPHY.values) { norm[v.key] = maxRaw > 0 ? Math.round(100 * raw[v.key] / maxRaw) : 0; total += raw[v.key]; }
+    return { raw: raw, norm: norm, total: total };
+  }
+  function fitScore(title, desc) {
+    const text = ((title || "") + " " + (desc || ""));
+    const low = text.toLowerCase(); const tLow = (title || "").toLowerCase();
     const cats = {};
     for (const cat of Object.keys(FIT_GROUPS)) {
       let raw = 0;
       for (const kw of Object.keys(FIT_GROUPS[cat])) {
         const k = kw.toLowerCase();
-        const c = countKw(text, k);
+        const c = countKw(low, k);
         if (c) { const ct = countKw(tLow, k); raw += FIT_GROUPS[cat][kw] * (ct * 2 + (c - ct)); }
       }
       cats[cat] = raw;
     }
-    const total = Object.values(cats).reduce((a, b) => a + b, 0);
-    if (total <= 0) return { score: 0, section: null, cats };
-    const score = Math.round(100 * (1 - Math.exp(-total / 14)));
+    const vs = valueScore(title, desc);
+    const catTotal = Object.keys(cats).reduce((a, k) => a + cats[k], 0);
+    const total = vs.total * 2 + catTotal;
+    if (total <= 0) return { score: 0, section: null, cats: cats, values: vs.norm, rawValues: vs.raw, topValue: null, matches: [] };
+    const score = Math.min(100, Math.round(100 * (1 - Math.exp(-total / 55))));
+    let topValue = null, mx = 0;
+    for (const v of PHILOSOPHY.values) if (vs.raw[v.key] > mx) { mx = vs.raw[v.key]; topValue = v.key; }
+    const matches = PHILOSOPHY.values.filter(v => vs.raw[v.key] > 0 && vs.norm[v.key] >= 55)
+      .sort((a, b) => vs.raw[b.key] - vs.raw[a.key]).map(v => v.key).slice(0, 3);
+    if (!matches.length && topValue) matches.push(topValue);
     let best = "지역·현장학교";
     for (const k of Object.keys(cats)) if (cats[k] > cats[best]) best = k;
-    return { score, section: best, cats };
+    if (cats[best] === 0 && topValue) best = VALUE_SECTION[topValue] || "지역·현장학교";
+    return { score: score, section: best, cats: cats, values: vs.norm, rawValues: vs.raw, topValue: topValue, matches: matches };
   }
   const PERSPECTIVE = {
-    "ESG·지속가능": "이번 소식은 국내 학교와 기관의 기후위기 대응, 탄소중립 실천, ESG 경영에 참고할 수 있는 사례다. 아름다운학교신문은 관련 동향을 계속 추적해 학교 현장에 주는 시사점을 짚고, 아름다운학교TV 영상과 후속 기사로 이어서 소개한다.",
-    "AI·에듀테크": "이번 소식은 학교 현장의 AI·디지털 교육과정과 학습이력·디지털 배지 운영에 참고할 수 있는 자료다. 아름다운학교신문은 AI 활용이 학생의 배움과 평가, 교사의 수업 설계를 어떻게 바꾸는지 취재해 아름다운학교TV 영상과 함께 전한다.",
-    "정책·교육청": "이번 발표는 학교 현장의 교육과정과 예산·행정 운용에 직접 닿는 정책 소식이다. 아름다운학교신문은 후속 지침과 현장 적용 과정을 지켜보며, 아름다운학교대상 수상 학교의 실천 사례와 견주어 취재한다.",
-    "지역·현장학교": "이번 소식은 국내 학교와 지역사회의 교육 실천에 참고할 수 있는 현장 사례다. 아름다운학교신문은 해외 교육·기후교육 소식을 꾸준히 소개하며, 아름다운학교대상 수상 학교의 우수 사례와 나란히 비추어 전한다.",
-    "아름다운학교대상": "이번 소식은 아름다운학교대상·대한민국 ESG경영대상 수상 학교와 기관의 실천 사례와 이어지는 소식이다. 아름다운학교신문은 학교 현장의 변화를 기록하고 다른 학교와 나누는 일을 계속해 나간다."
+    "ESG·지속가능": "운동본부 철학 '지속가능(배운 오늘이 지속가능한 내일로)'의 관점에서 보면, 이번 소식은 학교의 기후위기 대응·탄소중립·생태전환교육과 ESG 실천에 참고할 사례다. 아름다운학교신문은 학교 현장에 주는 시사점을 짚고 후속 취재와 아름다운학교TV 영상으로 이어간다.",
+    "AI·에듀테크": "운동본부 철학 '미래역량(현장의 경험을 AI 시대의 역량으로)'의 관점에서 보면, 이번 소식은 학교의 AI·디지털 교육과정과 학습이력·디지털 배지 운영에 참고할 자료다. 아름다운학교신문은 AI가 학생의 배움과 평가, 교사의 수업 설계를 어떻게 바꾸는지, 그 윤리와 함께 취재한다.",
+    "정책·교육청": "이번 발표는 학교 현장의 교육과정과 예산·행정 운용에 직접 닿는 정책 소식이다. 아름다운학교신문은 운동본부 철학 '발견(비판보다 발견)'의 관점에서 후속 지침과 현장 적용 과정을 지켜보며, 아름다운학교대상 수상 학교의 실천 사례와 견주어 취재한다.",
+    "지역·현장학교": "운동본부 철학 '발견(비판보다 발견)'과 '공동체(함께 만드는 학교)'의 관점에서 보면, 이번 소식은 국내외 학교와 지역사회의 교육 실천에 참고할 현장 사례다. 아름다운학교신문은 한 학교의 경험이 다른 학교의 출발점이 되도록 사례를 기록하고 나눈다.",
+    "아름다운학교대상": "이번 소식은 아름다운학교대상·대한민국 ESG경영대상 수상 학교와 기관의 실천 사례와 이어지는 소식이다. 아름다운학교신문은 '경쟁보다 확산'의 원칙으로 학교 현장의 변화를 기록하고 다른 학교와 나누는 일을 계속해 나간다."
   };
+  function perspectiveFor(section, matches) {
+    const base = PERSPECTIVE[section] || PERSPECTIVE["지역·현장학교"];
+    if (matches && matches.length) return "운동본부 5대 가치(" + matches.join("·") + ")로 이어지는 소식이다. " + base;
+    return base;
+  }
   function fallbackTitleKo(enTitle) {
     const kws = EN_GLOSSARY.filter(([ko, en]) => String(enTitle || "").toLowerCase().includes(en.toLowerCase())).map(([ko]) => ko).slice(0, 3);
     return kws.length ? kws.join("·") + " — 국제기구 보도" : "국제기구 보도: " + String(enTitle || "").slice(0, 50);
@@ -808,12 +883,13 @@
     parts.push("원문 출처: " + sourceName + " (" + dateIso + ") · " + sourceUrl + " — 이 기사는 " + sourceName + " 공개 보도를 바탕으로 아름다운학교신문 AI 편집 데스크가 " + (lang === "en" ? "한국어로 번역·" : "") + "재구성한 것입니다.");
     return parts.join("\n\n");
   }
-  function transformCandidate(raw, score, section, koTitle, koDesc) {
+  function transformCandidate(raw, score, section, koTitle, koDesc, fits) {
     const lang = raw.lang || "en";
     const dateIso = raw.date || today();
     const titleKo = String(koTitle || "").trim() || raw.title;
     const descKo = String(koDesc || "").trim();
-    const perspective = PERSPECTIVE[section] || PERSPECTIVE["지역·현장학교"];
+    const phi = fits || fitScore(titleKo, descKo || raw.desc || "");
+    const perspective = perspectiveFor(section, phi.matches);
     const bodyKo = composeGlobalBody(titleKo, descKo, perspective, raw.source_name, raw.link, dateIso, lang);
     const pSents = splitSentences(perspective);
     const descSents = descKo ? splitSentences(descKo) : [];
@@ -831,12 +907,14 @@
     const highlights = highlightSpans(mainBody, 4);
     const tags = keywords(titleKo + " " + descKo, 5);
     const yt = buildYoutube(titleKo, summary, highlights, section, tags, "https://www.school1004.net/ai-newsroom/{발행번호}", "");
-    const note = lang === "en" ? "영문 원문 → 한국어 번역(빌드 시 공개 번역 API) + 용어 후편집" : "국문 원문 → AI 재구성(번역 없음)";
+    const note = lang === "en" ? "영문 원문 → 한국어 번역·재구성 + 운동본부 5대 가치 관점 해설" : "국문 원문 → AI 재구성(번역 없음) + 운동본부 5대 가치 관점 해설";
     return {
       source_key: raw.source_key, source_name: raw.source_name, source_kind: raw.source_kind,
       original_title: raw.title, original_url: raw.link, original_lang: lang,
-      published_at: dateIso, score, section, title_ko: titleKo, body_ko: bodyKo,
+      published_at: dateIso, score: score, section: section, title_ko: titleKo, body_ko: bodyKo,
       summary: summary.slice(0, 3), highlights, perspective,
+      phil_score: score, phil_values: phi.matches || [], phil_top: phi.topValue || "",
+      phil_detail: phi.values || {},
       shortform: { video_title: yt.video_title, scenes: yt.scenes, description: yt.description, pinned_comment: yt.pinned_comment },
       translation_note: note, tags
     };
@@ -973,10 +1051,18 @@
       "너는 아름다운학교신문·아름다운학교TV의 4단계 AI 뉴스룸 편집 에이전트다.",
       "직무 단계: " + L.name + " — " + L.focus,
       "",
-      "[절대 원칙]",
+      "[절대 원칙 — 아름다운학교운동본부 철학·보도헌장]",
       "- 입력한 현장 메모·보도자료에 적힌 사실만 사용한다. 없는 수치·기관명·인용문을 지어내지 않는다(환각 0%).",
       "- 사실이 불확실하면 [확인 필요]로 표시한다.",
       "- 한국어 본문은 신문 지면체(간결·객관)로 쓰고, 문단은 3~4개로 나눈다.",
+      "- 출처 기관·원문 링크·날짜를 밝히고, AI가 재구성한 기사임을 명시한다.",
+      "",
+      "[아름다운학교운동본부 5대 핵심 가치 — 기사 관점·해설에 반영]",
+      "- 발견: 비판보다 발견을. 어려운 여건 속에서도 좋은 교육을 만들어가는 학교와 교사의 변화를 찾아 기록한다.",
+      "- 격려: 경쟁보다 확산을. 교사의 열정·학생의 참여·공동체의 협력을 응원하고 우수사례를 나눈다.",
+      "- 지속가능: 배운 오늘이 지속가능한 내일로. 기후위기·탄소중립·ESG·SDGs·생태전환교육을 학교 실천과 연결한다.",
+      "- 미래역량: 현장의 경험을 AI 시대의 역량으로. AI·디지털·학습이력·디지털 배지의 실제와 윤리를 함께 본다.",
+      "- 공동체: 함께 만드는 학교. 학생·교사·학부모·지역사회의 참여와 존중을 담는다.",
       "",
       "[입력 메모]",
       memo || "(현장 메모를 입력하세요)",
@@ -998,9 +1084,9 @@
   const API = {
     sha1, tokenize, tokenizeQuery, bm25Rank, splitSentences, answerFromArticles,
     generateDraft, highlightSpans, summarize, keywords, guessSection, numSnippets, trim,
-    buildYoutube, buildBadges, ob3, fitScore, transformCandidate, composeGlobalBody, fallbackTitleKo,
+    buildYoutube, buildBadges, ob3, fitScore, valueScore, transformCandidate, composeGlobalBody, fallbackTitleKo, perspectiveFor,
     supportShare, buildInfographic, buildCsvRows, toCsv, buildPptOutline, buildComic, buildAiStudioPrompt,
-    PERSPECTIVE, FIT_THRESHOLD, EN_GLOSSARY, LEVEL_INFO, sentenceSplit: splitSentences,
+    PERSPECTIVE, FIT_THRESHOLD, FIT_GROUPS, PHILOSOPHY, VALUE_SECTION, EN_GLOSSARY, LEVEL_INFO, sentenceSplit: splitSentences,
     today, nowIso, slugify, SECTION_VISUAL
   };
   if (typeof module !== "undefined" && module.exports) module.exports = API;

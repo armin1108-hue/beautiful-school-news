@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>아름다운학교신문 · 아름다운학교TV — AI 신문방송 웹/앱</title>
-<meta name="description" content="사단법인 아름다운학교운동본부 공식 AI 신문방송 · 부설 아름다운학교TV — 독자 포털, 자사 기사 기반 AI 지식검색(환각 0%), 4단계 AI 뉴스룸 CMS, NotebookLM 제작 도우미, 교육·정책·글로벌 자동 수집, 학교·기관·기자 수익공유 허브">
+<meta name="description" content="사단법인 아름다운학교운동본부 공식 AI 신문방송 · 부설 아름다운학교TV — 운동본부 철학·보도헌장, 기사 73건, 30개 취재원·156건 자동 수집 스냅샷, 자사 기사 기반 AI 지식검색(환각 0%), 4단계 AI 뉴스룸 CMS, NotebookLM 제작 도우미, 학교·기관·기자 수익공유 허브">
 <meta name="theme-color" content="#f4efe4">
 <meta property="og:site_name" content="아름다운학교신문 · 아름다운학교TV">
 <meta property="og:title" content="아름다운학교신문 · 아름다운학교TV — AI 신문방송 웹/앱">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="./assets/styles.css?v=1.2">
+<link rel="stylesheet" href="./assets/styles.css?v=1.3">
 </head>
 <body>
 
@@ -80,6 +80,7 @@
 <main>
   <!-- ① 독자 포털 -->
   <section class="view on wrap" id="view-portal" role="tabpanel" aria-labelledby="tab-portal">
+    <div id="charterPortal"></div>
     <div id="portalIndex">
       <div class="secbar" id="sectionBar" role="group" aria-label="지면 섹션"></div>
       <div id="portalLead"></div>
@@ -156,13 +157,17 @@
   <!-- ④ 글로벌·국가기관 자동 수집 -->
   <section class="view wrap" id="view-ingest" role="tabpanel" aria-labelledby="tab-ingest">
     <div class="view-head">
-      <h2>교육·정책·글로벌 자동 뉴스 수집·업로드</h2>
-      <p>대한민국 정책브리핑(교육부·각 부처)·교육부·시도교육청·UN News · UNEP · UNESCO 공개 피드를 모아 <b>교육·ESG·AI·정책·지역 적합도</b>를 채점하고, 해외 소식은 <b>한국어 번역 + 「아름다운학교신문 시각」(국내 학교·교육청·기관 시사점) + 3줄 요약 + 형광펜 + 아름다운학교TV 60초 대본</b>으로 재구성합니다. 모드에 따라 자동 업로드하거나 4단계 데스크 검수 대기열에 올립니다.</p>
+      <h2>교육·정책·환경·AI·글로벌 자동 뉴스 수집·업로드</h2>
+      <p><b>국내외 30개 취재원</b>(국내 국가기관·9개 시도교육청·교육연구기관·환경기관·AI 기관·UN News·UNESCO·UNEP·UNICEF·OECD·1EdTech)의 공개 보도·보도자료를 모아 <b>아름다운학교운동본부 5대 핵심 가치(발견·격려·지속가능·미래역량·공동체) 적합도</b>를 채점하고, 해외 소식은 <b>한국어 번역 + 「아름다운학교신문 시각」(운동본부 철학 관점 해설) + 3줄 요약 + 형광펜 + 아름다운학교TV 60초 대본</b>으로 재구성합니다. 모드에 따라 자동 업로드하거나 4단계 데스크 검수 대기열에 올립니다.</p>
     </div>
+    <div id="charterIngest"></div>
+    <h3 style="font-family:var(--serif);margin:14px 0 4px;font-size:18px">취재원 스냅샷 둘러보기 <span class="pill">전체 스냅샷</span></h3>
+    <p class="tip">취재원 카테고리·기관별로 실제 배포된 뉴스를 골라 보고, 각 뉴스의 <b>운동본부 철학 적합도 점수</b>와 <b>매칭 가치</b>를 확인합니다. 점수가 높은 뉴스부터 [지금 수집·AI 재구성 실행]의 우선 대상이 됩니다.</p>
+    <div id="snapshotBrowser"></div>
     <div class="flow">
-      <div class="flow-step"><b>STEP 1</b><h5>수집</h5><p>정책브리핑·교육부·시도교육청 + UN News · UNEP · UNESCO 피드</p></div>
-      <div class="flow-step"><b>STEP 2</b><h5>적합도 필터</h5><p>교육·ESG·AI·정책·지역·아름다운학교 키워드 가중 점수 (기준 30점)</p></div>
-      <div class="flow-step"><b>STEP 3</b><h5>AI 재구성</h5><p>한국어 번역 · 아름다운학교신문 시각 · 3줄 요약 · 형광펜 · 숏폼 대본</p></div>
+      <div class="flow-step"><b>STEP 1</b><h5>수집</h5><p>30개 취재원 — 정책브리핑·교육부·9개 시도교육청·KEDI·KERIS·기후에너지환경부·산림청·기상청·과기정통부·NIPA + UN News · UNESCO · UNEP · UNICEF · OECD · 1EdTech</p></div>
+      <div class="flow-step"><b>STEP 2</b><h5>5대 가치 적합도 필터</h5><p>운동본부 철학 <b>발견·격려·지속가능·미래역량·공동체</b> 가중 점수 + 면 분류 (기준 30점)</p></div>
+      <div class="flow-step"><b>STEP 3</b><h5>AI 재구성</h5><p>한국어 번역 · 운동본부 철학 관점 「아름다운학교신문 시각」 · 3줄 요약 · 형광펜 · 숏폼 대본</p></div>
       <div class="flow-step"><b>STEP 4</b><h5>업로드</h5><p>자동 업로드 또는 데스크 검수 승인 후 포털·AI 검색에 반영</p></div>
     </div>
     <h3 style="font-family:var(--serif);margin:8px 0 4px;font-size:18px">수집 소스</h3>
@@ -183,11 +188,12 @@
     <div id="ingestResult"></div>
     <div id="queueWrap"></div>
     <div id="recentWrap"></div>
-    <p class="tip">※ 이 웹/앱은 2026-12-21 실제 공개 피드(정책브리핑·교육부·시도교육청·UN News·UNEP·UNESCO)에서 수집한 최신 스냅샷을 내장해 수집·적합도 필터·번역·재구성·검수·발행 전 과정을 브라우저에서 그대로 재현합니다. 운영에서는 같은 동작을 매일 아침 예약 작업(서버리스 <code>api/ingest</code>)으로 돌리고, 원문 기사 전문은 저작권·제휴 범위에 맞춰 요약·인용 중심으로 재구성합니다.</p>
+    <p class="tip">※ 이 웹/앱은 2026-12-22 수집한 <b>29개 취재원 공개 보도·보도자료 스냅샷 156건</b>을 내장해 수집·적합도 필터·번역·재구성·검수·발행 전 과정을 브라우저에서 그대로 재현합니다. 운영에서는 같은 동작을 매일 아침 예약 작업(서버리스 <code>api/ingest</code>)으로 돌리고, 원문 기사 전문은 저작권·제휴 범위에 맞춰 요약·인용 중심으로 재구성합니다.</p>
   </section>
 
   <!-- ⑤ 기관·기자 허브 -->
   <section class="view wrap" id="view-support" role="tabpanel" aria-labelledby="tab-support">
+    <div id="charterSupport"></div>
     <div class="view-head">
       <h2>학교·기관·기자 수익공유 허브</h2>
       <p>아름다운학교운동본부 × 한국교육연구소 × 아름다운학교신문이 학교·교육청·기관·기업의 자체 홍보를 돕습니다. <b>기관 파견 홍보기자(A트랙)</b>와 <b>수익공유 독립·청년기자(B트랙)</b> 2-Track 요금제, <b>시장가 광고 단가표</b>를 확인하고 필요한 것을 신청해 주세요.</p>
@@ -229,8 +235,8 @@
   <div class="wrap">
     <div>
       <div><b>아름다운학교신문 · 아름다운학교TV</b> ｜ 사단법인 아름다운학교운동본부 ｜ 서울시 동대문구 난계로 250 경해빌딩 ｜ 대표전화 02-765-5778 ｜ beautischool@daum.net</div>
-      <div>AI 신문방송 웹/앱 — 발행인·상임대표 이인규 ｜ 연계: 아름다운학교운동본부(school1004.net) · 세듀넷(Open Badges 3.0) · 한국교육연구소 ｜ 기사 데이터: 제27회 아름다운학교대상·제5회 ESG경영대상 보도자료 및 수상 사례 38건 · 피드: 대한민국 정책브리핑 / 교육부·시도교육청 / UN News / UNEP / UNESCO</div>
-      <div class="foot-links"><a href="https://www.school1004.net" target="_blank" rel="noopener">school1004.net</a><span>·</span><a href="https://sedunet-education.vercel.app" target="_blank" rel="noopener">세듀넷</a><span>·</span><a href="https://github.com/armin1108-hue/beautiful-school-news" target="_blank" rel="noopener">GitHub 저장소</a><span>·</span><span>v1.0 웹 배포판</span></div>
+      <div>AI 신문방송 웹/앱 — 발행인·상임대표 이인규 ｜ 연계: 아름다운학교운동본부(school1004.net) · 세듀넷(Open Badges 3.0) · 한국교육연구소 ｜ 기사 데이터: 제27회 아름다운학교대상·제5회 ESG경영대상 보도자료·수상 사례 + 취재원 30종 스냅샷 156건 · 기사 73건 · 취재원: 대한민국 정책브리핑·교육부·9개 시도교육청·KEDI·KERIS·기후에너지환경부·산림청·기상청·과기정통부·NIPA·UN News·UNESCO·UNEP·UNICEF·OECD·1EdTech</div>
+      <div class="foot-links"><a href="https://www.school1004.net" target="_blank" rel="noopener">school1004.net</a><span>·</span><a href="https://sedunet-education.vercel.app" target="_blank" rel="noopener">세듀넷</a><span>·</span><a href="https://github.com/armin1108-hue/beautiful-school-news" target="_blank" rel="noopener">GitHub 저장소</a><span>·</span><span>v2.0 웹 배포판</span></div>
     </div>
     <div>© 아름다운학교신문 · 아름다운학교TV</div>
   </div>
@@ -246,8 +252,8 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="./data/bnews-data.js?v=1.2"></script>
-<script src="./assets/engine.js?v=1.2"></script>
-<script src="./assets/app.js?v=1.2"></script>
+<script src="./data/bnews-data.js?v=1.3"></script>
+<script src="./assets/engine.js?v=1.3"></script>
+<script src="./assets/app.js?v=1.3"></script>
 </body>
 </html>
