@@ -16,8 +16,11 @@
 | pc-08-ingest-run.png | 수집·AI 재구성 실행 결과 — 피드 156건 → 적합도 통과 135건 → 검수 대기 3건, 30개 소스 |
 | pc-09-cms-phil.png | 03 AI 뉴스룸 결과 — 「운동본부 철학 적합도」·매칭 가치 표시 |
 | pc-10-hub-charter.png | 05 수익공유 허브 상단 — 철학·보도헌장 + 허브 |
+| pc-11-snapshot-sedunet.png | 취재원 필터 「세듀넷(SeDuNet) (8)」 — 세듀넷 라이브 뉴스·공지 8건(2026-12-22 갱신, 스냅샷 164건) |
 | mobile-01-portal.png | 모바일 390×844 — 포털(철학 헌장·5대 가치) |
 | mobile-02-ai-search.png | 모바일 — AI 지식검색 신규 기사 인용 답변 |
 | mobile-03-ingest.png | 모바일 — 스냅샷 둘러보기(카테고리 필터·적합도·매칭 가치) |
 | mobile-04-hub.png | 모바일 — 허브(철학 헌장) |
 | mobile-05-newsroom.png | 모바일 — AI 뉴스룸 4단계 직무 선택 |
+
+> 2026-12-22 05:45 갱신: 취재원 「세듀넷(SeDuNet)」 스냅샷이 0건 → 8건(세듀넷 `/education/news` · `/news.json`)으로 채워져 전체 스냅샷이 156건 → 164건(30개 취재원 전원 활성)이 됐습니다. `pc-05`·`pc-08`은 갱신 전 캡처로 156건·29개로 표시됩니다. 최신 세듀넷 필터는 `pc-11-snapshot-sedunet.png`를 보세요.
