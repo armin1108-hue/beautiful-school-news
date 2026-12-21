@@ -760,6 +760,15 @@
   };
   const FIT_THRESHOLD = 30;
   function countOcc(text, k) { let c = 0, i = 0; while ((i = text.indexOf(k, i)) !== -1) { c++; i += k.length; } return c; }
+  /* 영문 키워드는 낱말 경계에서만 센다 — 'Strait' 안의 'ai', 'Swimming' 안의 'sw' 오탐 방지 */
+  function countKw(text, k) {
+    if (/^[a-z ]+$/.test(k)) {
+      const re = new RegExp("(^|[^a-z])" + k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?=[^a-z]|$)", "g");
+      let c = 0; while (re.exec(text)) { c++; if (re.lastIndex === 0) break; }
+      return c;
+    }
+    return countOcc(text, k);
+  }
   function fitScore(title, desc) {
     const text = ((title || "") + " " + (desc || "")).toLowerCase();
     const tLow = (title || "").toLowerCase();
@@ -768,8 +777,8 @@
       let raw = 0;
       for (const kw of Object.keys(FIT_GROUPS[cat])) {
         const k = kw.toLowerCase();
-        const c = countOcc(text, k);
-        if (c) { const ct = countOcc(tLow, k); raw += FIT_GROUPS[cat][kw] * (ct * 2 + (c - ct)); }
+        const c = countKw(text, k);
+        if (c) { const ct = countKw(tLow, k); raw += FIT_GROUPS[cat][kw] * (ct * 2 + (c - ct)); }
       }
       cats[cat] = raw;
     }

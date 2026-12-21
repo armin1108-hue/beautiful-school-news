@@ -228,7 +228,7 @@ PRESS_META = {
              tags=['홍남초등학교','홍성','아름다운학교대상','충청남도교육감상','AI 한마당','에듀테크']),
  '3-20': dict(section=S_LOCAL, slug='gibuk-elem-letters', badge='제27회 아름다운학교대상 · 포항 기북초 손편지 활동 인증',
              tags=['기북초등학교','포항','아름다운학교대상','경상북도교육감상','어린이 문화패스','손편지']),
- '3-22': dict(section=S_LOCAL, slug='jeju-girls-high', badge='제27회 아름다운학교대상 · 제주여고 수업 환류 활동 인증',
+ '3-22': dict(section=S_AI, slug='jeju-girls-high', badge='제27회 아름다운학교대상 · 제주여고 수업 환류 활동 인증',
              tags=['제주여자고등학교','제주','아름다운학교대상','제주특별자치도교육감상','워드클라우드','수업 환류']),
  '3-26': dict(section=S_AI, slug='suryun-mid-ai-steam', badge='제27회 아름다운학교대상 · 성주 수륜중 AI-STEAM 활동 인증',
              tags=['수륜중학교','성주','아름다운학교대상','아름다운학교운동본부 대표상','AI-STEAM','국악 오케스트라']),
