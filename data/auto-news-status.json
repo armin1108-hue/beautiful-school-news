@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-22T14:24:24.769287Z",
+  "checked_at": "2026-12-22T20:54:51.881328Z",
   "interval_hours": 3,
-  "accepted_total": 1714,
-  "new_items": 248,
+  "accepted_total": 1786,
+  "new_items": 72,
   "sources_ok": 33,
   "sources_total": 33,
   "sources": [
@@ -28,13 +28,13 @@
       "key": "cne_edu",
       "name": "충청남도교육청",
       "ok": true,
-      "accepted": 34
+      "accepted": 33
     },
     {
       "key": "esg_award",
       "name": "대한민국 ESG경영대상",
       "ok": true,
-      "accepted": 95
+      "accepted": 92
     },
     {
       "key": "forest",
@@ -46,13 +46,13 @@
       "key": "gbe_edu",
       "name": "경상북도교육청",
       "ok": true,
-      "accepted": 53
+      "accepted": 50
     },
     {
       "key": "gne_edu",
       "name": "경상남도교육청",
       "ok": true,
-      "accepted": 86
+      "accepted": 88
     },
     {
       "key": "goe_edu",
@@ -76,7 +76,7 @@
       "key": "jje_edu",
       "name": "제주특별자치도교육청",
       "ok": true,
-      "accepted": 93
+      "accepted": 92
     },
     {
       "key": "kedi",
@@ -88,19 +88,19 @@
       "key": "keri",
       "name": "한국교육연구소(KERI)",
       "ok": true,
-      "accepted": 7
+      "accepted": 6
     },
     {
       "key": "keris",
       "name": "한국교육학술정보원(KERIS)",
       "ok": true,
-      "accepted": 39
+      "accepted": 37
     },
     {
       "key": "kma",
       "name": "기상청",
       "ok": true,
-      "accepted": 10
+      "accepted": 7
     },
     {
       "key": "knps",
@@ -112,13 +112,13 @@
       "key": "korea_policy",
       "name": "대한민국 정책브리핑",
       "ok": true,
-      "accepted": 89
+      "accepted": 86
     },
     {
       "key": "mcee",
       "name": "기후에너지환경부(환경부)",
       "ok": true,
-      "accepted": 92
+      "accepted": 91
     },
     {
       "key": "moe",
@@ -130,7 +130,7 @@
       "key": "msit",
       "name": "과학기술정보통신부",
       "ok": true,
-      "accepted": 31
+      "accepted": 35
     },
     {
       "key": "necd",
@@ -142,19 +142,19 @@
       "key": "nipa",
       "name": "정보통신산업진흥원(NIPA)",
       "ok": true,
-      "accepted": 31
+      "accepted": 32
     },
     {
       "key": "oecd_edu",
       "name": "OECD Education",
       "ok": true,
-      "accepted": 34
+      "accepted": 35
     },
     {
       "key": "pen_edu",
       "name": "부산광역시교육청",
       "ok": true,
-      "accepted": 53
+      "accepted": 61
     },
     {
       "key": "sedunet",
@@ -190,7 +190,7 @@
       "key": "unesco",
       "name": "UNESCO 유네스코",
       "ok": true,
-      "accepted": 21
+      "accepted": 19
     },
     {
       "key": "unesco_kr",
