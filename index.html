@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+<script>if(location.hostname==="armin1108-hue.github.io"){location.replace("https://www.school1004.net/news/"+location.search+location.hash);}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>아름다운학교신문 · 아름다운학교TV — AI 신문방송 웹/앱</title>
-<meta name="description" content="아름다운학교운동본부 공식 AI 신문방송 · 부설 아름다운학교TV — 운동본부 철학·보도헌장, 기사 73건, 30개 취재원·164건 자동 수집 스냅샷, 자사 기사 기반 AI 지식검색(원문 근거 검색), 4단계 AI 뉴스룸 CMS, NotebookLM 제작 도우미, 학교·기관·기자 수익공유 허브">
-<meta name="theme-color" content="#f4efe4">
+<title>아름다운학교신문 | 학교의 좋은 변화를 잇다</title>
+<meta name="description" content="학교와 지역의 좋은 변화, ESG·지속가능교육과 AI 교육혁신을 기록합니다. 기사를 읽고, 작성하고, 발행 실적을 디지털 배지로 남겨 보세요.">
+<meta name="theme-color" content="#fdfdfb">
 <meta property="og:site_name" content="아름다운학교신문 · 아름다운학교TV">
 <meta property="og:title" content="아름다운학교신문 · 아름다운학교TV — AI 신문방송 웹/앱">
 <meta property="og:description" content="아름다운학교대상 · ESG·지속가능 · AI·에듀테크 · 지역·현장학교 · 정책·교육청 · 아름다운학교TV">
@@ -13,7 +14,7 @@
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./assets/styles.css?v=1.5">
-<link rel="stylesheet" href="./assets/official-news.css?v=20261222"></head>
+<link rel="stylesheet" href="./assets/official-news.css?v=20261222"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="./assets/reader.css?v=20261222-design"></head>
 <body>
 
 <!-- 아이콘 스프라이트 -->
@@ -44,28 +45,10 @@
   <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l7 3v5.5c0 4.5-2.8 7.7-7 9.5-4.2-1.8-7-5-7-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke-linecap="round"/></symbol>
 </svg>
 
-<header class="masthead">
-  <div class="wrap">
-    <div class="mast-top">
-      <span id="mastDate">2026년 12월 21일 월요일</span>
-      <span class="opt">제호 아름다운학교신문 · 아름다운학교TV ｜ 서울 동대문구 난계로 250</span>
-      <span class="opt">발행인·상임대표 이인규 ｜ 아름다운학교운동본부</span>
-      <span class="opt">웹판 WEB EDITION · <b id="onlineDot">ONLINE</b></span>
-    </div>
-    <nav class="official-news-nav" aria-label="기사 참여와 배지"><a href="https://www.school1004.net/">운동본부 홈페이지</a><a href="https://www.school1004.net/news/write.html">기사 쓰기</a><a href="https://www.school1004.net/news/my.html">내 기사·배지</a></nav><div class="nameplate">
-      <h1>아름다운학교신문 <span class="amp">·</span> 아름다운학교TV</h1>
-      <p class="sub"><b>아름다운학교운동본부 공식 AI 신문방송</b> · 부설 <b>아름다운학교TV</b> — 아름다운학교대상 · ESG·지속가능 · AI·에듀테크 · 지역·현장학교 · 정책·교육청</p>
-      <div class="mast-strip">
-        <span class="live"><i></i>AI ENGINE LIVE</span>
-        <span>기사 <b id="statArticles">0</b>건</span>
-        <span>면 <b>7</b>개</span>
-        <span>AI 검색 <b>원문 근거 검색</b></span>
-        <span>참여 <b>기사 작성·발행 배지</b></span>
-        <span>후원 정산 <b>기자 85%</b></span>
-      </div>
-    </div>
-  </div>
-</header>
+<a class="reader-skip" href="#readerRoot">본문 바로가기</a>
+<div id="readerProgress" class="reader-progress" role="progressbar" aria-label="기사 읽은 정도" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+<header class="reader-header"><div class="wrap"><div class="reader-utility"><a href="https://www.school1004.net/">아름다운학교운동본부</a><div class="reader-utility-right"><span id="mastDate" class="reader-date"></span><a href="https://www.school1004.net/news/my.html">내 기사·배지</a></div></div><div class="reader-logo-row"><a class="reader-brand" href="./"><img src="https://www.school1004.net/assets/images/brand-logo.png" alt="아름다운학교" width="88" height="58"><div class="reader-brand-copy"><h1>아름다운학교<span>신문</span></h1><p>좋은 학교를 발견하고, 응원하고, 함께 나눕니다</p></div></a><div class="reader-header-actions"><button id="readerSearchToggle" type="button" aria-expanded="false" aria-controls="readerSearchPanel">검색</button><button id="readerSaved" type="button" aria-pressed="false"><span id="readerSavedIcon"></span><span>저장한 기사</span><span id="readerSavedCount"></span></button><a class="reader-primary" href="https://www.school1004.net/news/write.html">기사 쓰기</a></div></div><section class="reader-search-panel" id="readerSearchPanel" hidden aria-label="기사 검색"><form id="readerSearchForm"><label>기사 검색<input id="readerSearchInput" type="search" maxlength="120" placeholder="학교 이름이나 관심 있는 주제를 검색해 보세요" autocomplete="off"></label><button type="submit" class="reader-primary">검색</button><button type="button" class="reader-outline" id="readerSearchClose">닫기</button></form><p>아름다운학교신문에 수록된 기사에서 찾습니다</p></section></div></header>
+<nav class="reader-services wrap" aria-label="신문 기능"><button type="button" data-reader-tool="portal" aria-pressed="true">뉴스</button><button type="button" data-reader-tool="research" aria-pressed="false">AI 데스크</button><button type="button" data-reader-tool="newsroom" aria-pressed="false">AI 기사 작성</button><button type="button" data-reader-tool="ingest" aria-pressed="false">취재 자료</button><button type="button" data-reader-tool="support" aria-pressed="false">수익·협력</button></nav><div class="reader-bar"><div class="wrap reader-bar-inner"><nav class="reader-sections" id="readerSections" aria-label="기사 분야"></nav><details class="reader-tool-menu"><summary>기자·편집 도구</summary><div><a href="https://www.school1004.net/news/write.html">기사 쓰기</a><a href="https://www.school1004.net/admin/news.html">편집자 심사</a><button type="button" data-reader-tool="research">기사 근거 검색</button><button type="button" data-reader-tool="newsroom">기사 초안 도구</button><button type="button" data-reader-tool="ingest">취재 자료 살펴보기</button></div></details></div></div>
 
 <nav class="modtabs" aria-label="시스템 모듈">
   <div class="modtabs-in" role="tablist">
@@ -113,7 +96,7 @@
   <section class="view wrap" id="view-newsroom" role="tabpanel" aria-labelledby="tab-newsroom">
     <div class="view-head">
       <h2>AI 뉴스룸 · 홍보기자 CMS</h2>
-      <p>현장 메모·보도자료와 유튜브 URL을 넣으면 <b>제목 3종 · 정제 본문 · 형광펜 · 3줄 요약 · 아름다운학교TV 60초 대본 · 유튜브 설명란(기사 링크 포함) · 영문 요약 · Open Badges 3.0 배지 2종 · 교차검증 · 팩트체크 7항목</b>을 한 번에 만듭니다. <b>수습 → 전임 → 전문 → 편집데스크</b> 4단계 직무에 따라 AI가 맡는 일이 달라지고, <b>NotebookLM 다중 제작 도우미</b>로 인포그래픽·엑셀(CSV)·PPT 목차·4~8컷 만화 콘티까지 원클릭으로 뽑습니다.</p>
+      <p>현장 메모·보도자료와 유튜브 URL을 넣으면 <b>제목 3종 · 정제 본문 · 형광펜 · 3줄 요약 · 아름다운학교TV 60초 대본 · 유튜브 설명란(기사 링크 포함) · 영문 요약 · 배지 기획 정보 2종 · 교차검증 · 팩트체크 7항목</b>을 한 번에 만듭니다. <b>수습 → 전임 → 전문 → 편집데스크</b> 4단계 직무에 따라 AI가 맡는 일이 달라지고, <b>NotebookLM 다중 제작 도우미</b>로 인포그래픽·엑셀(CSV)·PPT 목차·4~8컷 만화 콘티까지 원클릭으로 뽑습니다.</p>
     </div>
     <h3 class="sr">4단계 AI 직무 선택</h3>
     <div class="levels" id="levelBox" role="group" aria-label="4단계 AI 직무 선택기"></div>
@@ -224,23 +207,14 @@
           </select></label>
       </div>
       <label class="field"><span>문의 내용</span><textarea name="message" rows="3" placeholder="원하시는 일정, 대상 규모 등을 적어 주세요."></textarea></label>
-      <div class="actions"><button class="btn accent" type="submit">참여·상담 신청 보내기</button><span class="status" id="inqStatus" role="status"></span></div>
+      <div class="actions"><button class="btn accent" type="submit">상담 내용 정리하기</button><span class="status" id="inqStatus" role="status"></span></div>
     </form>
     <div id="inqResult"></div>
     <p class="tip">※ 정적(웹) 배포에서는 접수 내용이 이 브라우저에 저장되며, 서버리스 <code>api/inquiry</code>를 연결하면 담당자 DB로 바로 접수됩니다.</p>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div>
-      <div><b>아름다운학교신문 · 아름다운학교TV</b> ｜ 아름다운학교운동본부 ｜ 서울시 동대문구 난계로 250 경해빌딩 ｜ 대표전화 02-765-5778 ｜ beautischool@daum.net</div>
-      <div>AI 신문방송 웹/앱 — 발행인·상임대표 이인규 ｜ 연계: 아름다운학교운동본부(school1004.net) · 세듀넷(Open Badges 3.0) · 한국교육연구소 ｜ 기사 데이터: 제27회 아름다운학교대상·제5회 ESG경영대상 보도자료·수상 사례 + 취재원 30종 스냅샷 164건 · 기사 73건 · 취재원: 대한민국 정책브리핑·교육부·9개 시도교육청·KEDI·KERIS·기후에너지환경부·산림청·기상청·과기정통부·NIPA·UN News·UNESCO·UNEP·UNICEF·OECD·1EdTech</div>
-      <div class="foot-links"><a href="https://www.school1004.net" target="_blank" rel="noopener">school1004.net</a><span>·</span><a href="https://sedunet-education.vercel.app" target="_blank" rel="noopener">세듀넷</a><span>·</span><a href="https://github.com/armin1108-hue/beautiful-school-news" target="_blank" rel="noopener">GitHub 저장소</a><span>·</span><span>v2.0 웹 배포판</span></div>
-    </div>
-    <div>© 아름다운학교신문 · 아름다운학교TV</div>
-  </div>
-</footer>
+<footer class="reader-footer"><div class="wrap"><div><strong>아름다운학교신문</strong><p>학교를 아름답게, 미래를 지속가능하게<br>아름다운학교운동본부 · 서울시 동대문구 난계로 250 경해빌딩<br>02-765-5778 · beautischool@daum.net</p></div><nav aria-label="신문 운영"><a href="https://www.school1004.net/">운동본부 홈페이지</a><a href="https://www.school1004.net/news/write.html">기사 쓰기</a><a href="https://www.school1004.net/news/my.html">내 기사·배지</a><a href="https://www.school1004.net/admin/news.html">편집자 심사</a><a href="https://www.school1004.net/privacy.html">개인정보처리방침</a><a href="https://www.school1004.net/sponsor.html">후원하기</a></nav></div><div class="wrap"><details class="reader-charter" id="readerCharter"><summary>운동본부 철학·보도헌장</summary><div id="readerCharterContent"></div></details></div></footer><div class="reader-notice" id="readerNotice" role="status" aria-live="polite" hidden></div>
 
 <nav class="bottom-nav" aria-label="모바일 앱 내비게이션">
   <button type="button" data-mod="portal" aria-selected="true"><svg class="glyph"><use href="#i-home"></use></svg><span>포털</span></button>
@@ -254,6 +228,7 @@
 
 <script src="./data/bnews-data.js?v=1.5"></script>
 <script src="./assets/engine.js?v=20261222-official"></script>
-<script src="./assets/app.js?v=20261222-official"></script>
-<script src="./assets/official-news.js?v=20261222"></script></body>
+<script src="./assets/app.js?v=20261222-design"></script>
+<script src="./assets/reader.js?v=20261222-design"></script>
+<script src="./assets/official-news.js?v=20261222-design"></script></body>
 </html>

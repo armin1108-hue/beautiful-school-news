@@ -422,6 +422,7 @@
     try { history.replaceState(null, "", location.pathname + location.search); } catch (e) { /* ignore */ }
   }
   function renderPortal() {
+    if (window.BnewsReader) { window.BnewsReader.render(); return; }
     renderSectionBar();
     const cp = $("#charterPortal"); if (cp) cp.hidden = false;
     if (S.openId != null) {
@@ -662,6 +663,7 @@
     }
     box.innerHTML = html;
     $$("#researchResult [data-open]").forEach(b => b.addEventListener("click", () => {
+      if(window.BnewsReader){openArticle(b.dataset.open);switchMod('portal');return;}
       S.mod = "portal"; S.openId = Number(b.dataset.open); S.detail = { summary: true, marks: false, tv: true, badge: true };
       $$(".modtab").forEach(x => x.setAttribute("aria-selected", x.dataset.mod === "portal" ? "true" : "false"));
       $$(".bottom-nav button").forEach(x => x.setAttribute("aria-selected", x.dataset.mod === "portal" ? "true" : "false"));
@@ -942,7 +944,13 @@
 
   /* ── 발행 ── */
   function publishGenerated() {
-    location.href = "https://www.school1004.net/news/write.html";
+    const d = S.generated; if (!d) return;
+    const payload = {title:(d.titles||[])[S.chosenTitle]||(d.titles||[])[0]||'',body:d.body||'',
+      byline:(d.meta&&d.meta.author)||'',section:($("#pubSection")&&$("#pubSection").value)||d.section||'지역·현장학교',
+      summary:(d.summary||[]).join('\n'),sources:'AI 초안을 검토하고 실제 취재 자료·출처를 기입해 주세요'};
+    try { sessionStorage.setItem('school-news.compose-transfer.v1',JSON.stringify({createdAt:Date.now(),payload})); }
+    catch(error) { toast('초안을 전달하지 못했습니다. 원고를 복사한 뒤 기사 쓰기에서 입력해 주세요.'); return; }
+    location.href = "https://www.school1004.net/news/write.html?from=ai";
   }
 
   /* ── ④ 글로벌 자동 수집 ─────────────────────────────── */
@@ -1143,7 +1151,9 @@
           <small>${esc(r.section)} · ${esc(r.source_name)} · 적합도 ${Math.round(r.score || 0)} · ${esc(r.status)}</small></button>`).join("")}
     </div>`;
     $$("#recentWrap [data-article]").forEach(b => b.addEventListener("click", () => {
-      const id = Number(b.dataset.article); if (!articleById(id)) { toast("이 기사는 내장 아카이브에 없습니다."); return; }
+      const id = Number(b.dataset.article);
+      if(window.BnewsReader && (PERSIST.published||[]).some(a=>a.id===id)){window.BnewsReader.preview(id);return;}
+      if (!articleById(id)) { toast("이 기사는 내장 아카이브에 없습니다."); return; }
       S.mod = "portal"; S.section = "전체"; S.openId = id; S.detail = { summary: true, marks: false, tv: true, badge: true };
       switchMod("portal");
     }));
@@ -1167,9 +1177,9 @@
         const rec = { id: ++PERSIST.seq.inquiry, org: org.slice(0, 80), name: String(f.get("name") || "").trim().slice(0, 40), contact: contact.slice(0, 60), kind: String(f.get("kind") || "").slice(0, 60), message: String(f.get("message") || "").trim().slice(0, 600), created_at: E.nowIso() };
         PERSIST.inquiries.push(rec); savePersist(); rebuildData();
         st.textContent = "";
-        $("#inqResult").innerHTML = `<div class="success"><b>접수 완료 (번호 ${rec.id})</b> — 참여·상담 신청이 접수되었습니다. 담당자가 확인 후 연락드립니다.<br><span class="tiny">정적 웹 배포에서는 이 브라우저에 저장되며, 서버리스 api/inquiry 연결 시 담당자 DB로 접수됩니다.</span></div>`;
+        $("#inqResult").innerHTML = `<div class="success"><b>상담 메모 저장 (번호 ${rec.id})</b> — 이 브라우저에 상담할 내용을 저장했습니다. 실제 접수는 공식 협력 문의에서 진행해 주세요.<br><a href="https://www.school1004.net/institution-inquiry.html">공식 협력 문의</a></div>`;
         e.target.reset();
-        toast("참여·상담 신청이 접수되었습니다 (번호 " + rec.id + ")");
+        toast("이 브라우저에 상담 메모를 저장했습니다 (번호 " + rec.id + ")");
       });
     }
   }
@@ -1200,5 +1210,5 @@
   }
   switchMod("portal");
   window.addEventListener("hashchange", openFromHash);
-  window.BnewsApp = { state: S, data: DATA, persist: PERSIST };
+  window.BnewsApp = { state: S, data: DATA, persist: PERSIST, show: switchMod, renderTV: renderTV, marked: applyMarks };
 })();
