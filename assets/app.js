@@ -59,7 +59,7 @@
     const ar = PHIL.areas || {};
     return `<section class="charter ${compact ? "compact" : ""}" id="charter-${mode}" aria-label="${esc(PHIL.name)}">
       <div class="charter-top">
-        <div class="charter-kicker">사단법인 아름다운학교운동본부 · ${esc(PHIL.name)}</div>
+        <div class="charter-kicker">아름다운학교운동본부 · ${esc(PHIL.name)}</div>
         <h2>“${esc(PHIL.slogan)}”</h2>
         <p class="charter-mission">${esc(PHIL.mission)}</p>
         <div class="phil-steps">${steps}</div>
@@ -93,7 +93,7 @@
     const seedArts = (SEED.articles || []).map(a => Object.assign({}, a));
     const seen = new Set(seedArts.map(a => a.slug));
     const pub = (PERSIST.published || []).filter(a => !seen.has(a.slug)).map(a => Object.assign({}, a));
-    DATA.articles = seedArts.concat(pub);
+    DATA.articles = seedArts;
     DATA.articles.sort((a, b) => String(b.published_at || "").localeCompare(String(a.published_at || "")) || (b.id || 0) - (a.id || 0));
     const q = (SEED.queue || []).map(it => Object.assign({}, it)).concat((PERSIST.extraQueue || []).map(it => Object.assign({}, it)));
     ALL_QUEUE = q;
@@ -319,23 +319,6 @@
     if (!st.count) return "";
     return `<span class="sup-chip" title="오마이뉴스형 원고료 후원"><svg class="glyph"><use href="#i-heart"></use></svg>응원 ${st.count} · ${won(st.total)}</span>`;
   }
-  function ob3For(a) {
-    const ev = articleShareUrl(a);
-    return {
-      "@context": ["https://www.w3.org/ns/credentials/v2", "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json"],
-      type: ["VerifiableCredential", "OpenBadgeCredential"],
-      name: "기사 증빙 활동 인증",
-      issuer: { id: "https://www.school1004.net/issuers/beautiful-school-news", type: ["Profile"], name: "아름다운학교신문 × 아름다운학교운동본부 (세듀넷 연계)" },
-      validFrom: (a.published_at || "2026-12-21") + "T00:00:00Z",
-      credentialSubject: {
-        type: ["AchievementSubject"],
-        achievement: { id: "https://www.school1004.net/badges/achievements/activity-evidence", type: ["Achievement"], name: "기사 증빙 활동 인증",
-          criteria: { narrative: "아름다운학교신문 기사 원문 링크를 공식 증빙(Evidence URL)으로 제출한 기관·학교·개인에게 발급 (Open Badges 3.0, 세듀넷 연계)" } },
-        evidence: [{ id: ev, type: ["Evidence"], name: "기사 원문: " + a.title }]
-      }
-    };
-  }
-
   /* ── 모듈 전환 ─────────────────────────────── */
   function switchMod(mod) {
     S.mod = mod;
@@ -599,11 +582,11 @@
               <p class="tiny">영상이 표시되지 않으면 위 유튜브 링크로 이동하세요.</p>` : `<p>이 기사와 연결된 아름다운학교TV 영상이 아직 없습니다. AI 뉴스룸에서 기사·영상 숏폼 대본을 함께 만들 수 있습니다.</p>`}
           </div>` : ""}
           ${dState.badge ? `<div class="side-box" id="badgeBox">
-            <h4><svg class="glyph"><use href="#i-star"></use></svg>기사 기반 활동 인증 배지</h4>
-            <p><b>${esc(a.badge || "기사 증빙 활동 인증")}</b></p>
-            <p>기사 원문 링크를 공식 증빙(Evidence URL)으로 삼아 발급되는 디지털 배지입니다. 포트폴리오·기관 ESG 증빙에 쓸 수 있습니다.</p>
+            <h4><svg class="glyph"><use href="#i-star"></use></svg>기사 작성 배지 안내</h4>
+            <p><b>공식 발행된 기사의 작성 실적 인증</b></p>
+            <p>기사를 제출하고 편집자의 승인을 거쳐 공식 발행되면 작성자에게 서명된 배지가 발급됩니다. 기존 기사에 표시된 배지 문구는 실제 발급 내역이 아닙니다.</p><a class="btn" href="https://www.school1004.net/news/write.html">기사 쓰기</a>
             <div class="evidence-url">${esc(a.source_url || "")}</div>
-            <details class="jsonbox"><summary>Open Badges 3.0 JSON 미리보기</summary><pre class="json">${esc(JSON.stringify(ob3For(a), null, 2))}</pre></details>
+            <a href="https://www.school1004.net/news/my.html?tab=badges">내 기사 배지함</a>
           </div>` : ""}
           ${(a.phil_values || []).length ? `<div class="side-box phil-side">
             <h4>운동본부 철학 연결</h4>
@@ -666,7 +649,7 @@
       html += `<div class="noanswer"><b>근거 없음 — 답변을 만들지 않았습니다.</b><br>${esc(d.answer)}<br><span class="tiny">${esc(d.note || "")}</span></div>`;
     } else {
       const lines = String(d.answer || "").split("\n").filter(l => l.trim() && !l.startsWith("자사 기사 원문에서 추출한"));
-      html += `<div class="answer"><div class="ai-label">AI RESEARCH — 자사 기사 원문 근거 답변 (환각 0%)</div>
+      html += `<div class="answer"><div class="ai-label">AI RESEARCH — 자사 기사 원문 근거 답변 (원문 근거 검색)</div>
         <p class="note">${esc(d.note || "")} · 질문: “${esc(d.query)}”</p>
         ${lines.map(l => '<p class="a-line">' + esc(l).replace(/\[(\d+)\]/g, '<sup class="cite">[$1]</sup>') + "</p>").join("")}
       </div>`;
@@ -818,16 +801,16 @@
         <div class="desc-box">${esc(d.english_summary)}</div>
       </div>
 
-      <div class="block"><h4>⑥ 디지털 배지 2종 <span class="hint">기사 작성 배지 + 기사 링크 증빙 활동 인증 배지 (Open Badges 3.0)</span></h4>
+      <div class="block"><h4>⑥ 배지 기획 미리보기 <span class="hint">실제 작성자 배지는 공식 제출·편집 승인·발행 후 발급</span></h4>
         <div class="badge-grid">
           ${(d.badges || []).map(b => `<div class="badge-card">
-            <div class="b-top"><div><span class="b-kind">${esc(b.kind)}</span><h5>${esc(b.name)}</h5></div><div class="badge-seal">OB<br>3.0</div></div>
+            <div class="b-top"><div><span class="b-kind">${esc(b.kind)}</span><h5>${esc(b.name)}</h5></div><div class="badge-seal">미리<br>보기</div></div>
             <p>${esc(b.criteria)}</p>
             <div class="evidence-url">Evidence: ${esc(b.evidence)}</div>
-            <details class="ob3-details"><summary>Open Badges 3.0 JSON 미리보기</summary><pre class="json">${esc(JSON.stringify(b.ob3, null, 2))}</pre></details>
+            <details class="ob3-details"><summary>배지 기획 정보</summary><pre class="json">${esc(JSON.stringify(b.ob3, null, 2))}</pre></details>
           </div>`).join("")}
         </div>
-        <p class="tip">※ 발행하면 Evidence URL에 실제 기사 주소가 자동으로 들어갑니다.</p>
+        <p class="tip">미리보기는 발급 내역이 아닙니다. 기사 작성 배지는 공식 발행 후 본인 배지함에서 확인합니다.</p>
       </div>`;
 
     if (S.level === 1 && ex.tags) html += `<div class="block"><h4>태그 자동 생성 (1단계)</h4><p>${ex.tags.map(t => '<span class="pill ok" style="margin-right:6px">#' + esc(t) + '</span>').join("")}</p></div>`;
@@ -876,11 +859,11 @@
     const mb = $("#cmsMarkBtn");
     let marksOn = false;
     mb.addEventListener("click", () => { marksOn = !marksOn; mb.setAttribute("aria-pressed", String(marksOn)); $("#cmsBody").innerHTML = bodyHTML(d.body, marksOn, d.highlights); });
+    $("#publishBtn").textContent = "공식 기사 작성·제출하기";
     $("#publishBtn").addEventListener("click", publishGenerated);
     const nt = $("#nbTarget"); if (nt) nt.addEventListener("change", () => { S.nbTarget = nt.value; drawNotebook(); });
     $$("#notebookBlock .subtab").forEach(b => b.addEventListener("click", () => { S.nbTab = b.dataset.nbtab; $$("#notebookBlock .subtab").forEach(x => x.setAttribute("aria-selected", x === b ? "true" : "false")); drawNotebook(); }));
     drawNotebook();
-    if (S.published) drawPublished();
   }
 
   /* ── NotebookLM 다중 제작 도우미 ── */
@@ -959,43 +942,7 @@
 
   /* ── 발행 ── */
   function publishGenerated() {
-    const d = S.generated; if (!d) return;
-    const title = (d.titles || [])[S.chosenTitle] || (d.titles || [])[0] || "";
-    const section = $("#pubSection") ? $("#pubSection").value : d.section;
-    const draftKey = "draft-" + title + "-" + (d.titles || []).join("|").length;
-    const existing = DATA.articles.find(a => a.draft_key && a.draft_key === draftKey);
-    if (existing) {
-      S.published = { ok: true, duplicate: true, article: existing, message: "이미 발행된 초안입니다.", article_url: existing.source_url };
-      drawPublished(); toast("이미 발행된 초안입니다."); return;
-    }
-    const id = ++PERSIST.seq.article;
-    const slug = E.slugify(title, "cms");
-    const art = {
-      id, slug, idxno: null, section, title, dek: (d.summary || [])[0] || "", body: d.body,
-      author: (d.meta && d.meta.author) || ($("#authorInput") && $("#authorInput").value.trim()) || "아름다운학교신문 AI 뉴스룸",
-      published_at: E.today(), source_url: "https://school1004.net/ai-newsroom/" + slug, source_name: "아름다운학교신문",
-      source_type: "cms", youtube_url: (d.meta && d.meta.youtube_url) || "", youtube_title: d.youtube.video_title,
-      badge: d.badges[1].name + " (" + d.badges[0].name + ")", tags: d.tags || [], summary: d.summary || [],
-      highlights: d.highlights || [], draft_key: draftKey, created_at: E.nowIso()
-    };
-    PERSIST.published.push(art); savePersist(); rebuildData(); updateStats();
-    S.published = {
-      ok: true, duplicate: false, article: art,
-      message: "‘" + title + "’ 기사가 시스템에 즉시 발행되어 독자 포털과 AI 지식검색에 반영됐습니다.",
-      article_url: art.source_url
-    };
-    drawPublished(); toast(S.published.message);
-  }
-  function drawPublished() {
-    const res = S.published; if (!res) return;
-    const out = $("#publishOut"); if (!out) return;
-    const a = res.article;
-    out.innerHTML = `<div class="stamp">발행 완료<small>${esc(a.section)} ・ ${esc(a.published_at)} ・ 제${a.id}호</small></div>
-      <p style="font-size:14.5px"><b>${esc(a.title)}</b> — ${esc(res.message || "")}</p>
-      <p class="tiny">발행 주소(시연): ${esc(res.article_url || a.source_url)} · 이제 독자 포털과 AI 지식검색에서 바로 검색됩니다.</p>
-      <div class="actions"><button class="btn" type="button" id="goArticle">발행 기사 보기</button><button class="btn ghost" type="button" id="goPortal">독자 포털로</button></div>`;
-    $("#goArticle").addEventListener("click", () => { S.mod = "portal"; S.section = "전체"; S.openId = a.id; S.detail = { summary: true, marks: false, tv: true, badge: true }; switchMod("portal"); });
-    $("#goPortal").addEventListener("click", () => { S.mod = "portal"; S.section = "전체"; S.openId = null; switchMod("portal"); });
+    location.href = "https://www.school1004.net/news/write.html";
   }
 
   /* ── ④ 글로벌 자동 수집 ─────────────────────────────── */

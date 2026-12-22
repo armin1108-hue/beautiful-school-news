@@ -608,35 +608,15 @@
     };
   }
   function ob3(issuer, achievementId, achievementName, achievementDesc, criteria, tags, evidenceUrl, evidenceName, recipientId, validFrom) {
-    return {
-      "@context": ["https://www.w3.org/ns/credentials/v2", "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json", "https://purl.imsglobal.org/spec/ob/v3p0/extensions.json"],
-      "id": "https://www.school1004.net/badges/assertions/" + sha1(achievementId + recipientId + evidenceUrl).slice(0, 12),
-      "type": ["VerifiableCredential", "OpenBadgeCredential"],
-      "name": achievementName,
-      "description": achievementDesc,
-      "image": { "id": "https://www.school1004.net/badges/images/bnews-ai-newsroom.png", "type": "Image", "caption": achievementName },
-      "issuer": issuer,
-      "validFrom": validFrom,
-      "validUntil": validFrom.slice(0, 4) + "-12-31T23:59:59Z",
-      "credentialSubject": {
-        "id": recipientId,
-        "type": ["AchievementSubject"],
-        "achievement": {
-          "id": achievementId, "type": ["Achievement"], "achievementType": "Badge", "name": achievementName,
-          "description": achievementDesc, "inLanguage": "ko",
-          "criteria": { "id": achievementId + "#criteria", "narrative": criteria },
-          "tag": tags
-        },
-        "evidence": [{ "id": evidenceUrl, "type": ["Evidence"], "name": evidenceName, "description": "아름다운학교신문 기사 원문 링크를 공식 증빙(Evidence URL)으로 사용합니다." }],
-        "result": [{ "type": ["Result"], "resultDescription": achievementId + "#completion", "status": "Completed" }]
-      }
-    };
+    return { preview: true, issued: false, name: achievementName, description: achievementDesc,
+      criteria: criteria, evidence: evidenceUrl, note: "초안 미리보기입니다. 실제 배지는 공식 기사 제출·편집 승인·발행 후 작성자 배지함에서 확인합니다.",
+      submission_url: "https://www.school1004.net/news/write.html" };
   }
   function buildBadges(title, author, org, section, articleUrl, validDate, tags) {
     const issuer = {
       "id": "https://www.school1004.net/issuers/beautiful-school-news", "type": ["Profile"],
       "name": "아름다운학교신문 × 아름다운학교운동본부", "url": "https://www.school1004.net", "email": "beautischool@daum.net",
-      "description": "사단법인 아름다운학교운동본부가 발행하는 아름다운학교신문·아름다운학교TV의 디지털 배지 발급기관입니다. 학습기록·배지 플랫폼 세듀넷(Open Badges 3.0) 연계를 준비하고 있습니다."
+      "description": "아름다운학교운동본부가 발행하는 아름다운학교신문·아름다운학교TV의 디지털 배지 발급기관입니다. 학습기록·배지 플랫폼 세듀넷(Open Badges 3.0) 연계를 준비하고 있습니다."
     };
     const who = String(author || org || "기자").trim();
     const rid = "did:web:school1004.net:recipients:" + sha1(who).slice(0, 12);
