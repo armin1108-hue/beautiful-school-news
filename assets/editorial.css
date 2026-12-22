@@ -163,3 +163,8 @@
  .reader-row-foot>span{max-width:calc(100% - 32px)}
 }
 @media print{.reader-parent-mark,.reader-headline-image{display:none}.reader-article{max-width:none}.reader-article-grid{display:block}.reader-article-head h1{font-size:24pt}.reader-body{max-width:none}}
+
+.reader-meta .reader-external-label{color:var(--ink-3);font-size:10px;font-weight:400}.reader-external-story{border-block:1px solid var(--rule);padding:26px 0;margin:0 0 36px}.reader-external-article .reader-related{max-width:780px}.reader-external-article .reader-related h3{font-size:19px;line-height:1.65}
+
+.reader-utility-right a{white-space:nowrap}
+.reader-row-copy>p:empty,.reader-headlines p:empty{display:none}

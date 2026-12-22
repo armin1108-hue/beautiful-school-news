@@ -1,3 +1,7 @@
+## 2026-12-22 정기 업데이트와 시민기자 참여
+
+외부 소식은 3시간마다 공개 피드에서 제목·매체·날짜·원문 링크를 수집해 별도로 표시합니다. 브라우저를 열지 않아도 Actions가 수집·저장·Pages 갱신을 실행합니다. [운영 기준](NEWS_AUTOMATION.md). 시민기자 안내는 /news/reporters.html이며 기존 회원 원고 작성·보완·승인 발행·작성 실적 배지와 연결됩니다. [참여 안내 설계](REPORTER_PARTICIPATION.md). 검증은 tests/test_news_update.py와 tests/auto-news-browser.cjs입니다. 과거 기사 전체가 이전되었다고 주장하지 않으며, 외부 원문을 복제하거나 자동 수집으로 작성자 배지를 발급하지 않습니다.
+
 ## 2026-12-22 신문 편집 디자인 고도화
 
 중앙 제호·주요 기사와 보조 기사의2.2:1 지면·최신 기사 두 단·단체사진 원본 비율로 신문 비례를 다듬었습니다. 모바일 상단을 줄이고 기사 지면은 한 열로 읽습니다. 기사 내용과 기존 AI·작성·배지·후원 기능은 보존합니다. [설계 및 검증](EDITORIAL_REVIEW.md). 디자인 기준은 DESIGN.md, 최종 스타일은 assets/editorial.css입니다. 검사: tests/editorial-layout-smoke.cjs. EDITORIAL_LIVE=1은 운영 읽기 전용입니다.
