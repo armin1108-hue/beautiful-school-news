@@ -1,3 +1,9 @@
+## 2026-12-22 수익·협력 화면과 지면 색상
+
+공식 수익·협력 주소: https://www.school1004.net/news/?view=support&audience=personal · 기업은 audience=organization. 먹색 제호·아이보리·버건디로 신문 전체 지면을 통일하며 오버는 글자색만 바뀝니다. 개인 회비/후원 혜택과 기업 협찬/광고/교육 제안·공식 문의를 상단에 구분하고 기존 기자·수익 도구는 펼쳐서 이용합니다. 로고는 원본에서 배경을 제거한 투명 PNG입니다.
+
+회귀: 기존 신문132조건, 새 수익·협력92조건(1440/390/320), 운영 쓰기0. `node tests/revenue-smoke.cjs`로 동일 조건을 재검증합니다. Playwright 설치 위치는 PLAYWRIGHT_MODULE로 지정할 수 있고 REVENUE_LIVE=1이면 운영 화면을 읽기 전용으로 검사합니다. 배포 후 정확한 코드·로고 해시와 실제 화면을 추가 확인합니다.
+
 # 아름다운학교신문 — 공식 기사와 작성자 배지
 
 공식 주소는 https://www.school1004.net/news/ 입니다. 회원 기사 작성은 /news/write.html, 본인 기사·배지함은 /news/my.html, 관리자 심사는 /admin/news.html에서 처리합니다. 기존 홈페이지 회원 계정과 신문 전용 서버 발급대장에 연결합니다.
