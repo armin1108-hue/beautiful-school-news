@@ -1,0 +1,69 @@
+name: Update related news
+
+on:
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-news.yml'
+      - 'scripts/update_news.py'
+      - 'data/news-sources.json'
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: related-news-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test feed validation and deduplication
+        run: python -m unittest discover -s tests -p 'test_news_update.py' -v
+      - name: Collect public headlines
+        run: python scripts/update_news.py
+      - name: Preserve and publish feed
+        id: commit
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/auto-news.json data/auto-news-status.json
+          if git diff --cached --quiet; then
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m 'Update related news headlines [skip netlify]'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              echo 'changed=true' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          done
+          exit 1
+      - name: Request Pages refresh
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+      - name: Report collection results
+        if: always()
+        run: |
+          if test -f data/auto-news-status.json; then
+            python -c "import json; d=json.load(open('data/auto-news-status.json')); print('Sources: %s/%s; archived headlines: %s; new: %s' % (d['sources_ok'],d['sources_total'],d['accepted_total'],d['new_items']))" >> "$GITHUB_STEP_SUMMARY"
+          fi
