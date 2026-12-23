@@ -1,7 +1,1360 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T01:29:22.039595Z",
+  "updated_at": "2026-12-23T10:30:12.100568Z",
   "items": [
+    {
+      "id": "external-c1be7acff4c2597328af",
+      "slug": "external-c1be7acff4c2597328af",
+      "title": "LNG 열병합발전 입찰 친환경성 평가 강화…비가격 배점 25→40점",
+      "published_at": "2026-12-23T10:10:02Z",
+      "source_name": "기후에너지데이터뱅크",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JejRPbnBsNFp0OE1RNDM1Y3NWel9odEhuaHZGZ0FWdmcyc3EwTUNfWWJUcEtIMzRhdVdzZ2JqSGlqNnE5X3BzUUpoOWJEQVVkMER4c2NBN1pOUngxMFE?oc=5",
+      "source_key": "mcee",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-a3472d3d78ba8c59d9c6",
+      "slug": "external-a3472d3d78ba8c59d9c6",
+      "title": "경기도교육청, ‘폰프리 100일의 기적’ 눈부신 완주!",
+      "published_at": "2026-12-23T09:59:14Z",
+      "source_name": "경기경제신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rd054YXNOVExzTWY3b2lTRTJYMnQzQnpldDZPVHhHdlExSVVvT1NIcVZ4Q2JPVjRlejVMbWNIOWRXWHRJT0VpUVdWcWduNDI0ZjRKZ2xBaTFQemRzRWpxSA?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-aca21542184d4f8115b3",
+      "slug": "external-aca21542184d4f8115b3",
+      "title": "양평군, 제12회 그린시티 첫 선정…기후에너지환경부 장관상 수상",
+      "published_at": "2026-12-23T09:50:58Z",
+      "source_name": "웹이코노미",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jWHlCQ0R1OXY0MG9MdUJmaE1YbkZRanpCLWptVDh5NjJpWFhyeVpKazJReGtqV01Xd3M5eEthdm1kYWZWV1VXOFRnbklQRDdUOXU2T2VjR0dsYUR6bUZKREw5elVUYkRUQkZMNTUycTg0QQ?oc=5",
+      "source_key": "mcee",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-e0a74e489c2ed8ca595a",
+      "slug": "external-e0a74e489c2ed8ca595a",
+      "title": "경기도교육청, 교사 요구 100건 중 80건 해결 추진",
+      "published_at": "2026-12-23T09:50:38Z",
+      "source_name": "경기인저널",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CLWFzVlRjdlZMS201N09pRG1zbGVIdmZCLTN5THpYVi16YkticGU5OHliYW1FZURncGdqVjdrVDNjNUV4Q0NyTEdQRTg3aTByTHZSUjZtSHo3aENfQ2hsZDcyVno?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-efe37dc3def19d9699ee",
+      "slug": "external-efe37dc3def19d9699ee",
+      "title": "인천광역시교육청중앙도서관, 시민저자가 주인공이 되는 북토크 및 출판기념회 개최",
+      "published_at": "2026-12-23T09:33:35Z",
+      "source_name": "인천교육일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KMjAxeDl4X04wUmRjSlNZeEd5eldXekxkVUt2MGtNX0JIZ3VvaWFaRU1LeHJEQXZ2NlRUZlFFRk00aURBM0xQbzlkbVMzQzk0SWxpTkxWYnJ4MTdmV1dDdlRZbk5mU1dw?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-06bce945c5631dc07e06",
+      "slug": "external-06bce945c5631dc07e06",
+      "title": "인천광역시교육청신트리도서관, 2027년 정규 평생학습 프로그램 강사 공개 모집",
+      "published_at": "2026-12-23T09:33:08Z",
+      "source_name": "인천교육일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMTW9YYk9UajRxNUZlWHdOYk5KUWZVSkZFcW4tM21oUE0wLUFHaXNJU0VudVk2NW5rN0VVcmxQU19CeFpSanZpeXVlU2NON1V3M3ZMZEpuakw1Uk1RUTJOZ1lSamgzdDJy?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-e2e823b7509f89e89062",
+      "slug": "external-e2e823b7509f89e89062",
+      "title": "인천광역시교육청유아교육진흥원, 놀이 중심 유치원 안전교육 자료 개발·보급",
+      "published_at": "2026-12-23T09:32:42Z",
+      "source_name": "인천교육일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSNWVNVFNETzYwclBIUHhJX25DTndIb1BoU1BUSlNIN1lqS2RQNmF1VWdyMDV1SlB0YmFQN0NPUE5tb0xFaFpqYUZ6NG82Qk43NVV1NXdtbE1EVUhEV1QtcGZkNnBvSHBR?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-d099151ee9cbd05c7c29",
+      "slug": "external-d099151ee9cbd05c7c29",
+      "title": "인천광역시교육청학생교육원, 2027학년도 체험교육 프로그램 안내 온라인 설명회 개최",
+      "published_at": "2026-12-23T09:32:03Z",
+      "source_name": "인천교육일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56bWR1Vm9FbHpvNklSTGd6R0I3aU1XTjFTUURNejBYeDJsWFVlNWQ4VnlGbXM2dDVmblo0a2JucENYX0tCR05LSkQ4UGw3R0hhU1ZXOURxZ2xrdkthdkVBX2txV2U5VFM4?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-51f2d6317c041b3f690d",
+      "slug": "external-51f2d6317c041b3f690d",
+      "title": "인천광역시교육청, 교육공동체 의견 수렴으로 현장 중심 청렴정책 수립 추진",
+      "published_at": "2026-12-23T09:29:14Z",
+      "source_name": "인천교육일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hbnpUTS1nOVJRdHNFV09tQWFodTFQWUZITjcxNlkyd3FrRVpOSHNqOEhkZzZrZWE5cGdOVURnTVE4RDk4YW83WkZMUE9ZMGlxX2NkODZSQzBLaDhqbjNmcjhydUlQN1J0?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-dd5104df1ac08ac8a136",
+      "slug": "external-dd5104df1ac08ac8a136",
+      "title": "인천광역시교육청, 학교회계 예산편성 기본지침 개정…학교 재정운용 자율성 강화",
+      "published_at": "2026-12-23T09:28:39Z",
+      "source_name": "인천교육일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tNHJBa3dyNzcwOEhoZlI0ZmI3UGVyaG8zc3dlaHdrOF9hUFpaaGR1Wjc3NHdyZ1RndTBOUk4yR1REWFoxNDVqa09SaXNRU0NhbUZ3THRXa3l6MzFicWNWbFloRlJ6YW9H?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-f2eba4e1254d81123d38",
+      "slug": "external-f2eba4e1254d81123d38",
+      "title": "인천광역시교육청, 소규모 중학교 간 공동 교육과정 운영으로 학생 배움의 기회 확대",
+      "published_at": "2026-12-23T09:28:15Z",
+      "source_name": "인천교육일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DXzNjVTRBNUF6dWNOV0t2SFdLaWlPdzlRSndmWlpmNGp5UDU4WGlYX1JoaXpEMU56VHlFd3lOQU12aERIZUxNTUVmb1B5OC1IaGo0S3pJSzJ0QzFNa21MeEJTSXJiVndN?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-554d23f0fc1510748603",
+      "slug": "external-554d23f0fc1510748603",
+      "title": "인천광역시교육청, 협약형 특성화고 운영 성과 공유 및 직업교육 지원체계 강화",
+      "published_at": "2026-12-23T09:27:49Z",
+      "source_name": "인천교육일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zMHBlZThlZlgtVVctQlcwSjJNSG1rWC1KOHFvTWpfSTVYcjljQlFzdHB6T18wU0hWRExQeFJ1QWM0WWdKeVRSSmNuMjZ0SFJuU3JxQXNjLWNhSXRCejd5bkx1aVNWMzJJ?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-b3fe9f3bd15a862c905c",
+      "slug": "external-b3fe9f3bd15a862c905c",
+      "title": "인천광역시교육청, 몽골과 읽걷쓰AI 교육협력 확대…몽골 옵스도에 정책학교 10곳 지정 추진",
+      "published_at": "2026-12-23T09:27:19Z",
+      "source_name": "인천교육일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tOEY3eGZ4QnlhV1VrbXRnR1RWR3kxaUxSNjJxenhDYlBheUdRZUNEZFNOLXFOTl9jYzBFaUk5c3d3ZGt4c2dZTklaeE5BbDVNVktyWXJFOW1ibFFlenVYZDRpWVNBenN6?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-418370fd0c44b24efa45",
+      "slug": "external-418370fd0c44b24efa45",
+      "title": "인천광역시교육청, 2027년 3월 영종교육지원청 개청 앞두고 주민설명회 개최",
+      "published_at": "2026-12-23T09:26:46Z",
+      "source_name": "인천교육일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFM2gyaDlETHd4Q2NaVlFPdzdIWTE2ZTRtaHY5VGc5d0lJUGhzWWloUXpJV1lwM2VJblhmcklsZGN0Q1JBbE5DZ0l5T0RBc1VjSEFJVEtOUV8xcVRsNjdzSlQwUDZNSkR1?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-068ea857cf59212d0e4a",
+      "slug": "external-068ea857cf59212d0e4a",
+      "title": "경북교육청, 적극행정 12회 연속 수상...전국 유일",
+      "published_at": "2026-12-23T09:25:45Z",
+      "source_name": "BBS불교방송",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vcmRyM1lBVlBWVGxnUkswbEYtdlRiTkY0bmhXQmJSVkpoME93TEljVlBVUGhyb0hmeUUzdk0zalR0R2FZakFYam9NNmwzMTdhZHJDM2ZDR1RyZXR3RklBVDVlR29LajhPWWhR?oc=5",
+      "source_key": "gbe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-ebd64afaba4745abfe9d",
+      "slug": "external-ebd64afaba4745abfe9d",
+      "title": "기북초, 아름다운학교대상 수상!",
+      "published_at": "2026-12-23T09:19:28Z",
+      "source_name": "영남신문",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3a1dlV2RwUzZJMHZSUGU5d0l3STJFRDZEbWdiUnVnNWhuWGJ4aXliU0dwX2RVdDRQNmhOX1owMVQ0YldVRUdSbzlqcTcxTXduM2tJSGFNQ1ZnNlhueURwSEFGeFdiSzdiMDdmR0dn?oc=5",
+      "source_key": "beautiful_school",
+      "section": "아름다운학교대상",
+      "auto_source": true
+    },
+    {
+      "id": "external-4d4e899359f4c2fd0d64",
+      "slug": "external-4d4e899359f4c2fd0d64",
+      "title": "경남교육청, 유보통합 시범사업 성과 공유회 개최",
+      "published_at": "2026-12-23T09:15:08Z",
+      "source_name": "뉴스미터",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5a0lReTE1bjNudkVHNFcyUXlvREVaRlpzNkhOR0FLQ19lbDB5dm9pYmlPa3JFY2VqR2Qtb2ctNExSYkZOYTZjTGxzUXNkZkg3?oc=5",
+      "source_key": "gne_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-f8c4a18d6d73de72aefb",
+      "slug": "external-f8c4a18d6d73de72aefb",
+      "title": "경상남도교육청, 학력인정 문해교육 ‘다봄교실’ 어르신 8명 졸업",
+      "published_at": "2026-12-23T09:15:07Z",
+      "source_name": "뉴스미터",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80SXlVZWxsaG8zZ2g1ZnBwLVQ1aFNnRXZ3MElJakZLOWlna0pqTDIzbUhIZERkY21nWlpSZm5TeFpUbUstNzJyUGpjSldNX05m?oc=5",
+      "source_key": "gne_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-d31c4a11f46dbc0474ea",
+      "slug": "external-d31c4a11f46dbc0474ea",
+      "title": "경기도교육청, 지역추전 교육장 공모제 통해 7개 지역 신임 교육장 추가 선발",
+      "published_at": "2026-12-23T09:02:00Z",
+      "source_name": "기호일보",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03OHYtLUVwSnUwLXhlZ0NJMjdOeVVabDktVTVPQnVqWUtlVjRkTElrUV9oTS0zSGhNaFNxM1dlX1F5Uk14OXdWQ3NOdHoxUk50NXByOFJWNlNjcGNoN3dqelJIS3Fpckh6YXZSMzk2VQ?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-e1af06bc98857d2f081e",
+      "slug": "external-e1af06bc98857d2f081e",
+      "title": "경기도교육청 내년도 본예산 24조7천120억원 확정... 652억 줄어",
+      "published_at": "2026-12-23T08:53:53Z",
+      "source_name": "경기일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQYkFrZ0pXVUJ0VGpJYVRsRzV3TXVXWXBCa2ZoME9Ma0lrX3NwSEluekZUSXUzUVBtVHlEemFWSHJ5YXkyZ1VKcTJyamRlcEtUYzFxUjBNLWRIbTg?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-50254655e65724e6838d",
+      "slug": "external-50254655e65724e6838d",
+      "title": "경기도교육청, 교사 요구 100건 중 80건 해결 방안 마련",
+      "published_at": "2026-12-23T08:52:07Z",
+      "source_name": "더팩트",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXTDROWDMzOUNmQmQ4R1F3aGJkMk5YRGhkU0xWX0ZJUzA3ekdLaUdpc0xjcThSZk9FN1FqWUszc0c1QUUwamd6R0xzdXV5Qm1YdkNGaHNHUXlTTEHSAVZBVV95cUxPZ3Zxb0w4SXJRZXZtcWg4SEloYzVSLTQ2cWl6LXVhMlBIVDdRME5IX0JrekVFenFtMnpKZ0VsUVB6ZVFrZVR4NUFfaFJvZVk0Z1hsV2FDQQ?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-8cb7bc1cfc3b921671c6",
+      "slug": "external-8cb7bc1cfc3b921671c6",
+      "title": "[수원시 소식] '2026 수원 방문의 해' 성과보고회·제12회 그린시티 선정 '기후에너지환경부 장관상'·'오산~용인 고속도로' 민간투자사업 심의 통과",
+      "published_at": "2026-12-23T08:40:32Z",
+      "source_name": "뉴스웍스",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0waUJKMi1SUGpycUowY3dYaTdtd1FQMXFWZGcyZHQ5UEQxMWtPakR3aTVUblJpVkJVTGhVX2xrTzBrNTVkQ1JRb1RadWVERk5mbmRoZzFNbTlkd2pWUFQ4Mkp3NDR4NGVKc1kyMFhLQdIBc0FVX3lxTE9RMGwxRGZ0MHpOOHRiOU9OQnhPX09EemQxdkhpYkFzdUN2RnZsVXRiaFFYaWl5NXV6clVMTHFXWXd1TG1Zal9uZnE2UEhkSjBQekVpTG5fU3ZYYldGMmdvRUtmUy1jN3NlN1ZIVlpadHFlZUk?oc=5",
+      "source_key": "mcee",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-0c6b8ebb6696bd48ee4f",
+      "slug": "external-0c6b8ebb6696bd48ee4f",
+      "title": "과학기술정보통신부, AI 기반 연구 지원 플랫폼 ‘과학 AI-Lab’ 공개",
+      "published_at": "2026-12-23T08:38:53Z",
+      "source_name": "웹이코노미",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0anozWDVqM0hSaEtaWUcwZEhPX3loM2dmMjRaQ2FKamd1RGpFNFFlcjdZbVpiYVlSYjRSQWE1anJwa2prbmhiVGFIMGVDZHVkMmhGb1V4ZmRhOFl3STR5NzlBNUpYdGxCRVF0NzIxaGU3dw?oc=5",
+      "source_key": "msit",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-bca14d0caa8759662203",
+      "slug": "external-bca14d0caa8759662203",
+      "title": "인천광역시교육청, ‘2026 IFEZ 경관어워드’ 학교 신축 설계 2건 우수상 수상",
+      "published_at": "2026-12-23T08:37:35Z",
+      "source_name": "일간투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RdDd2Tk9XaEtZaTQyOWw0aVRtWUVaRXV0eTMtdEVPcDF4eEpTZGUwaDNzYUh4UU43VWo3d2t4NWhFdkdIZVdpNk9QTWVfdTMzZ3Zxdk01VUhQU29POEkxc0NvNXpXOENPcFNz?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-1a72dd20256f0a983b60",
+      "slug": "external-1a72dd20256f0a983b60",
+      "title": "인천광역시교육청, 노동존중위원회 개최…노동존중 문화 확산",
+      "published_at": "2026-12-23T08:32:43Z",
+      "source_name": "일간투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wR2pOT3h5LUI1dV9SYTNwUWJjY2loVmgzbVhYMnhQcURFZHhOV2RVamNxRDA0bmZteVQ5WW55SzFGTTNfck1BSDh3S3M5Q0tYb0FKenc3V1UzM2VkU1lxZ3ZZbmY2TUJhaGxV?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-8afee3c1440e3c9be021",
+      "slug": "external-8afee3c1440e3c9be021",
+      "title": "과기정통부, AI가 연구 전 주기 돕는 '과학 AI-Lab' 첫 공개",
+      "published_at": "2026-12-23T08:29:32Z",
+      "source_name": "헬로티",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FeTNSaVJUclF1NEwtS0JOVE9EQkZCdVotNjZSWHBPQmNrdlVPcFJxTUQzekxDNmRwd2dORlpxWE1yNzU4WXJ0WWFqSjhIM215MlFXRjdLWU0zVm1NV0hv?oc=5",
+      "source_key": "msit",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-eeaea071e7a755b3896f",
+      "slug": "external-eeaea071e7a755b3896f",
+      "title": "인천광역시교육청, ‘처음도 사람, 마지막도 사람’ 읽걷쓰AI 국제학술대회 개최",
+      "published_at": "2026-12-23T08:26:28Z",
+      "source_name": "일간투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XNjl0WkJpdmNlRGNYZlBoNDhuVGR1VkQwR20xV1FTT2NBOXFjdVV1ZGtwekthekgxbnA4V2NoOXdqSkI5MnAyTUw2ZGNDYS1UODI0TzVMQmI3NExKTmN5bDhaakRqaDVwS2V3?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-29afbe4d1c6c0cef2ddc",
+      "slug": "external-29afbe4d1c6c0cef2ddc",
+      "title": "발달장애인 꿈 담은 작품, 경기도교육청 기념품으로",
+      "published_at": "2026-12-23T08:22:42Z",
+      "source_name": "이데일리",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeTVEUlpFR1pHQWFZaTFRWm1FZFRuUHRtX3p5UExSWHVzUnJnSzBVcU9yZVV0b3QyTlhvcko2VGRJb3B2WXo3N2ZxeHdBbTlIUm44LW90eEh3Z3JIR2dhY1dJcmFobUczdlBYbU5LT29LM1FuLXA0aWoyblJtTkh0Wg?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-f41b51bea820421a2fb3",
+      "slug": "external-f41b51bea820421a2fb3",
+      "title": "경남교육청, 제48회 경남교육상 시상식 개최",
+      "published_at": "2026-12-23T08:19:17Z",
+      "source_name": "웹이코노미",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mN3pJYkFCNjlFR0lOenI2Vnh4b2ptVVRSODVHUFRxSXAxM0lRY2M4N1FKa0Nnd3JFaFpnbzcwVl9yb29ab25UZUVBMlZ2bEZULTJJR2V1YnNfX29aYUxCR3BfQ19pMzJCenBIeHI4Ulk3Zw?oc=5",
+      "source_key": "gne_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-c625e444e5db4ac8bc70",
+      "slug": "external-c625e444e5db4ac8bc70",
+      "title": "경기도교육청, 부천·용인 등 7개 지역 '교육장' 선발",
+      "published_at": "2026-12-23T08:17:59Z",
+      "source_name": "머니투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ETnN0MXFEWWFoMWh2ZktIV2lSQzJFTGJaRFpfV0tjb0YtTHRsWVdHZGg3SHhSNXhVVlhiN0U2QjBMdWlsOE80SWlLNHNleHlpc1FRcEVZMXB2U1VaUEJXX3NLUXhkd25ZU3fSAW9BVV95cUxQWDR6dFlQUVVScTE1S3FaTDlabEYtenZqNzNvSEtzeTNYQmhBRHpjM0JXbGpBYXp4YVhWeGNpS1FjRDlaLWRqdllxWS02MDVuNVRSN3Z3VFEzNW5NeXBEZzdXUTBsUnZvMmFLRTVKNmM?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-7885d4501b002d4ffe6b",
+      "slug": "external-7885d4501b002d4ffe6b",
+      "title": "서천 지진에 산사태 우려…산림청, 취약지역 675곳 긴급점검",
+      "published_at": "2026-12-23T08:15:00Z",
+      "source_name": "www.cctoday.co.kr",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53dk4zNmVGaThnWks1RGlmX3h3ZHh1WmZoTmFmOXR3NF94WTE1ZFo4VVNMOUtFdXFUcUd5SjU5d1VTOV9pQXAxTTJoNXd4dk04cG44VzgzUjBDcjE1LUp6emJnaXhuZTFVTWRBUlBR?oc=5",
+      "source_key": "forest",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-694467b5e89e6f4a4f69",
+      "slug": "external-694467b5e89e6f4a4f69",
+      "title": "경기도교육청, 스마트폰 내려놓은 100일…가족과 영화 나들이",
+      "published_at": "2026-12-23T08:13:41Z",
+      "source_name": "뉴스1",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkNFZ2SlhLVE5kb3hyRFdzcVFKMXJucVBHMndwcXgwRzFPWmR2b3JPU0xrVy1la3BiS19kTkh0S3l3WUZvUktZbm1KZzFVeGFuTUFBcDB3?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-a5c83874feb37954f92b",
+      "slug": "external-a5c83874feb37954f92b",
+      "title": "경북교육청·전교조 경북지부, 하반기 정책협의회 개최",
+      "published_at": "2026-12-23T08:12:53Z",
+      "source_name": "NSP통신",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqSG1ic3J5c0lzcTluOE12UlM2Y1dwZWFMMW1GNW5oak5fSmtwOF9ZbTRjdFljaWVsZTJJS3NiSFQzOFJGRTc5YzdlNlNqYWoxQ2xFa3FjOHgyek5QeFVFMA?oc=5",
+      "source_key": "gbe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-89aaf3b57b166f1331db",
+      "slug": "external-89aaf3b57b166f1331db",
+      "title": "경기도교육청, ‘폰프리 100일의 기적’ 학생 가족 초청 영화관람",
+      "published_at": "2026-12-23T08:12:22Z",
+      "source_name": "매일일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkZmhZNEJ4Umh1SmRZZi1rd3BCNEFwVk80N0YwelV1WFhzWDlSNlUtcEhOSmxtaUIybXlnWjhjZFFuYW12TkdwVkZVNjRtSElhSG5WWU5qTGZTb3dRb1dUQXlDZlg?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-141ed672a7c1592e845c",
+      "slug": "external-141ed672a7c1592e845c",
+      "title": "경북교육청, 적극행정 우수사례 경진대회 12회 연속 수상…전국 유일",
+      "published_at": "2026-12-23T08:10:02Z",
+      "source_name": "NSP통신",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xSGtvWEF5NDJYMlgzYU5PUmxZTm1pQXE5bWRCSVV3dTE0OTBrQ1c1VXBldUlNRnJpUUlPVk16MkpDeVJyNVEzLWQ1MU9ZcEc1ODEwbW9pVkVZZldXcTQ0bg?oc=5",
+      "source_key": "gbe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-e76ff42ceb8c9bcb0b61",
+      "slug": "external-e76ff42ceb8c9bcb0b61",
+      "title": "경기도교육청, 지역 추천 교육장 18곳으로 확대…교육장 인사에 지역 참여 확대",
+      "published_at": "2026-12-23T08:09:47Z",
+      "source_name": "경기신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCaEJVdm1Ybl94NDJuZ0pzMUJYQ2NhSVV6Tk9lVVJESV91aWpkSXg3LS1KeU5FTVotTzJncHozc25fcEFPR3ZpS3F4emNBa0Z4dEtWWjZvZjVMZWVpaDZ4eXln?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-c7090853f69651eb9c3d",
+      "slug": "external-c7090853f69651eb9c3d",
+      "title": "경상남도교육청, 강신화 전 교육감·최경화 이사장에 ‘제48회 경남교육상’ 수여",
+      "published_at": "2026-12-23T08:08:35Z",
+      "source_name": "뉴스미터",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhcF9XQzhmWmRGVHdacURRQzdKT1dmYmUyRkI4N0otR1dZOUF4UDJaMVRwSmJGQzVYTlV4ajVrQmZWck1pdThYWUFhb01vZ2Ro?oc=5",
+      "source_key": "gne_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-89e729b304113d2a9798",
+      "slug": "external-89e729b304113d2a9798",
+      "title": "경상남도교육청, ‘2027년 학교체육 기본 계획 수립 유관기관 협의회’ 개최",
+      "published_at": "2026-12-23T08:08:29Z",
+      "source_name": "뉴스미터",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xajNqTmhQb3FWczhQUWg1VG5IbnYtbFNqNExEZ2owR3FrSGhzTjI3STFUei1qcEVuOVh6UHpnVHUyOTlnbkxibHZQM201bGVN?oc=5",
+      "source_key": "gne_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-a0833e48f7211da6eefa",
+      "slug": "external-a0833e48f7211da6eefa",
+      "title": "경북교육청, ‘제17회 경상북도교육청 산업안전보건위원회’ 개최",
+      "published_at": "2026-12-23T08:07:27Z",
+      "source_name": "뉴스미터",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jZTN1LWVCNWZrV0pXOV8xUGtQV2t0ZkFUaDBZamV1OUVRaDZRTkZqWFVibVJGODZ0OVBHZlBpWUJhRlptVkQ0TTgwNzZPdjdz?oc=5",
+      "source_key": "gbe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-daf0c16f56399b3411f2",
+      "slug": "external-daf0c16f56399b3411f2",
+      "title": "기후부 ‘산업용 지역요금제’ 인천시민 우롱…인천 경제계·시민사회 반발",
+      "published_at": "2026-12-23T08:03:29Z",
+      "source_name": "경기일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KSUpxNlpZUktFXzFJSUNPZHpSMDIySmNBSVgtTE9pelNsOThPMWRwcUZXd05BWkNKc0ppRm9PdGRuQVAxOVo4VTE3UkF2ZmpWSnhndU91Y0NueXc?oc=5",
+      "source_key": "mcee",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-e3812f157214d2bde013",
+      "slug": "external-e3812f157214d2bde013",
+      "title": "대전이문고등학교, ‘학생과 함께 찾는 AI 미래 교육의 길’ 북토크 개최",
+      "published_at": "2026-12-23T08:02:54Z",
+      "source_name": "뉴스미터",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6ZlNoMU1pQi1HNGlxVTNhSDdRay1NYUZSVjc3T3NFUXVpR29PS2tYSkxCdzJjM2NaX0pVTDFvWm1DWEdwb2RkNkhQemZWQ2w3?oc=5",
+      "source_key": "keris",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-72f0239b3a9761c25152",
+      "slug": "external-72f0239b3a9761c25152",
+      "title": "인천시교육청, 영종교육지원청 개청 주민설명회",
+      "published_at": "2026-12-23T07:58:42Z",
+      "source_name": "www.gukjenews.com",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Wbzkxa3dTUWNxY3J1N01nWnhmLXR5dWpua29DclRoWlQxMmdWQ1EzUDU0VXlrcWtLYTZLWVdMTEJvNkpjbWhoWHdMQVBFMjNwdTdpRkxvbUluZDFheHU0VWF2ckRicGUyN1Izamx3?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-e4fd698f9f33c72300cd",
+      "slug": "external-e4fd698f9f33c72300cd",
+      "title": "경북교육청, 위원회 운영 전 과정 담은 길라잡이 제작·보급",
+      "published_at": "2026-12-23T07:49:18Z",
+      "source_name": "국제i저널",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhSzNBOFR2b3VqeVgtMnBjNExIYnhvdUstR3FiYTJjaGRiU2VJbkZ2aUY4MDF6bWpaVW1ENVRmUWJ2SWFyeFhicFE0bzJjYTFaSXp4ODdDR3JETjZvTXJzbGdGWFhpMzQ?oc=5",
+      "source_key": "gbe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-9cbe579b746476e4d390",
+      "slug": "external-9cbe579b746476e4d390",
+      "title": "경기도교육청, 교사 요구 80건 개선 착수",
+      "published_at": "2026-12-23T07:48:28Z",
+      "source_name": "서울경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tYVQ0QmN3eUlQUVcyNUdmM3RlOTJSNnRRQVR6MGlpYzZ1UGdFMVAyQmRXZV9DUm96VGgxejc4UzdsZVBSNGxfbXFzcjZzR1BsaVHSAVNBVV95cUxOd1JpQnF5SDdxdjVjUDl6NU4zREp3SWFpakFqcFhSaGVwbEdvaUdJaDg3UEJaLTh2ckFDeWcwNFZ2ZkJnVWI1WXZ6LVhsN0FiOGs2MA?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-292743e7938594fe0031",
+      "slug": "external-292743e7938594fe0031",
+      "title": "경기도교육청, 학교 현장 불합리한 관행 개선…현장 요구 80건 해결 추진",
+      "published_at": "2026-12-23T07:44:05Z",
+      "source_name": "경기신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsNjZVZDVOc0ZZNXA2dkNmWWh1dGZuRHZBdVlDQkQzaXdVTG5fWlpsUHA5N0s3ckNqdXBLZFpCMmFnbEhiOU5jTWdqYXU5RkJZazVWMjFGYWJ5VktDQWsydy1R?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-160813c0bfaf15e82364",
+      "slug": "external-160813c0bfaf15e82364",
+      "title": "경기도교육청, 지역 추천 교육장 임용 18곳으로 확대",
+      "published_at": "2026-12-23T07:39:58Z",
+      "source_name": "디스커버리뉴스(DISCOVERYNEWS)",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TY0FGREV3ZVh3Y0JLckt0RnJVR3NkZjZYTml5R3gzNndlLUxVYVNXd0dMVlhzZ0FZMTVRTHRISDV0NTNnOXJjMXpFc2ZELTRlUjJkZ1pOZnY0N29Ydkt5am50UmZOWGp3bU40Tl9MRXZ5dw?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-803a2b23b70eabe8303f",
+      "slug": "external-803a2b23b70eabe8303f",
+      "title": "경기도교육청, 학교 현장 개선 요구 100건 중 80건 수용",
+      "published_at": "2026-12-23T07:37:37Z",
+      "source_name": "디스커버리뉴스(DISCOVERYNEWS)",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oT1dXZzRmTHJ6UzlYbEV1RGlJQndJUW1DTTF6YXJzeVhkMnNRX0JuR1g4VW9MWHNkaUN1Zm5YQ0NILWxTZHNNTEQ1T3A3Mlg4NmRtV1dPR1Z4ekIwTWRHMFdTdkpLTGFCUFRQdWwwaUg3UQ?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-05195a398b978e8a33c8",
+      "slug": "external-05195a398b978e8a33c8",
+      "title": "경기도교육청, 교사 요구 100건 중 80건 개선 방안 마련",
+      "published_at": "2026-12-23T07:31:55Z",
+      "source_name": "화성저널",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXODRNSkI3aWIyMzUxcDY1VElpUkw3bG56Y0Q5MnNGZXAxS0F0M0d6dG0zNEQzdFFmSVR5Y0FLakFLSjFqR2l0V1FUSVpha2V4Rk9EYTVHU2hfNERlSjBkenJkOVNOdw?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-a5efdd598dc86e522340",
+      "slug": "external-a5efdd598dc86e522340",
+      "title": "경상남도교육청..일흔에도 아흔에도, 배움의 꿈을 꽃피우다",
+      "published_at": "2026-12-23T07:27:00Z",
+      "source_name": "미디어투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tTlBxSERuVDRuTEtJT1p6eFNtajlfN1JOODN4NzRrajhacjJDOXlraTdfUWlXVURnSDhGaERYNElKUjVYWGRHVm9R?oc=5",
+      "source_key": "gne_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-e1c6195efd5dc89ad60d",
+      "slug": "external-e1c6195efd5dc89ad60d",
+      "title": "교사 잡무 덜어준다…경기도교육청 ‘행정업무 ZERO’ 내년 25개 지원청 전면 도입",
+      "published_at": "2026-12-23T07:22:57Z",
+      "source_name": "경기신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2VURwcTBZaWQ1OFpjdXc5SlRlVHoxa3h0a3RxVjZFYnFBVEZ5QjcyRWcyMTFtYkVXckNGWEZKZkF1cjBldVZkdXVoMzY2OHNZYzFGaXdQZlA4dl96TTlVSGNB?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-72c069db49eb1a2ec417",
+      "slug": "external-72c069db49eb1a2ec417",
+      "title": "경기도교육청, 공모 교육장 7명 선정…“교육자치 대전환”",
+      "published_at": "2026-12-23T07:14:04Z",
+      "source_name": "문화일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVNG9iYTNsUGw5dW1OX2Y1RXZKaXVxalg4dE5rZU9tV2ZVWEdXVzJmUDczSUlJRGw5REhKZ2hFX1VnTi1HaFVzU3lqcHhSblV1?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-b19e58a4b9413adde8b1",
+      "slug": "external-b19e58a4b9413adde8b1",
+      "title": "경기도교육청, 지역 추천 교육장 7명 임용",
+      "published_at": "2026-12-23T07:12:18Z",
+      "source_name": "메트로신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JY0NpOUloN3hkNW1tNlcxSUlXaThHLXBUa2poeEZodUhsWklXMFQtczlfZWdwMElaNUEySEZoRDMxU1QzSlJzX0gtb3ZiMTMwcGZ2TGpGX2ozX2dWcm9tQQ?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-f71265d6297f478ba8fc",
+      "slug": "external-f71265d6297f478ba8fc",
+      "title": "AI 교육부터 창업까지…과기정통부, ‘모두의 AI 성장사다리’ 확대",
+      "published_at": "2026-12-23T06:59:11Z",
+      "source_name": "테크월드",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYNjQwcWswcjZaX21PWERDbjQ0YmxLNDlhTWJ6MzlGN0JKeC1wbUYwX1lMTFJ3UU4xa2Q0NF9NN0hWakpwWUwwT0JmTkVSN25CZUpsZ0l1alpkSEdjLW9tb1VaUU1sY3Ay?oc=5",
+      "source_key": "msit",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-fef15c40612b5d1e8b7a",
+      "slug": "external-fef15c40612b5d1e8b7a",
+      "title": "산림청, 서천 지진 관련 '산사태와 땅밀림' 긴급 점검 나서",
+      "published_at": "2026-12-23T06:53:32Z",
+      "source_name": "티제이비",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3ejkzNlRZQUlpWmpVaGZTV0t0WDVBcjdVM3JMU2NhcUpnNmRhci0tMjMycXBWMldoT0dqTFUtQko5OElfOUF6Z1E5TkFWTjVsV1BxRGhSbXlSRnQt?oc=5",
+      "source_key": "forest",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-9f6744a74e6afbf5c6df",
+      "slug": "external-9f6744a74e6afbf5c6df",
+      "title": "충청남도교육청서부평생교육원, '장애인 평생교육 프로그램' 운영 성료",
+      "published_at": "2026-12-23T06:51:11Z",
+      "source_name": "서산포스트",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vZEl5ZjRiclg3dlBUT1NIeTJHLXZCQkZOcDAxM2ttaEVQSU5pT1hNaGNIX2UydmxGNUM5Y2FVMUY2dWhyZmxrVEZtRzJjS0UwVVlTNUN2cEJKZ0JOOWk4VWczX0NwTTdrQkhVZ2paSQ?oc=5",
+      "source_key": "cne_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-053b77b0b53ca2bdf6d3",
+      "slug": "external-053b77b0b53ca2bdf6d3",
+      "title": "실험 설계·논문 초안 작성 돕는 ‘과학 AI-Lab’ 공개",
+      "published_at": "2026-12-23T06:42:49Z",
+      "source_name": "간호사신문",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMVDRHTVhhTUlxb0lRQURjSkI0Q0NSSEpOcVFuRERXYlkyNXp0b01qWGpGWkZTMC1EQVVobU5YeV82d3h3UkdLZEVBQ1lqSVpqTVF3WGlUQUtHdnBOQWVqZnE3emxhamMyZzV6bGlR?oc=5",
+      "source_key": "msit",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-31681786e2efe994bd7b",
+      "slug": "external-31681786e2efe994bd7b",
+      "title": "산림청, 서천 지진 여파 산사태·땅밀림 우려지역 긴급 점검",
+      "published_at": "2026-12-23T06:42:07Z",
+      "source_name": "천지일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IVU9EZ3JWMExSdUE4MU9SYkdvTlFIMzhDSmxLczVkNUNkbDZxcklGeGF6eGhDdk8wbjhhWDNicUFRclVGY1FrTUdlYjB6RTZXVXc1QUdSZ0s0bldNUU1KaHdFbkY5cDc3WEE?oc=5",
+      "source_key": "forest",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-b143066b8927bdb38019",
+      "slug": "external-b143066b8927bdb38019",
+      "title": "경기도교육청, 공모 교육장 7명 발표… 내년 9월 전면 도입",
+      "published_at": "2026-12-23T06:40:09Z",
+      "source_name": "경기일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGRzBaWnB4TnZHcXk2NFhmWHFLaEdTZGtKRXkyNmNHN2JKMVFyRkhlSlpnUDFnZjlSRFZnOWJKbk91dnZzdEhnNk9CR19vdEtZTDFxTzAxallpRXM?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-474289a929e954255a95",
+      "slug": "external-474289a929e954255a95",
+      "title": "체험학습·생존수영·CCTV 행정업무, 학교 대신 교육청이 맡는다",
+      "published_at": "2026-12-23T06:25:38Z",
+      "source_name": "연합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBObldveGxNNUs3Ym1hWldxVERrQ084M3NfU1ctU3VRQ1hkM2RhUUpGMVMtVTIydWRQbENuSDNXME9Vc2tQb0I2Y09qTjIyWjBabHMtYXhzbnpSWUXSAWBBVV95cUxOT0U1VmxUaXBSUGJHVl9sdDlTbmhrVkF2aUwyUXJkOS15XzctdXJsaW9QLXFYSmVJNHlGVGVuRTJVYTlhSEJyZ0JnMnA2M0dqd21fWFFhYkRNQnloRDJkT0c?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-7c5c1a94e644642c00db",
+      "slug": "external-7c5c1a94e644642c00db",
+      "title": "서천 지진 산사태·땅밀림 우려…산림청 긴급 점검",
+      "published_at": "2026-12-23T06:21:04Z",
+      "source_name": "OBC 뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10RUVxU1lfd3pIYzNsVE1HOVJKUHFMdlNPemNuMXE3SjNEOUpUZ3ZnN1ZaVGp1UkZEdjM1c2R5TmRxaWY4WjF4aWRlSzBRVnZ3clJHWkZLdnRwVS1qWmlXeWZrd3I1MVQ0cUE?oc=5",
+      "source_key": "forest",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-ff3c6717ff6c207ee012",
+      "slug": "external-ff3c6717ff6c207ee012",
+      "title": "전북교육청, 지역 국립대 3곳과 교육협력 성과 점검",
+      "published_at": "2026-12-23T06:18:34Z",
+      "source_name": "투데이안",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuUmdJbzlJTUpsYXphcDM2cjRxWW51WDRNcUZmR0pnZExWNTdnTmRVRk5QTWxwWjlNSGlVZ2xxblp6YnFjMnJIcndpUHJZSlVnRmQ4NGI4djRUVjlxQl8yYXN6dEc3and6?oc=5",
+      "source_key": "jbe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-8896a411b3a856f01eae",
+      "slug": "external-8896a411b3a856f01eae",
+      "title": "양평군, 친환경 행정 성과로 제12회 그린시티 첫 선정 및 기후에너지환경부 장관 표창 받아",
+      "published_at": "2026-12-23T06:06:12Z",
+      "source_name": "Queen 이코노미퀸",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13NExOUjlDU1ZiNWtZM0QzUlJmRC1TRzd6WFJEX05XTE9PcG04bVpWb3RudUxydWE4UlNuVU9NSXM3b0pGLVZfRkVOQTZlY2MybjU4a2JDQVZwN2hFZUYteXNsclRrZW1G?oc=5",
+      "source_key": "mcee",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-2ebd7f279db0c2e1c220",
+      "slug": "external-2ebd7f279db0c2e1c220",
+      "title": "인천광역시교육청, 2026 IFEZ 경관어워드 학교 신축 설계 2건 우수상",
+      "published_at": "2026-12-23T06:05:02Z",
+      "source_name": "웹이코노미",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WRjIzd3VrYzZsRndGd3R1dTlwZFl4TTZWY285SGoyOGc1WFhoWDFpSGVKNzNTM05wMW1SM1VpRW1NNVpNcGttbGxLeHFUMVZQWGgyU2tfalV6c05ONjl4Z0xwMGI1WjJfdnJPd3BIVEtCdw?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-fc7fd87f85b25d4a61e5",
+      "slug": "external-fc7fd87f85b25d4a61e5",
+      "title": "인천광역시교육청, 몽골 옵스도에 읽걷쓰AI 정책학교 10곳 지정 추진",
+      "published_at": "2026-12-23T06:04:22Z",
+      "source_name": "웹이코노미",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwbmFacmlDSm1xN1A3TVg4cmFFTTNCV1M2WUM5TUExRE5OQXNIYmhJb3dUcVBYdkFOY2FEdzN5UzNvNnp4ckt3Zm9GQnhLREZuUThlTVdUc0ZJc3AxUERGT010anNzZDZpZFMtTFpBeHY3UQ?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-52345e18927e7946224b",
+      "slug": "external-52345e18927e7946224b",
+      "title": "산림청, 현장과 함께 정책 추진방향 논의",
+      "published_at": "2026-12-23T06:04:18Z",
+      "source_name": "서울Pn",
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CM3lXWkNpdmZlVG5TTlRRYkVMOXJJa2NEZ29rc1RXa3F6bENCc21kc0xpRndCbWJfYkpDakZTRWRFOGVSUW1UeUtvT0pCNEFrS1dTN2pvQmw1eEJCVWQ1RDZn?oc=5",
+      "source_key": "forest",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-be15b89062290bc49b48",
+      "slug": "external-be15b89062290bc49b48",
+      "title": "인천광역시교육청, 교육공동체 의견 반영해 청렴정책 설문조사 실시",
+      "published_at": "2026-12-23T06:02:01Z",
+      "source_name": "웹이코노미",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sNnIzbjJCUzd3UkhJbHQyWEpnc2t0UkR5RGMwSW1USmh6NElDdV8xNlZMM0JsdXdha0pRWk1GSHhtQVp0c3RNWW9WS3ZkVktQaDNVR1Rla25YTVNXanczOU1XcWxULVZhc1plbDE2VVBLZw?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-b38c460427c3ca2a47bc",
+      "slug": "external-b38c460427c3ca2a47bc",
+      "title": "산림청, 가을 산불 43% 줄었다…선제 대응 주민 피해 '제로'",
+      "published_at": "2026-12-23T05:58:17Z",
+      "source_name": "전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yTFVJb1l4QnlaOUFLNXB1U1pxVk0xYkpVLTRUM2VtUl9YZDdEd2htSTVjcGNHcjc3RzN4Yk9jTWVWOTNvWXVUNm9qcHhndw?oc=5",
+      "source_key": "forest",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-abe8362c7013878a7f3a",
+      "slug": "external-abe8362c7013878a7f3a",
+      "title": "인천광역시교육청학생교육원, 2027학년도 체험교육 프로그램 온라인 설명회 진행",
+      "published_at": "2026-12-23T05:56:16Z",
+      "source_name": "웹이코노미",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tdjVXbUJlVnhPQW9nYmozWW9na0lxVHhTOGRTclJ3TDlyN1RIWmRKLWFjcjVLUktuZHdDOGVGQUdEczRNaEVEaG9GTWVUNWFRcjNrOU9LOVN5Um52RmlrTVd1anN3X3RMdGkwNjdIWXpYQQ?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-f4332cd0b6dee34c45b3",
+      "slug": "external-f4332cd0b6dee34c45b3",
+      "title": "인천광역시교육청유아교육진흥원, 유치원 안전교육 자료 개발·보급",
+      "published_at": "2026-12-23T05:55:54Z",
+      "source_name": "웹이코노미",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UUzd2WVZYZFRXNkJfa1NYYV9pY1dMOFo2Tzh0QnJCWHJfc1lHbktoX3Z5QW9yenMtblkwYVBXaDJlbFBEdWlRaExHbW1fNFdxY2N2bXltM1QzbVg3akczbTZ1cVpId2NIUVd5WnRlbjdBdw?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-3bb910b0795e186cc1b2",
+      "slug": "external-3bb910b0795e186cc1b2",
+      "title": "천호성 전북교육감, 중국총영사 접견…'전북유학' 확대 논의",
+      "published_at": "2026-12-23T05:55:27Z",
+      "source_name": "연합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NaXBkMC1LemtxY1NyUXpBREVvSjg1YnJveWtrQ04yaUsyYWwxTFY2amlhRHBGUmR2VXNqSWZKUU5IRWdWemNqdHM0NVpDSEpDMzM4ZzlGVDAtVDg?oc=5",
+      "source_key": "jbe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-30b7463f7cfc9ed407da",
+      "slug": "external-30b7463f7cfc9ed407da",
+      "title": "과기정통부, '2026 과학영재교육 페스티벌' 개최",
+      "published_at": "2026-12-23T05:52:26Z",
+      "source_name": "전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vcklIUmFDZmx5M0tCc1dkQmVTZkgwaDEwaHlTVE8yYlQxRW9BQnBaWUtkaEk1Mm94VDM1UkNBeW40TTM4X3c1blA3TVRwQQ?oc=5",
+      "source_key": "msit",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-74395b7e583bc5d3bb20",
+      "slug": "external-74395b7e583bc5d3bb20",
+      "title": "기후에너지환경부, 제방 등 국가하천 시설 일제히 점검… 보수·보강 필요한 406건 단계별로 관리",
+      "published_at": "2026-12-23T05:51:12Z",
+      "source_name": "누리일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiRE5pd3gtQmxGMlVLOHYyMUVrS3VHeWZTbDFCZjlCemdqdkNGLTFTendmVzIxcHE1NDFJX0FudVBxeERSbWpocFBzT04tcUJ2VGhiOE9SNGVnWGR0?oc=5",
+      "source_key": "mcee",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-6a44170aad9d5e6cad93",
+      "slug": "external-6a44170aad9d5e6cad93",
+      "title": "산림청, 서천 지진 관련 산사태·땅밀림 우려지 긴급 점검",
+      "published_at": "2026-12-23T05:39:05Z",
+      "source_name": "연합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SWUpEZnNGSkRXLXMxdFVBUnhfVFRoQmFYNkpWUjNMeUo1MkhiOFFKQXFxX19SRjh0TzdXMUE1N2g0T04tMkpabzY1OGQzdDJlVUx3c1dCV1Z0aVXSAWBBVV95cUxQZGI2TUkwR0pkY2xjbHExM0RRS3d3cGZ1bTQtSm1uTlpKbVNna3M5QllVX0xCZUp0M05ia3RJUzk3TGFRODFWZnJNbExmZjFtMmF0QmNGWmhrR184Q1Qxb1E?oc=5",
+      "source_key": "forest",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-4d16987f36d3883f1f8b",
+      "slug": "external-4d16987f36d3883f1f8b",
+      "title": "학교와 마을이 함께 키운 아이들의 꿈…포항 기북초, 아름다운학교대상 수상",
+      "published_at": "2026-12-23T05:33:03Z",
+      "source_name": "이로운넷",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HbjktWURha0F1UTBfVG5rTy15czFOUmtrWmsxWUZaMWVvampGUkQ4Zkp0bF9TR2JNQ1I4QnRrSjdPd1VTSElBYVhELWFkczlBSFBuaEJMWUlYRXFjRFZ3Qy03WHIwVTg?oc=5",
+      "source_key": "beautiful_school",
+      "section": "아름다운학교대상",
+      "auto_source": true
+    },
+    {
+      "id": "external-3c470b41e091d8dc9476",
+      "slug": "external-3c470b41e091d8dc9476",
+      "title": "아동 정신건강 진료 4년 새 두 배…교육부 조직개편 속 전문성 확보 관건",
+      "published_at": "2026-12-23T05:33:00Z",
+      "source_name": "뉴스핌",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uc19yUlZyUHZHbTBVcFd3UFhJTWlqaG1zcnFyQVgteGx5cFNKZWVCUjduWGpoQ1BVd3lTSWFHZ1U0WWRKVGoyX0l0c2hTTHpjQ21hMEFodDdSZ0xx?oc=5",
+      "source_key": "moe",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-9a3932e2a24f857ecbf3",
+      "slug": "external-9a3932e2a24f857ecbf3",
+      "title": "경북교육청, 전국 최초 119·112 연계 학교 안전망 구축 나선다",
+      "published_at": "2026-12-23T05:29:13Z",
+      "source_name": "이로운넷",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVYkZKUTNfYUZUcXozV212Y2t6cnYxcWpwbjhCRW15enFSeWZrZzJMQy1qSUtfWWkzZU5RSDRBdTFGM1dWd0RVaHRSOW9PaF9QUVFneUU1TFRMVWdHcnRjWTRTMjV6WkU?oc=5",
+      "source_key": "gbe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-4d0ecaf2db16846c3e39",
+      "slug": "external-4d0ecaf2db16846c3e39",
+      "title": "포항 기북초, 제27회 아름다운학교대상 ‘경상북도교육감상’ 수상",
+      "published_at": "2026-12-23T05:27:46Z",
+      "source_name": "경북신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QQnZjRlNET2RIM0JHNFZiT1h4Q1BzcDM0SnMxSE52Y2g5dEo3ZEdVTnd0WlF6RE5WdnRfMVVIdjhkYk9SbjJxX3BNYXBkT1kydHJ4eWcydUY?oc=5",
+      "source_key": "beautiful_school",
+      "section": "아름다운학교대상",
+      "auto_source": true
+    },
+    {
+      "id": "external-5abf948677613eefff3c",
+      "slug": "external-5abf948677613eefff3c",
+      "title": "[양평소식] 군, '그린시티'에 선정…기후부 장관상 수상",
+      "published_at": "2026-12-23T05:27:06Z",
+      "source_name": "연합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40SDBVSVFvTGU4WDQ0S1Q1eVVMYzl5UUR0NEI3XzI0YlBWTGRDa2E5dVJpbTlEWFlWUjVRRnloNlg3NGM5RFN4bEdMV09pTlJISGY4VEZ6MWVqYWvSAWBBVV95cUxNTElQM0FNeFYtUmhDbEx4VzhKd3AtQzlOaHRYYkxlaTk2ZmFtWDdLT2JyX1FmZk16MmhHYXc0WFhXTGkxbkdGQ2VMb09qSGQ0aWVoUnhBb3dWODVmLVhfd1o?oc=5",
+      "source_key": "mcee",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-ae959b59dae509ea3c33",
+      "slug": "external-ae959b59dae509ea3c33",
+      "title": "전북교육청, AI 교육 선도·중점 학교 200곳 공모",
+      "published_at": "2026-12-23T05:26:08Z",
+      "source_name": "매일경제 마켓",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1eXFFWkNtZ1pIU3BkM2FDQW9vb2VGTnZpaGJVZ0RIeG5EOUpITlkwYUY1WVU4TVJrM285UUU0SUhfYzZfclZzekZhc1VmMGU1cEE?oc=5",
+      "source_key": "jbe_edu",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-e16cbc127cf8fbf1b982",
+      "slug": "external-e16cbc127cf8fbf1b982",
+      "title": "WKBL, 부산광역시교육청·BNK부산은행과 3자 업무협약 체결…\"지역 여자농구 저변 확대에 긍정적 효과 기대\"",
+      "published_at": "2026-12-23T05:25:19Z",
+      "source_name": "마이데일리",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mM08yNkU1eDRaRWF1TUVHY1Z4bEpld0xUX1VFdHcxc2g5MzM1dlZEWTlJN1NZeXRiYVMzSGFOLXB5SlRMNlVxWDBVT3NEZUdpdk5Eb0p1cHE4VTNjOEt5UQ?oc=5",
+      "source_key": "pen_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-da4b51a82a03531cbea9",
+      "slug": "external-da4b51a82a03531cbea9",
+      "title": "기상청, ‘2026 엘니뇨 백서’ 발간··· 기후변화 영향 분석 강화",
+      "published_at": "2026-12-23T05:25:00Z",
+      "source_name": "환경일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oTzRla0h1aUFqSE9QTXQ4TGlYZGsxWlV6TFJVNEZtOEpGTDd6TExhNUZ3LWI3RU41U3NSc050VVh0R3ZUMWN1RHdRWVpSWHRIUjJXSFREaXRUQjJuNFBWTWNaYlFSYzVF?oc=5",
+      "source_key": "kma",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-39974db2f4200be8963f",
+      "slug": "external-39974db2f4200be8963f",
+      "title": "산림청, 가을철 산불 43% 감소···주민 피해 'ZERO'",
+      "published_at": "2026-12-23T05:24:49Z",
+      "source_name": "팍스경제TV",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xbkJRbGtadUF1TVRXcy1jejQzdWduMHg2YmhlZE1TU08yWm1DclpIZm5oa1V0aUF4Rmc3a21fNWRxQXp5OUFBYXloVXc3dDFUcVo3NGhvTHBTTWF5MG1kQjdYTC15THRN?oc=5",
+      "source_key": "forest",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-3ecd25ebd3a55b5474ae",
+      "slug": "external-3ecd25ebd3a55b5474ae",
+      "title": "경북교육청, 적극행정 경진대회 전국 유일 12회 연속 수상…교육재정 3억원 확보",
+      "published_at": "2026-12-23T05:21:01Z",
+      "source_name": "이로운넷",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tdU1DZms4clZpclQ3dlY4SG5wQUVrZTZsamhnQTdlOGdsSHhUbl9KWW1Fbl9tc1ExcHVNVklPM3VHaWR1Vk9xcktHU1JHemhaYklHcG43SGFRTjVrbEFSRkQ4aU1MeUk?oc=5",
+      "source_key": "gbe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-8a944595939d0c2ca9eb",
+      "slug": "external-8a944595939d0c2ca9eb",
+      "title": "부산시교육청, 특수교육 통학 지원 횟수 2배 확대…북부지원청도 95명에 6,000만 원 지원",
+      "published_at": "2026-12-23T05:18:26Z",
+      "source_name": "서울일보",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SWUxFakV1QWhEUkJvQnVESktYa2JPMmdBTU9za1hoNzdWWlhRaEdxN0R6WXdQazBCTHBxMlVJdlBXMjlUU21ySUxCSjhKQ2k1ajZtbDZlSEUwZFBXOTFpckVrR0NSMWhSR25hUtIBb0FVX3lxTE1kZlU2WkREc2VnU1N6Yms2RnZ2N19rZFlMMmY5LVd6cS1VYzJRMFBkcTg5N2UxalRUWF9vQWZHZF9SdWNqc2RmZnZXNldmN19Qdmh6Q3lGYVFTVjJsY1pNT2xrcFRpNGo0bm8zQXNQMA?oc=5",
+      "source_key": "pen_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-16036a366414cd6ffa0f",
+      "slug": "external-16036a366414cd6ffa0f",
+      "title": "과학기술정보통신부, AI 기반으로 연구 전주기를 지원하는 과학 AI-Lab 첫 선 보인다",
+      "published_at": "2026-12-23T05:18:08Z",
+      "source_name": "경기종합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lZ2dxRWlhanhtRjZfczNOUnhyenlUbHB4X1JMTTVMSTR0N29XeWFZSzAwLWhMZkVtMmlhcGlOVkxrQzhJSHl0MFBVVmN6ODJOaUZiSER3NS13ZEtqZm5pLXQ2ZW9nUkM1dW1iVUswZUhrNzhF?oc=5",
+      "source_key": "msit",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-9362ce50461b4f83cfca",
+      "slug": "external-9362ce50461b4f83cfca",
+      "title": "경북교육청, IB 월드스쿨 5곳 인증…AI 연계 수업·평가 혁신 나선다",
+      "published_at": "2026-12-23T05:10:11Z",
+      "source_name": "이로운넷",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zSWVVenFtS05iMzFrbXYxOUg3a0tIY05HMzRYSFhzWlB4dTBsUFNTM2NrbUZTSTFGS1NXU2hKX1Q1LXdySXh2cXp5cDFYc1lobUt3NnFxQlB1V044cXpYZkNBRkNZSU0?oc=5",
+      "source_key": "gbe_edu",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-f04d072e02d571078b30",
+      "slug": "external-f04d072e02d571078b30",
+      "title": "성북구의회 양순임 의장 ‘2026 대한민국 ESG 경영대상’ 공공리더십 부문 수상",
+      "published_at": "2026-12-23T05:04:02Z",
+      "source_name": "산경일보",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3aTZZQlJLOW1qeVpKdE1Dd1VrM0pQY3o2TTh2SmJ5TFFmbGRvQVpnRkJjaHZQZHNPQmxsc2NrU01wXzlUemlWdG5uVHZHc0FTOU14Z2ZCMU1ycXp5QTdKQnpJdmRFMXJGeENHRjdSMWo?oc=5",
+      "source_key": "esg_award",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-f08d03478145f0817370",
+      "slug": "external-f08d03478145f0817370",
+      "title": "충남교육청평생교육원, 어린이 독서교실 역대 최대 규모 운영… 301명 참여",
+      "published_at": "2026-12-23T05:03:24Z",
+      "source_name": "현대경제",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnd0VXTG5aSms4eXBvN0F5RUpHT0RJY25YQ0JXeEdGblBxYlVzZGtSV2NITlhxVDZPR2JHU0YwRS1LbU9pdTd3ajF0azc4NjllaXktOGR3QVRBOWx5MzVkbUgzRm9aUEtmNGNv?oc=5",
+      "source_key": "cne_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-5072e0ab919d66394efe",
+      "slug": "external-5072e0ab919d66394efe",
+      "title": "전북교육청, 2027년 AI 교육 선도학교 110곳·중점학교 90곳 운영",
+      "published_at": "2026-12-23T05:01:04Z",
+      "source_name": "아주경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LTThwUTlZd0FGdGRnTGl2V2NXeXNIaXJoZmd0c0JSb3hlRFpqUTNVVko2N3A0cm1HcG43T3ZRcmc1a1I3U2I1dXRvTEhzOWJwdFhjVjVUWUF4QQ?oc=5",
+      "source_key": "jbe_edu",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-c754f3250e62418c9ecc",
+      "slug": "external-c754f3250e62418c9ecc",
+      "title": "AI가 가설부터 논문 초안까지 돕는다…정부 '과학 AI 랩' 첫선",
+      "published_at": "2026-12-23T05:00:00Z",
+      "source_name": "뉴시스",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KbkxIY0RUYUNTV2JmSjVkWkdVWGY4TlpqTGhNZnltWG0zb0NNTEVYX1UyaTgzSjQtMEMyc2kwdjljcEE3VUM4bHA5bG1NOFlLcWhuNGhieG92VUUyb1RmY9IBeEFVX3lxTE93VFZwMExwTXFZQ2tpakhVVU40MU9OeGRuaXRWUkRVX3cxRG9NUVkwYlRYUDktYlVBS0E2aW5xb2V0eUlkS2N4Z0M0SEV6Mm9Jek93QVlLakd0MlZHX3ktc2M3dU5OTkREMTFNMi1XSHNsdlNRLTRydw?oc=5",
+      "source_key": "msit",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-714b8cb7a3aba60bc71b",
+      "slug": "external-714b8cb7a3aba60bc71b",
+      "title": "'과학 AI-랩' 첫 선…AI 기반 연구 전 주기 지원",
+      "published_at": "2026-12-23T05:00:00Z",
+      "source_name": "전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02NFZKSG92dnhITXMzc1RibF8wVWNhbmRiODJER2t2ZUN4MW15SDJ5RmIxV2dDbFBtRVNvamV4dzI1WU4tT2VUVGtpVW02UQ?oc=5",
+      "source_key": "msit",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-756e8703d473db3f7bcb",
+      "slug": "external-756e8703d473db3f7bcb",
+      "title": "WKBL, 부산교육청·부산은행과 여학생 학교스포츠클럽 활성화 '맞손'",
+      "published_at": "2026-12-23T04:55:11Z",
+      "source_name": "뉴스1",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zSnhqaXRxck1ZVVR6RE1TX1Z1TmM5dkJURGxyclQwRm1ackVXRW5zT0hYejN0UG80a21oSGFLVWY4THNQVzVxVGt0NU5ObjBJeTgtU3Z2RE5UZw?oc=5",
+      "source_key": "pen_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-eb1dc6b09dd7d8f462a3",
+      "slug": "external-eb1dc6b09dd7d8f462a3",
+      "title": "한강에 사람 빠지면 AI가 감지하고 드론 출동…피지컬 AI 인명구조 실증",
+      "published_at": "2026-12-23T04:53:06Z",
+      "source_name": "키즈맘",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHV1NIRXJzQ3JuZFFYeHFhck1GcGpkVnBjRXRab3Y2d1k1Yi1CRmpOZEpkRGhmVzdocUw1OGI1LTJ6ZVJIV3pQdXJoZER1Y2lzX3NzNUVrNElGUVliQ2FxRXhwaHNSWnNx?oc=5",
+      "source_key": "nipa",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-1d11af3cd6d63f51602c",
+      "slug": "external-1d11af3cd6d63f51602c",
+      "title": "교육부, 특수외국어 교육 확대…AI 융합·외교통상 인재 양성",
+      "published_at": "2026-12-23T04:42:08Z",
+      "source_name": "전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJR01qeVJDXzBPb1Q4Tm1uMm9lM3I5RGdLdHF1MXAxa3docUJDZU5IU0VzZ2tWekN2T1ZQZVZ5WXhLdmFndmlSalFNTUZUZw?oc=5",
+      "source_key": "moe",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-f47283d46ad4c441b523",
+      "slug": "external-f47283d46ad4c441b523",
+      "title": "양평군, 첫 그린시티 선정…기후에너지환경부 장관상 영예",
+      "published_at": "2026-12-23T04:40:00Z",
+      "source_name": "위키트리",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkWmxKSV8xZkt1MjRYR2JwRnYxcy1IcU1iOTYxYUVtcFh0T0RMUXUtZ2VnWnBYWW03bURKXzFRUC1BVHBRYnBlT196ekFuMTVzU2dYN0J3?oc=5",
+      "source_key": "mcee",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-bdabfe25b157b5996d66",
+      "slug": "external-bdabfe25b157b5996d66",
+      "title": "WKBL, 부산교육청·부산은행과 학교스포츠클럽 활성화 업무협약",
+      "published_at": "2026-12-23T04:33:19Z",
+      "source_name": "연합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PM0R3T3NxM200bG96OFgtakRRM0k2SUZETm5lTl9kNlNaMlZyMFlmb3hYTHc3ajNaOGRYQkEzUy14Nk5PU0tNc3RkQldyMjIwXy1Ja2tSdGV5VVHSAWBBVV95cUxQSTFXeVRHOVhvUlBYc0pkdDRnZ2lzVU40aEtsR0NzR3gxSWdwbV9yMkZmbXF2ZnZVNTNrdzFBNDMwbVlxbHAwc1hBUkh2QzZKZ3VwbEsyTnczenRSZ3Y4Y2Q?oc=5",
+      "source_key": "pen_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-a66d91d5d0613c545f54",
+      "slug": "external-a66d91d5d0613c545f54",
+      "title": "WKBL, 부산교육청·BNK부산은행과 여학생 농구 활성화 협약",
+      "published_at": "2026-12-23T04:31:00Z",
+      "source_name": "조선일보",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRVh2LXJ5bUZ6Yi1CTXNSLV9wZEF0RWlBbnRUc2JkT25jV2hUQ21SaGNhZEhJZ3A0LTJNZUlkWEdsOENHYWdURHNwUjBseWhWeG9pOHdqMnluWjhUUGtQdHdvLTRFVFZLWDVCZWZJcC1CMk50OTI2TThENWltajhtY3owOEtaZw?oc=5",
+      "source_key": "pen_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-4de701910819c925b517",
+      "slug": "external-4de701910819c925b517",
+      "title": "경기도교육청, 서은혜 작가·특수교육학생과 특별한 '기념품' 제작",
+      "published_at": "2026-12-23T04:12:26Z",
+      "source_name": "머니투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpWm9DOXotMFhDRUZ1bjNtenZIT0xtbHVMZTNPcVRHLUxMb2c1ZDNrQTZzNWk0TFlfSExoTHBOdmdWTTB2eDhQWTA2Mlk1SmZJeEFmSmczcFc5RkhDc0VwaGQ3dnl2S2dpTVHSAW9BVV95cUxOX0JyNEhLMkZuQ1ktMTBSa3dudjlDbDhBLWlkWGFBa3haOVRibk96U3pMRzNnRUJtMDl3U3pvM2J0a3NLTEZkeFByMkhseWtGNE01YlFzZlg4dzFJVVUzaU9BNHpOVUlqWkZPM0xnQWM?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-4524656796b74f6a4235",
+      "slug": "external-4524656796b74f6a4235",
+      "title": "학생교육원, 2027학년도 체험교육 프로그램 안내 온라인 설명회 개최 등",
+      "published_at": "2026-12-23T04:10:00Z",
+      "source_name": "사회적경제뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBkandIbkk0Z2xrXzdWN2cxd0dQNi1qc1RmMGlVeGpwTHZtY0FDS3lfTVBXbHMwRlJfN2NHX19SUQ?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-aed5e545a071f844d15a",
+      "slug": "external-aed5e545a071f844d15a",
+      "title": "인천광역시교육청, `읽걷쓰AI 국제학술대회` 개최",
+      "published_at": "2026-12-23T03:57:37Z",
+      "source_name": "뉴스팟",
+      "source_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1jYWtvWGlDb0N0bHI1cmVjc05wendFdTU2N3NuNFN6OGdlSlVscG1BUENWQnFZeHB1X3JVUjRjZzNTbW8?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-2699cc885f24451c6ce9",
+      "slug": "external-2699cc885f24451c6ce9",
+      "title": "WKBL, 부산시교육청·부산은행과 업무 협약 체결",
+      "published_at": "2026-12-23T03:36:52Z",
+      "source_name": "MHN스포츠",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fclFidzV4QXZkTXlsaWw4NWlpQWxBaWVodC13ZE5kSlRUcm50OE9RaXNnSTlJLVVZcVd3d0JmamNXRElDMnB1bkNXek9DakpxY193SjBxTjRuTERNSW1HazI0VQ?oc=5",
+      "source_key": "pen_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-e55fd0f16c8aa6a9c6a1",
+      "slug": "external-e55fd0f16c8aa6a9c6a1",
+      "title": "경북교육청, 위원회 운영 전문성·신뢰도 강화 나선다",
+      "published_at": "2026-12-23T03:36:10Z",
+      "source_name": "웹이코노미",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ERWVqVG1NdjA4MGZFUGE1aFpyS3VueUxiZ05BQkFVV1FTcVh6MGRvVnNFQmdOaUVIaEFGRzRpaXZmbUd2MVdTR0JmcWlIbEQ5R21MZlpLR1Bic1ZRcEYwMWtiaXBieGNBcWFhdmZWZ2ljUQ?oc=5",
+      "source_key": "gbe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-68b25400279b16303c74",
+      "slug": "external-68b25400279b16303c74",
+      "title": "교육부, 53개 특수외국어 교육 확대…AI 융합인재 양성 나선다",
+      "published_at": "2026-12-23T03:17:33Z",
+      "source_name": "에듀플러스",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oN1ZiUFVZMDlPMl9TNFNzRWxPN2UtZ01rb2g2ZXF6LWpvRnpxc2pnM2RyZU9Cb0FLY1JoMzVob0hOc2lKWGFzWG9pZmg4M1VqX3pOZ2N2Z01FemNHQnZiQTBBTXFLRzd3OGVtWjZB0gFyQVVfeXFMUE92R0RVWWVia1ZMN3JiRk5vN3RzOVBJREN5WFZxVGlxSGdMVWpEVTFlUG5icTZXUnpFUURHY1l2anZMY3RYbGd6a25OQlRBX3N4WjZDenZaTi12aUZuMGhlY1FrZW1wb2xxZUYyVUFUcTBn?oc=5",
+      "source_key": "moe",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-8f089f40ba954e2183fe",
+      "slug": "external-8f089f40ba954e2183fe",
+      "title": "WKBL, 부산광역시교육청·BNK부산은행과 업무협약 체결…여자농구 저변 확대 나선다",
+      "published_at": "2026-12-23T03:11:45Z",
+      "source_name": "점프볼",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PRmRnQkNoWU96Nkp6a3lSdEhSUzY5V0xBVXg4LV9pd1J0d0h3eHk1bTdFT0xGNkE0Z0JoQXpsRmZFVEMtY3k4QUdxY1NwWDlndzVZXzZYckpQSW91SnNNbC1xMWlVUldGWXNrRnhnWVY?oc=5",
+      "source_key": "pen_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-4df614cadd0cb6292043",
+      "slug": "external-4df614cadd0cb6292043",
+      "title": "‘시작이 반’ 학교서 키운 관심→프로 코트…WKBL, 부산광역시교육청·BNK부산은행과 업무협약",
+      "published_at": "2026-12-23T03:03:40Z",
+      "source_name": "스포츠서울",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05ejJmS0tsT2htUGs3eTlsT21oTjlLNGFxQUZIcFd2UlBJSjYzZHZUckZ6MVZYRUs1YmJxYnVfaE5PNUM4N25ZVnFiS1UzR2VmMC1jS3VtNjI?oc=5",
+      "source_key": "pen_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-a2b017ef4e070fb2e2ee",
+      "slug": "external-a2b017ef4e070fb2e2ee",
+      "title": "AI·드론으로 한강 수난사고 신속 대응…반포대교서 인명구조 기술 실증",
+      "published_at": "2026-12-23T03:00:59Z",
+      "source_name": "서울뉴스통신",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sbFhxVkU4dG9YbDlCbkNPNEQ3dlpTZ0VPVWJVd1JiUWVDMWVyNTlDS2Y3NjFMQm4yMXRIRjlhUGZlSGxyVWlFQmVNQkhWZEpXX3Y0WjdUVU1MOEJUYmFNeUk2X3VoUGstd1Q0?oc=5",
+      "source_key": "nipa",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-b9f7a1ecb21e627efc0f",
+      "slug": "external-b9f7a1ecb21e627efc0f",
+      "title": "김상희 도의원, 경상북도교육청 행정사무감사서 “통합학급·영양교사 불합리한 처우 개선 및 농산어촌 교육생태계 지원 강화” 촉구",
+      "published_at": "2026-12-23T02:29:42Z",
+      "source_name": "국제i저널",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ma3VtdUFKUWdVX0pYZ2owRkdRc05rMTBEaTRobHJvSk81Z3J5VmF5NzRPc2p1TVNoUk03OExVdnR0R3JjcWQ4cEs5aFZweW5fX3FCb2VTMXdsV2lhWFUwRjFaQnd6VFk?oc=5",
+      "source_key": "gbe_edu",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-205f4db7ef2d97ff62f2",
+      "slug": "external-205f4db7ef2d97ff62f2",
+      "title": "68개 학회 만난 과기정통부…“AI 대전환기 생존의 길 함께 모색”",
+      "published_at": "2026-12-23T02:09:18Z",
+      "source_name": "전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sbVNTQlU4VkhCWGhCQlNHUkliaHpkdU5HbzFfd0E4TTZ5c0gxdWJyVmdYWnFZTGhnU0hONEhLXzd2RTA5Z3MwNDV0dml1dw?oc=5",
+      "source_key": "msit",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-2046953f906fcfb64f71",
+      "slug": "external-2046953f906fcfb64f71",
+      "title": "[더에듀 論] 장관 없이도 돌아가는 교육부…대한민국 교육의 미래는 누가 결정하나",
+      "published_at": "2026-12-23T01:50:50Z",
+      "source_name": "더에듀",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RUFMyRENtTm80eGV5a18zV21GLXpjWVZTM29VYzhsYkNzU0FmazFLQmFsVUF4RlVZVldaX2VwVTFvTWxqdUVfQ2ZJaUl0UHZ3YmVzaGliZjJDbWM?oc=5",
+      "source_key": "moe",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-c040ad2945e47694510a",
+      "slug": "external-c040ad2945e47694510a",
+      "title": "경기도·도교육청 67조 새해 살림 확정… 재정난 속 민생예산 지켰다",
+      "published_at": "2026-12-23T01:45:44Z",
+      "source_name": "뉴데일리 경기",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10Z1N0clJUZ3NOWUt1eHJRekNMTmRlX3p0VnpRR1htVk9mcXF2NnVFckVELVJhN1FYbjhKZlZFcU1wNUtjVFlXWTlpaVJlbkZDRlpZNjJzckZYYzZfcHo3dGpSLUpkYWI0cHVJWkhVRzlmbUdzTDVDbkZ30gF_QVVfeXFMT3NzSEVqajhnZU4tTWpROFhCZ2szZWRiYmVuVlRIN2ZweW40eWtyRDVELVhTODlVSDBhZFJKVnhaMERfd1ZxNzA3MHBQemxDdjVsbms4NWp4QUNYaU1aV3RBYlYyM0FaRnctOWdrTGFBSk1iSjd4clRWRTVsOUNGMA?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-1cd0df8f3abdcb0b4f4b",
+      "slug": "external-1cd0df8f3abdcb0b4f4b",
+      "title": "충남교육청, 정보보호 수준 진단 5년 연속 ‘매우 우수’ 달성",
+      "published_at": "2026-12-23T01:36:35Z",
+      "source_name": "충청메시지",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55T2ZBbm1KRGNKbzl2LVM1TWdSczVnSlFTRkp0YUYzZzVwVTNJd053R1JZZ2NLMXJUVVpveXdmelRKMHhDN0o0OUNoNDEySnFJeWFDOURqdDBuV29MQm9EZjlwcUR3YnRJanlJ?oc=5",
+      "source_key": "cne_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-12e968959dbc2e0636de",
+      "slug": "external-12e968959dbc2e0636de",
+      "title": "전북특별자치도교육청, 학교법인 업무편람 9년 만에 전면 개정",
+      "published_at": "2026-12-23T01:36:27Z",
+      "source_name": "유스연합",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rQWc1cFdvRk9sd1ZXbVVBTVd2WnQtREF5WV9zT1lXbGJQT2hpci1nRTJzeXpadTJKckVJNXlJU1ZyWkR5RDBzMnBNTVI5dzAxYXZV?oc=5",
+      "source_key": "jbe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-b740ccdb1a466f47a6c2",
+      "slug": "external-b740ccdb1a466f47a6c2",
+      "title": "양평군, 제12회 그린시티 선정으로 기후에너지환경부 장관상 수상",
+      "published_at": "2026-12-23T01:35:00Z",
+      "source_name": "이뉴스투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lTHJ4RTFUblFjU3dEOG5hem5uc0RpVXZYanB4d2tEX2Y1VWtUX1Q5NHpTNlpFSGNSdVRFc0xmSVVENldXNlZySGVPWG9DR0FFMVpFbDA1Zi1TdmNkRzhFR0JRTVJoOHd2UnpXQXFBZkPSAXRBVV95cUxPNy1JZ2p4SUdrTjNldWJKZi1ZLWJmallrWUhVM1JZRi1LNGRWRXphVm8tLUhNaGYyRnhjSXdwRURUVmdfUUdwWWI5RDlsZHMwQ0NpTFRlWmd2MkJGbnQxeW9TNVcwTmNmam1pOFpRMVNwUWNZRg?oc=5",
+      "source_key": "mcee",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-2d891c28cd89f1ef4823",
+      "slug": "external-2d891c28cd89f1ef4823",
+      "title": "부산교육청, 특수교육대상학생 통학비 지원 확대",
+      "published_at": "2026-12-23T01:31:09Z",
+      "source_name": "웹이코노미",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mRTl2RlhUZ2g3bDBPdzNXLXpWUkZ2R1VLWlQzMGQ1aFNScl9pVnFKUXhYWGJtOHpKNVJ4VU96WUM4Y1FPTlRPZF9MWi1zLU01LXM3X0Q0LTBMUzBqbGJsTURpbzlWcTE4TGYyMDZabmZtZw?oc=5",
+      "source_key": "pen_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-33e4fc7c97971f585fbd",
+      "slug": "external-33e4fc7c97971f585fbd",
+      "title": "부산교육청, 2026년 부산창업학교 성과보고회 개최",
+      "published_at": "2026-12-23T01:30:28Z",
+      "source_name": "웹이코노미",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GbDBWaTFYV1VZZEhjYUVuZDhlWWpIRU1VZ2Zxek5BaVdGeHJTU2oteVh1bHBVeFBTejM4anJOUTF6RG9tU01RdmxyUkxEazc3VmdKeXNqSUs2ajhZTFRKd0NVM3JuQXRDTnVlMUN2enlqUQ?oc=5",
+      "source_key": "pen_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-ae4116b4283509348fa2",
+      "slug": "external-ae4116b4283509348fa2",
+      "title": "경북교육청, 각종 위원회 운영의 전문성과 신뢰도 높인다",
+      "published_at": "2026-12-23T01:30:05Z",
+      "source_name": "누리일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81U3lTVVRRTFNJWWg5eFNXSnN0ZjAyTXFNb2VwRXdfVjFYTU81eG44eDl1YjdPcWZLLVNaWVJwNERyZVVobE1mX1ZFMWNiTGRRdl9aRUMtVTZFU0FY?oc=5",
+      "source_key": "gbe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-5164da73707a9c51108e",
+      "slug": "external-5164da73707a9c51108e",
+      "title": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권",
+      "published_at": "2026-12-23T01:30:01Z",
+      "source_name": "연합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2YUhmLTI1TEZvTTFQVWtaSE1lakV2bFRLRy1RRUFZMWVjelNRVWlyU3Nna2pwVTItRWM1ZzM3eG9ZNE5JcWZlNGVQay0zQ0t4TlYyeC1hWG5sbUhyb1NGNdIBYEFVX3lxTFA2YUhmLTI1TEZvTTFQVWtaSE1lakV2bFRLRy1RRUFZMWVjelNRVWlyU3Nna2pwVTItRWM1ZzM3eG9ZNE5JcWZlNGVQay0zQ0t4TlYyeC1hWG5sbUhyb1NGNQ?oc=5",
+      "source_key": "nipa",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-c39264bd2972756f7ba3",
+      "slug": "external-c39264bd2972756f7ba3",
+      "title": "과기정통부, 'AI 활용' 연구혁신 추진…68개 학회 의견 수렴",
+      "published_at": "2026-12-23T01:30:00Z",
+      "source_name": "연합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GdVh2ZXVEZERLc0oyd29QNnpuaGJ6NFNSVmR2TTJfNW84SFdac3dYcEMzdnozb081WFFlU1N6SUUwYk5iVTl6SHA2YzdXdlpOUHFxWG0zZXplY1nSAWBBVV95cUxNa0txVlJxdmxjTUJlT29VRm5Nd1QxVnRjcVhxa3dScGtMdkoyM0g4Zm5sbmZpZm5RS1c1b29PVmhqZV9wdzk4QTFoQlFCTlBqUDh5bi0wWDBvZ1dJaEliNDU?oc=5",
+      "source_key": "msit",
+      "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-58bfa9d1ecfa617fad9d",
+      "slug": "external-58bfa9d1ecfa617fad9d",
+      "title": "부산교육청, 한국여자농구연맹·BNK부산은행과 여학생 농구 활성화 협약",
+      "published_at": "2026-12-23T01:29:45Z",
+      "source_name": "웹이코노미",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOWnc1M19PWGpmd01wSms2Qmw5OVpyVU5iXy1DOHdneldXdkJjN2hpMUJpek5xLXRrSGZnU0k2WUl6b1llUzFucENtTlV5LTRBRHhiTy1YUTdsTzUzNXNjZmFvY2NjTW5KOU9GWkZsWEM4QQ?oc=5",
+      "source_key": "pen_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-73ace53019944bd3d1b4",
+      "slug": "external-73ace53019944bd3d1b4",
+      "title": "부산교육연수원, 겨울집중기 연수 대비 시설 안전관리 강화",
+      "published_at": "2026-12-23T01:29:05Z",
+      "source_name": "웹이코노미",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80MzNKQlVadE9ZWEhPM0ZfNnY3THRlUWptWjU1UHg0RmtqSGIxRW9QZnFIMlpLZkU0QzR5U2F3dkJZc2VVbXg5QU9SNTd5SGpkLU03Ung4aFNpOHRFa05iY3AxcEFocE5BWTk0RzlwRVBFZw?oc=5",
+      "source_key": "pen_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-969afa336ffeb215adc1",
+      "slug": "external-969afa336ffeb215adc1",
+      "title": "부산교육연수원, 6급 미래인재 양성과정 8기 수료식 개최",
+      "published_at": "2026-12-23T01:28:24Z",
+      "source_name": "웹이코노미",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12TWl1YUhpYXlqYlJ2ZTlwNXk2dlFqZEo0OEIwZzJXWGx0UlI0MUxhUlRvRnc5STVvUk8xWDNVNXpEbFhvbTU5TWZYTXh4eWI1M0IxNTFPWHdlOTNUQXRhcHViUjZZS0hPa3k4Tkh5Y3hoZw?oc=5",
+      "source_key": "pen_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-df3420b8aa39cd1b5a85",
+      "slug": "external-df3420b8aa39cd1b5a85",
+      "title": "부산어린이창의교육관, 크리스마스 특별기획전 개최",
+      "published_at": "2026-12-23T01:27:24Z",
+      "source_name": "웹이코노미",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04N2dyZ09aeW52eUE4Tno1UWR3Ml83S3dwN3oya1dOTmh0S1ptSERERk9wNEt4czN6cmlJOFRnVTNxdEVETzBkYmRhbXlYTW10X3ZaZXpkVllpWGpOSkZrd1JuekJnYlBzanpJdjNZV0x2UQ?oc=5",
+      "source_key": "pen_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-866a412df4f9bbc8f441",
+      "slug": "external-866a412df4f9bbc8f441",
+      "title": "인천광역시교육청, 남부결대로진로센터 이전 개소",
+      "published_at": "2026-12-23T01:17:40Z",
+      "source_name": "유스연합",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zbnhQUEhCeTNub0VnOUFicnMwc2xMY3kzcnoxeGlsOWc4RGhrd2VtcjZfWlBocHZBZFV1dndWZVRrR1laR0FaUUNWZ21qT3U2UEpz?oc=5",
+      "source_key": "ice_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
     {
       "id": "external-435851f0e130aa1c77e3",
       "slug": "external-435851f0e130aa1c77e3",
@@ -47,6 +1400,17 @@
       "auto_source": true
     },
     {
+      "id": "external-f3ac1bf3c7281277f42e",
+      "slug": "external-f3ac1bf3c7281277f42e",
+      "title": "현실화 앞둔 카메라 내장 콘택트렌즈…교육부는 아직 ‘탐지기술’ 개발 중",
+      "published_at": "2026-12-23T00:19:19Z",
+      "source_name": "더에듀",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01RG15NzNDNnhiM09nMk44dFJUM05kaGF3a2NyV0U5NTZZcEJ1aEtVak1OLXlMX3FOeS10Y083Q2NLaEZYemJKSnU2aEkxd0lSaVdEd1RmcVR5aEk?oc=5",
+      "source_key": "moe",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
       "id": "external-4bea8955becc2754d020",
       "slug": "external-4bea8955becc2754d020",
       "title": "[기획] ② 외국인 유치에 사활 건 인구감소지역…정작 주민으로 살아갈 교육은?",
@@ -54,6 +1418,17 @@
       "source_name": "더에듀",
       "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nOW9oVEZrRFdKdUo1YzJ1SWRZaXRRUUd1U24zV25EQmFpS2Nhdl82ZWZwbFYwNWVNOXF0T0J4Smk2Ung1U09IdUhyWlg4N21nOEw3eE1nNW5pV1k?oc=5",
       "source_key": "kedi",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-ef0282afa7849bc6a528",
+      "slug": "external-ef0282afa7849bc6a528",
+      "title": "경기도교육청, 장애 예술인·학생 작품으로 기념품 제작",
+      "published_at": "2026-12-23T00:03:58Z",
+      "source_name": "시사 앤 뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGaS1rbGN1dTNnUmw0bWNzZTZXb0pnRGxfMU5aY0YzNzJRR2pYenh5ZjdKUVBMMG9PRm5pdFFkNGNGOUtVb1o5cGZtOEE?oc=5",
+      "source_key": "goe_edu",
       "section": "정책·교육청",
       "auto_source": true
     },
@@ -75,6 +1450,28 @@
       "published_at": "2026-12-23T00:00:26Z",
       "source_name": "안전신문",
       "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04MmtVTUxFS3N4dFB0WkJKM1B6UzNUYnhXUjlqemJPYnR6enptaTBtSGJnbGNpcU5GNDRyTThiWjRfYm1xUnZnRmlTRXJjUzh6V0FqMExRVnd5cjFnSGM0eTR3X0tQemZhc3JjNmhLNS0?oc=5",
+      "source_key": "goe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-6ad3341f097a05ea7641",
+      "slug": "external-6ad3341f097a05ea7641",
+      "title": "[기후부] 산업용 지역요금제, 내년(2027년) 4월 1일 시행",
+      "published_at": "2026-12-22T23:55:52Z",
+      "source_name": "워터저널",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFNHlDUHdrTlZxemN1bUM1OGJjYXg3c09PVHp1Ukt6SUdqeDQyTmdrdDhpS0JvOFlFSFZFeklWb0drczZ6NHhNVHZMUWZyY0NEd09DM0JIMkNrQkkwandDTXFleFpkQ2hDQ1NfQ1JOQm1ld9IBdkFVX3lxTFBoWDk2TW5YLURFRkhMaEJwQUM1VldDcG9XWkFCSHM4bGFDNUNmTGN6dDRJcEt3LUd1WXpkWHZZbk5HdmxzQVJHZjdEeFJnUmFUdmt1blczTVoyUmpyalI4RHdHTEFqd21pNm1qVTRyQldzamFCS3c?oc=5",
+      "source_key": "mcee",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-9a74d7b44a9e697f0c28",
+      "slug": "external-9a74d7b44a9e697f0c28",
+      "title": "경기도교육청, 직업계고 출신 9급 공무원 후보 14명 선발",
+      "published_at": "2026-12-22T23:45:59Z",
+      "source_name": "시사 앤 뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PYXpZQmE3WUJTTVpfelhhcjFjSTRMYVVPUXFrX09qaC1HaS1vd1lrUWlsZ0RkUlk3RUhBQzVpTDJUQkFHX044YWtiS1g?oc=5",
       "source_key": "goe_edu",
       "section": "정책·교육청",
       "auto_source": true
@@ -146,6 +1543,28 @@
       "auto_source": true
     },
     {
+      "id": "external-b8680a9ec55e641d8593",
+      "slug": "external-b8680a9ec55e641d8593",
+      "title": "교육부, '모두의 한국어' 전면 개방... 해외 학습자도 가입 가능",
+      "published_at": "2026-12-22T23:02:48Z",
+      "source_name": "교육언론[창]",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YZVpIeUN3UHBYMm9pNk5EM1c2NklRYnN4NlNnbUhvRnlwdmJlNVNtSng3NWowNlFxdWVuQWdKMFk4djFEWnZMWUF4cFJQdGVLY3FsY2pjbFJxTmRGTmM2Tm5CWkVteXBlaWM5cNIBcEFVX3lxTE83enZReXFGYksxLWUxVEVpdVliRnVyRDJPdDYtZ0Znci1rSnE2Q3hPUUZicXpnZzlPX0VxZVdISlJiWDNYc3BhRGg5bVduRzNMb19JOFlhYWJnaC1nYWdoeTFPREdxTEhTWWx1SHljMTQ?oc=5",
+      "source_key": "moe",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-1c94382db9238aa1616b",
+      "slug": "external-1c94382db9238aa1616b",
+      "title": "AI로 숙제 잘하는 학생들… 정작 혼자 문제 풀 능력은 약해진다 [이귀전의 왜-AI의 역설 ⑥]",
+      "published_at": "2026-12-22T23:00:00Z",
+      "source_name": "세계일보",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XTHRkWWkycmxBQTYtMVozYzJmMmk0emlEQk1jdWNuM0l6emZHUGFYTEVSUnJ4T2ZTZ3RmeGh2WXp5U3JUOGNCWHNUMENBSkRHZ2J4Z252clZ6SUdEejhNNUEtUEg5ajM4RnMw?oc=5",
+      "source_key": "oecd_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
       "id": "external-60be9eb904a1d276375d",
       "slug": "external-60be9eb904a1d276375d",
       "title": "경기도교육청, 인천교육청과 AI 시대 인간중심 교육 '맞손'",
@@ -165,6 +1584,17 @@
       "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IUmhnTWNEdHZSeE90UWQ5VTNFWjMxcWhnT2RvRzlCQ1BNcVByVzJGV1E1cTNaSEZEZ3Z5ZUFHc00tbVZCMFFCREdiRy1oRXZqYWFYWVJ1eEp1cjNsenJQV2RPaUx6MU5xX3VNSTBEMA?oc=5",
       "source_key": "unesco",
       "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-3a32740bb03eac4c7f05",
+      "slug": "external-3a32740bb03eac4c7f05",
+      "title": "[기획] ′기술 넘어 사람으로 향하는 부산의 인공지능(AI) 교실′, 143개교 185명이 그린 미래교육 청사진",
+      "published_at": "2026-12-22T18:11:12Z",
+      "source_name": "로컬세계",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5USnpXWHJ6Wjk5VkdidG5NSHlneWJ2OU1GeS1NTGtPenBERFV0bDNOcjJ2WDJBM2tMTE9WZTRhOXo0ak4ySVNuRFM1YmRHZUg3Z256UGZEYW1wMVI3eDNQNNIBWEFVX3lxTE44NmcwTDltc0M4YnRNc0doUGxDV3RXMnZZeHJCblFRdkNLamZ2V0lqQlc4cURXTWFNMFVBREN4ZFNoMEQ3RW1ON0RjZGwxdU1La2V6YVV5Vkc?oc=5",
+      "source_key": "pen_edu",
+      "section": "AI·에듀테크",
       "auto_source": true
     },
     {
@@ -990,6 +2420,17 @@
       "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SYzNwQ2lXbWt2Vy1xTEYyWlFUa2htd2Zsems5WVlWeWZHVy0zeFE5QmNVUmZDSm1GakttaTdsWWd4U1JSczlyYjBFYm5YSEh3b01Namg2RW5sT0HSAWBBVV95cUxOMkdIOTVlQlE3cFk5blIybnpfTl93SmY4bkhwLW82YXZRd3BjdWcwZUxYV0tWLWI4ZGhoLW9ZSjlpclc5RGhLOW5iVW1Zd2RGYTFfb3M2d3lHajlTT0xTQWI?oc=5",
       "source_key": "mcee",
       "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-4f07299ba411cc667831",
+      "slug": "external-4f07299ba411cc667831",
+      "title": "교육부, ‘모두의 한국어’ 전면 개방",
+      "published_at": "2026-12-22T07:18:48Z",
+      "source_name": "환경일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQclRzWnVORlJYd1pNbEVIcngxdGdjOTRJM2JqbHUyajV6LWt0WE5EelRoQVdtXzVMNTBkdUNKcVZQdk8tQkJMOV85aHZCTXFWZDlIaFJsQ19IZi1wUjEzWi1GbU5vVXgt?oc=5",
+      "source_key": "moe",
+      "section": "정책·교육청",
       "auto_source": true
     },
     {
@@ -4821,6 +6262,17 @@
       "auto_source": true
     },
     {
+      "id": "external-54285ff2a5d45542f5bc",
+      "slug": "external-54285ff2a5d45542f5bc",
+      "title": "교육정책에 학생 목소리 반영한다…국교위, 청소년 패널 모집",
+      "published_at": "2026-12-21T03:35:00Z",
+      "source_name": "한겨레",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuR3FfTkxNVUY5TXBwbnN6MXY3dVFuMnl4c1RxVjRBX1JRd1UtUVhQUVBZX1pVWkRBZjFXemJ6RENGeWpqUmJsbHl0TkNhWHJFeUswZ0k0cW9Bd2hNcUEyQnVtVFJnM3docXc?oc=5",
+      "source_key": "necd",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
       "id": "external-1da3618c5a6a7e9d1bf1",
       "slug": "external-1da3618c5a6a7e9d1bf1",
       "title": "[농촌유학의 오늘, 내일 上] 사라지던 농촌학교에 아이들이 돌아왔다",
@@ -7120,6 +8572,17 @@
       "auto_source": true
     },
     {
+      "id": "external-287dce0937a02d0609a5",
+      "slug": "external-287dce0937a02d0609a5",
+      "title": "교육부, 국공립학교 4459곳 태양광 설치…연 450억 전기료 절감",
+      "published_at": "2026-12-20T01:55:35Z",
+      "source_name": "뉴시스",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kVzNEcWZYMzhlaURqbHVXbGpYRHlOVElHemlxYlBMbXR1NHVGeVJwRFFqRG9XRjJvVXVUckNUdzNYQ2ZaME1RczNQcUkzaWx4bVh4TFc5YjE0VDhKbmdBNdIBeEFVX3lxTE9ZbVhueEd0RlYyNTRmRFBiQ3lfVHlnRkx1VnNOSzY4QnNscVFTN1N0WGI3LS15SndBMUR5M09DMWtWdDRhR0pNeDRaMEdaeDBacVRqcC0wZFpjV0J1QTRhT1d0TUtlWVEzRDVPb0JoT00ycmRrWENGNA?oc=5",
+      "source_key": "moe",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
       "id": "external-933b08b8dd93ec4f46a1",
       "slug": "external-933b08b8dd93ec4f46a1",
       "title": "[게시판] 김성훈 인천환경공단 이사장, ESG 경영대상 수상",
@@ -7270,6 +8733,17 @@
       "source_name": "대한민국 정책브리핑",
       "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVeGpKb2FkSG1oRlB0NTBlc044X1lFOGNCT1ZzeVdoR2hwSHZYNFhsSDEyRzBkVmFNM1B4R3hKWHp0TEtIa3dDamx5X0YxNlBVdEg2Unpqc3NKYXh6RE1PRUR5cmR0SF93X0lLbnhIOVJGQXJr?oc=5",
       "source_key": "korea_policy",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-9259e4484aaa197487a6",
+      "slug": "external-9259e4484aaa197487a6",
+      "title": "학교 옥상서 전기 만들어 쓴다…교육부, 2030년까지 4459교 태양광 설치",
+      "published_at": "2026-12-20T00:00:00Z",
+      "source_name": "뉴스1",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41Ujh1YlZYZzNyWDNxdEVHbFVDX2o1S3FrTElQNTUwa081bnZjT0pSRVoyalFlZFd3NGxnT28xdnJhUnZRVE1meWJsNGNWc25CNERpSjhfX2tCZw?oc=5",
+      "source_key": "moe",
       "section": "정책·교육청",
       "auto_source": true
     },
@@ -8275,6 +9749,17 @@
       "auto_source": true
     },
     {
+      "id": "external-d3aad817a278d34e17cd",
+      "slug": "external-d3aad817a278d34e17cd",
+      "title": "충남교육청, 어려운 재정 여건 속 특별 지원금(인센티브) 20억 원 확보",
+      "published_at": "2026-12-18T08:30:32Z",
+      "source_name": "충청메시지",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zSHhhdlV5RVBKTTdpM1dDUkNob2k2RE01MGJNX2p0WU5hNHM3UGpHYkZOVklMR2ppRUNDLW8xN0tydWR0dXJuZENjaTVEWE9rb19hQzRQZk9pRjFXUFdXRy1KWXZBczZGcEg4?oc=5",
+      "source_key": "cne_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
       "id": "external-3da6564a57130bc579ea",
       "slug": "external-3da6564a57130bc579ea",
       "title": "숲과 마을을 잇다…산림청, 산촌여행 10선 발간",
@@ -8382,6 +9867,17 @@
       "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhT3QxMXNjNFVxWGgtam1kbVNwbllPdUY2VW1pRnRuVDRXTDFCVGJTVDE3d2N5STR5RVBiaUpfejNxbm9odVBpMEZhUUMxYUFHNFdzREJwMUhzYTVGdlJSellXN3NCQnk0U2F2eWdWdEgyQ3c?oc=5",
       "source_key": "sen_edu",
       "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-71216c4e1c84b98faed3",
+      "slug": "external-71216c4e1c84b98faed3",
+      "title": "과기정통부, 고영향 AI 사업자 책무 고시 시행",
+      "published_at": "2026-12-18T08:00:00Z",
+      "source_name": "디지털포용뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5lREZqR0FTMEVOMVZ3NUVPSlBMVXhLTmZjUmlseksxUTFDOTBJaTdXMmhSRk9mdjA1SkdjNG5aaS1FT2Z0Tkl6c2ZPZ044Zw?oc=5",
+      "source_key": "msit",
+      "section": "AI·에듀테크",
       "auto_source": true
     },
     {
@@ -8990,6 +10486,17 @@
       "auto_source": true
     },
     {
+      "id": "external-2dace6b3c465066fc779",
+      "slug": "external-2dace6b3c465066fc779",
+      "title": "동서트레일 시범운영 44만 발길…산림청, 지역소멸 대응 전략적 활용",
+      "published_at": "2026-12-18T05:28:16Z",
+      "source_name": "뉴시스",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OOElCekRVVDI3M3E2UEJxQ083WVpwRVBMcjJoMlFUc0NZT1JqRnprMXMyamt1d2RrUXdVUF8wd2RXcElaWDZBX2Jya1hsbktiRnV2TkU5aTR5cTEzdENlNtIBeEFVX3lxTE1rYlpLMHR3WUZ2TjlmRHhyTDZjaklaazEtcFNzdml4cUtNYXE5MWZ2VlJRT0pGWUVNby1FWnc5OVV1Zkx2Z0I5cm9tbkVWdnF3UVZXbjc2MXItUEFHOGRKc2RnWjh5T1pzMHJZeF9VUUZzMnpFSlJKZA?oc=5",
+      "source_key": "forest",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
       "id": "external-70d8a3305a3669ee0ee0",
       "slug": "external-70d8a3305a3669ee0ee0",
       "title": "한국고용노동교육원 '고용노동교육 2.0 시대, 노동법의 역할' 토론회 개최",
@@ -9394,6 +10901,17 @@
       "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13RUZOYjVMWEpiTnRZenlPWmpHU1ExVk13a2VaQWVGSUFPNVFtSXZtbzJRZFdvY0FveUpiYUk5bm1hYVpFU0d6MTl2b2xLZFd6bjV6YlBFUl9Wa2lIZWxJeDQ0X3FoR3BoQnJz0gFuQVVfeXFMT1dZTkRlVU1aXy12ZGVXS0tQUC04VHZLWWRXUUFaNUVQM2VmUzE5enVYd3d2ODZvclk1cnB4TFBTTzhSTmRpVDdzeUVwc3QwQzY1Und5UC16R01tdTJ3alpsZmxkbmw4MXAzLU1tSFE?oc=5",
       "source_key": "kma",
       "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-9f854c268a70868353ec",
+      "slug": "external-9f854c268a70868353ec",
+      "title": "충남교육청, 충남의 미래 고교생의 손끝에서 인공지능 로봇 대장정 펼친다",
+      "published_at": "2026-12-18T02:10:09Z",
+      "source_name": "누리일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1INnk3bjd4UFFPa2tQNHhGZGpxdk5vdjAyeGZPenRoZXNrYkx3eHA1MHVWdDBSSGdwZGp4YVlCSnF2Qkg0Z09SZ0hSbmwyNXVJR3J4U3RsdlhvV3Y3?oc=5",
+      "source_key": "cne_edu",
+      "section": "AI·에듀테크",
       "auto_source": true
     },
     {
@@ -9911,6 +11429,17 @@
       "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZVI1Rld5c3N1OUxKakkyMVVDZkoydVJNNG9telJPNnBCWDhfU1ZadTFCRGdYWWEtLUszOHhtOFFWYkkyaTRCZ256VnhQa01CdWJOSm9YNjFfdXdTdTFEUHRIbXFXT21VYW5ZOUt1akQ4Z1o0bzFtcTlJcUEyWndSc21xU1lvLS1Xamg2cUxKaDVmeExhbi00QjdISHNxWWpDTi1Nd0xzdFhkeGppMWE3NEJiZ2dCbGg3UVhsSXFKSHBMaGxzMEFWeV9FSXJSNkNrUVFsZVN6STVlaktTaXdnS05rRE5mVGNoSHJYQTUySQ?oc=5",
       "source_key": "korea_policy",
       "section": "AI·에듀테크",
+      "auto_source": true
+    },
+    {
+      "id": "external-ff31bc0aaf379bb87be7",
+      "slug": "external-ff31bc0aaf379bb87be7",
+      "title": "산림청, 충북지역 소나무재선충병 확산 막고 청정지역 넓힌다",
+      "published_at": "2026-12-17T15:06:36Z",
+      "source_name": "글로벌뉴스통신GNA",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12MS1vamkySm9oU2wxdmt0a2VOSklEZjQzNmw0LUxqZGtvbzlGU3dfZTdvTDBwbm52NzVkYzdOa2xrZ3Q5M0xnenJ4akc1UVVZZEVocnA0Vnp1NHBLVDJzNC1RQm16aUFnd1drWkE4bzQ2dE9I?oc=5",
+      "source_key": "forest",
+      "section": "ESG·지속가능",
       "auto_source": true
     },
     {
@@ -10486,6 +12015,17 @@
       "auto_source": true
     },
     {
+      "id": "external-3e4eafcbb192fb86c740",
+      "slug": "external-3e4eafcbb192fb86c740",
+      "title": "산림청·육군, DMZ 산림생태계 복원 협력 강화",
+      "published_at": "2026-12-17T08:20:00Z",
+      "source_name": "환경과조경",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CWENEM0hBTGZzNmNGeHY0MkpWMTI0TG40S0R0WTFXN2VzMVhzd2gzOTdSX09aSHBST2ZwYkhrMWlTM0FiVndoemc1cmIzbi1aU3RHeDNXb1A0dDR5Smc?oc=5",
+      "source_key": "forest",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
       "id": "external-1948fc2724a103c2ab31",
       "slug": "external-1948fc2724a103c2ab31",
       "title": "남부발전, 2026 대한민국 ESG경영대상 '부산시장상' 수상",
@@ -11010,6 +12550,17 @@
       "source_name": "경남뉴스",
       "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxU2xJdlVHdFhtWXFpZ2Z3cWpPaFZRRlhnOGhHVkpTSXZVbTVuZU1rc2ZmVFoyU3ZkVFFZbVRyeGk3S1ZHM2JjT3k3ZnNSa29wY3F0N29mMDRfOWp1NFU4OXFVQWU3eEdx?oc=5",
       "source_key": "gne_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-d7478a1727638e41e30e",
+      "slug": "external-d7478a1727638e41e30e",
+      "title": "AI가 1분 만에 만점 받는 수능, 수명 다했다…국교위 토론회서 교육·평가 대전환 한목소리",
+      "published_at": "2026-12-17T05:31:03Z",
+      "source_name": "아주경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZdGIzV0pKdVc3b09sZEc5WlRWSktuTHNEWnBMUWJpUFhCMjFHcUoyb0x4ZUdCb0phZDgyY2psaHAybk03NTZTcHk2bk5QbWJ1Wm5UTnZxTmpwd9IBWEFVX3lxTE05MzlUcDNjbG9xTkI5SHVXY1JDNHg4R2lMNEtGZV9UaGZ0cG5Nd2N4TmlDdjZpN0JYYzBKRDJZQUxjV1ZIY1pHVGg5TVlNTzNqaGRQMHRrSDE?oc=5",
+      "source_key": "necd",
       "section": "정책·교육청",
       "auto_source": true
     },
@@ -12796,6 +14347,17 @@
       "auto_source": true
     },
     {
+      "id": "external-ba991c0590d54b01225a",
+      "slug": "external-ba991c0590d54b01225a",
+      "title": "경북교육청, 직업교육도 수출한다…2027년 교육 혁신 6대 과제 추진",
+      "published_at": "2026-12-16T03:09:43Z",
+      "source_name": "이로운넷",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aU0lxbDY4eW9OR05hYUNwbmE3VVY1UlExQUlJeE4tLW5tcFRKTHFQcEtVaU43WHNQa05mb0pGdzdqa0Z0empuSF9fS1AtT0RibTF0WnBtcU1JX25rNlpXNTRTZDJtQQ?oc=5",
+      "source_key": "gbe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
       "id": "external-e319f9e110a7f5f0a0d3",
       "slug": "external-e319f9e110a7f5f0a0d3",
       "title": "교육부, 내년 'AI 기본교육과정 개발' 참여대학 20곳 추가 선정",
@@ -12945,6 +14507,17 @@
       "published_at": "2026-12-16T02:10:00Z",
       "source_name": "미디어투데이",
       "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9GdWxBZFBBTlNjOEZsTkxMeDN4bjZBSXY5R0ZmNUZER0thU2N1aHU0Ukw1N2UyR0dxN29wdHBSY2JDWURFNGM4TVN3?oc=5",
+      "source_key": "jbe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-d464b6d54b28bcad4673",
+      "slug": "external-d464b6d54b28bcad4673",
+      "title": "전북교육청, 교권침해 피해 교원 치료비 등 가해자에게 구상권 행사한다",
+      "published_at": "2026-12-16T02:04:35Z",
+      "source_name": "투데이 군산",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLbVFFOHQzMVh4Q19aa1BFSzhIQ0ZjMEFSSVRTS0tKbXNucmo2bWx6cEd4MFZRdURmSnl3Z3VtY2Y5NGZqWm1wRTZEOGk0WGpHMkd2U0xIUnhRNVVPbGtxbmk3Uy1POGphQ3k5WFo5VlM?oc=5",
       "source_key": "jbe_edu",
       "section": "정책·교육청",
       "auto_source": true
@@ -13698,6 +15271,17 @@
       "auto_source": true
     },
     {
+      "id": "external-ff79e3f1e025e88c47ea",
+      "slug": "external-ff79e3f1e025e88c47ea",
+      "title": "[교육타파] 표준 수업시수 법제화에 '비교과 적용' 질의까지…수면 위로 오른 비교과교사 논쟁",
+      "published_at": "2026-12-15T07:23:35Z",
+      "source_name": "전북미래교육신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMYzdlcGxWV3pFa05VXzdwc0Rhb0dralBldW1EOTlzN0V5QmdqMWZkQmxTSlhYZzFhbkxDa1hNdUMyWVBrRk1BcEViZWVRbWduMTVSczc2Q1lVbi0zRTVjXw?oc=5",
+      "source_key": "necd",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
       "id": "external-62f881c5bcfbc7af4861",
       "slug": "external-62f881c5bcfbc7af4861",
       "title": "제도 성적은 ‘최상위’, 현장 체감은 ‘제자리’…전북자치도교육청·전북대 청렴도의 명암",
@@ -14310,6 +15894,17 @@
       "source_name": "뉴시스",
       "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JUXl4UjRXc0FQQzNQU2xHczg5cEp0ZEM4Rkt3b054WEdUTlZqcXJROWNJR0hmM3ROVmVydjB3cWhLaXJHVFRRbzRBUHA0RmtweTh2X1RoTmhqaEJTeHN3YdIBeEFVX3lxTFAzZjJ5eVFWLS1LckJqb2hMZy1GQXEtTWEtakFXU0tzMkQ1cm1RelkyNmg4ejRBeDVZaW9fajA2RlZkUWY2V3VZM3BqSEIyTkVDUlN3cml6MDhJb2ZyMTgwVHhRNkkta3hzUEhMY2p5N0lpMTRzNUJCSQ?oc=5",
       "source_key": "forest",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-ecf2f9be4981b27da2f7",
+      "slug": "external-ecf2f9be4981b27da2f7",
+      "title": "전북교육청, 취약계층 학생 가정 안전한 주거환경 조성 지원",
+      "published_at": "2026-12-14T08:20:00Z",
+      "source_name": "글로벌뉴스통신GNA",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82Rm96SW1IOElsckowek82VWhXeXZudU5RU2tnY0hLejZDUFBia3lWYkd5bkxNQ201UlJUZC1URFRSbVJONTlzUnhYZnFlQkxjZkxzVGNJS2xpeF83OHRWLVRqdUh0U196WDI5LVVSc0dGeDVP?oc=5",
+      "source_key": "jbe_edu",
       "section": "ESG·지속가능",
       "auto_source": true
     },
@@ -15612,6 +17207,17 @@
       "auto_source": true
     },
     {
+      "id": "external-b430d5f66e8f1f045fd9",
+      "slug": "external-b430d5f66e8f1f045fd9",
+      "title": "청주시 김상인 주무관, 산림청 전국 가로수 관리평가 우수상 수상",
+      "published_at": "2026-12-11T08:37:19Z",
+      "source_name": "서울뉴스통신",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6UUNvbHVjV3lxMFdCYkJGTkRmOGdUbk0xNVNlM0lESC01czVMR2pVVHlFMmVFSHdlYi1fbHpWcEZ5YWRLMU1mSEVJb3lfUWJvOVg1R2lqZE81eGl0M1FJb2REVndlTGVPejBQOA?oc=5",
+      "source_key": "forest",
+      "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
       "id": "external-98e10a88821a37b40aab",
       "slug": "external-98e10a88821a37b40aab",
       "title": "인천광역시교육청부평도서관, 성인문해 학습자의 도서관 이용 첫걸음 지원",
@@ -15733,6 +17339,17 @@
       "auto_source": true
     },
     {
+      "id": "external-c1531fd69ae6ee06ebcc",
+      "slug": "external-c1531fd69ae6ee06ebcc",
+      "title": "전북교육청, 사립학교장과 소통…현장 중심 사학 지원 모색",
+      "published_at": "2026-12-11T08:00:00Z",
+      "source_name": "투데이안",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10Y1RaZkdSZUVMdF9RTHNEOW9IMEdOUmlmenByM0hDM0VUcE9oemRTVEJxdEpjQ0hZWmhmUGJTU3NkTVoyWDZqV1dNM1c4MmRwbDFrSTdrdS1VSXdfS0NGNUpEUDcydEVLYkE?oc=5",
+      "source_key": "jbe_edu",
+      "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
       "id": "external-b655dfebb43fbd58724e",
       "slug": "external-b655dfebb43fbd58724e",
       "title": "인천시교육청, 제주교육청·4.3평화재단과 맞손…'민주평화 100길' 본격 협력",
@@ -15752,6 +17369,17 @@
       "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QUWZ5dEtTSlMtZ0VZbmJ1MlVqVmk0OExWdmZTT1RMTFZ0Qk91YnZhVlRXYm5PMnhlZWZVeHVLR0k1TktYamd5SXNVWWxhMkNZVkpScF9VYUZscUVIdFFXcNIBeEFVX3lxTE9QVllQRklzV1RSOWszbTZaQ3g3ckhqYzBSbnJSel9HQmpSV2V5WWQ5Y1VNM1V0MURSNy1YNjJVVzNGQnNEZi14S3ZBaDVVWE5NaWtpYjg1RnRNLWdkeldUQ3o4d09nSzBBUjJ3U0JsMndWdlZVaDdIQw?oc=5",
       "source_key": "forest",
       "section": "ESG·지속가능",
+      "auto_source": true
+    },
+    {
+      "id": "external-aef332d3106177758fc1",
+      "slug": "external-aef332d3106177758fc1",
+      "title": "충남교육청, 일반고·외국어고·자사고 80교 원서 접수 결과 1만 8,200명 지원",
+      "published_at": "2026-12-11T08:00:00Z",
+      "source_name": "굿뉴스365",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LZUNQeTd3ZEUzLU52aVFUUkhac2Y0dnNOcUxjRHJNTXE4aXl4LUxIWDRDZ1d6OUhlWk5YZ1hxd1JLWmI4M1NYMjFlaTZrRFY4bzd3WGlnYmE3OGFqT0tlRlJyeDJqUzBYcDVfYUZ6QWdSUlpETVE?oc=5",
+      "source_key": "cne_edu",
+      "section": "정책·교육청",
       "auto_source": true
     },
     {
@@ -17765,6 +19393,17 @@
       "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZZ19LcWVBX05OTlJsX1RkU2drNUVCSXBEa0R4aUN1WDNBN0JmVkdsX085QjU4RGV1dTNEbTNFX2lRb3phcGRkUHZNZzhMd0hEWGgwalpwOFBWa1l0OEZTNmQzRTR6ZEpqT0NOZ1AzUlDSAXRBVV95cUxNMVY0V1RJOENoOUY0eldibUlPSXRoWmM5M0RlRFgteTVNcW16OURWaDZlZG5mYW1RNFZNVm91WHNUcGZiOXVDRWg2dmR4SndWbVY2d1J6ajNxRDRIRXhMSDFrQnVxWDM3WTFhQ3ZWMEo4SmtRcQ?oc=5",
       "source_key": "gne_edu",
       "section": "정책·교육청",
+      "auto_source": true
+    },
+    {
+      "id": "external-add8e5ab4152501d6f38",
+      "slug": "external-add8e5ab4152501d6f38",
+      "title": "에이투시스, SK와 AI 인프라 협력 확대…‘운영비 절감’ 정조준",
+      "published_at": "2026-12-09T23:51:12Z",
+      "source_name": "마켓인",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzZDdBX0U2cHBPZnQ3WmlzN1hUY1VHLU81VTVRZW00T2htTjlZZnN5NjZPdzV3ZmpJZjZucHNsclNZUzUtWTB4eXhidVpxbno5ZVNFNkh5RlBKcHl6eUhNNXR2U09YTnVmdEd2RW5sUXc5SlE?oc=5",
+      "source_key": "oecd_edu",
+      "section": "AI·에듀테크",
       "auto_source": true
     },
     {
