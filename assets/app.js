@@ -349,7 +349,9 @@
     { id: "CT475StNFX4", group: "AI와 배움", title: "점수에 증거를 더하다", blurb: "학습이력관리 2급 공개 강의. 점수만으로 드러나지 않는 배움의 증거를 살펴봅니다." },
     { id: "x9LZYQlncVk", channel: "쉼표한잔TV", group: "AI와 배움", title: "자서전을 쓴다는 건", blurb: "평범한 하루와 작은 만남을 한 사람의 이야기로 남기는 자서전 쓰기를 노래로 만납니다." }
   ]);
-  let tvSelected = 0;
+  const requestedTVId = new URLSearchParams(location.search).get("tv");
+  const requestedTVIndex = TV_PROGRAMS.findIndex(video => video.id === requestedTVId);
+  let tvSelected = requestedTVIndex >= 0 ? requestedTVIndex : 0;
 
   function renderTV(play = false) {
     const item = TV_PROGRAMS[tvSelected];
@@ -358,7 +360,7 @@
     mast.innerHTML = `
       <section class="tv-station" aria-labelledby="tvHeading">
         <div class="tv-station-head"><span>아름다운학교운동본부 · 영상 편성</span><h2 id="tvHeading">아름다운학교TV</h2>
-        <p>좋은 학교의 변화를 발견하고, 지속가능한 실천과 AI 시대의 배움을 나눕니다.</p></div>
+        <p>좋은 학교의 변화를 발견하고, 지속가능한 실천과 AI 시대의 배움을 나눕니다.</p><a class="tv-submit-link" href="https://www.school1004.net/news/write.html">우리 학교 영상 소개하기</a><p class="tv-submit-note">회원은 기사 쓰기에서 학교의 활동과 영상 원본 링크를 취재 근거에 기재해 제출할 수 있습니다. 편집 검토 후 게재 여부를 결정합니다.</p></div>
         <div class="tv-layout">
           <article class="tv-screen">
             <div class="tv-video">${play ?
@@ -1210,5 +1212,5 @@
   }
   switchMod("portal");
   window.addEventListener("hashchange", openFromHash);
-  window.BnewsApp = { state: S, data: DATA, persist: PERSIST, show: switchMod, renderTV: renderTV, marked: applyMarks };
+  window.BnewsApp = { state: S, data: DATA, persist: PERSIST, show: switchMod, renderTV: renderTV, tvPrograms: TV_PROGRAMS, marked: applyMarks };
 })();
