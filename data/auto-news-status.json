@@ -1,40 +1,40 @@
 {
-  "checked_at": "2026-12-23T10:30:12.100568Z",
+  "checked_at": "2026-12-23T19:10:39.335659Z",
   "interval_hours": 3,
-  "accepted_total": 1971,
-  "new_items": 149,
-  "sources_ok": 27,
+  "accepted_total": 2115,
+  "new_items": 144,
+  "sources_ok": 33,
   "sources_total": 33,
   "sources": [
     {
       "key": "1edtech",
       "name": "1EdTech",
       "ok": true,
-      "accepted": 5
+      "accepted": 4
     },
     {
       "key": "beautiful_award",
       "name": "아름다운학교대상",
       "ok": true,
-      "accepted": 49
+      "accepted": 47
     },
     {
       "key": "beautiful_school",
       "name": "아름다운학교운동본부",
       "ok": true,
-      "accepted": 71
+      "accepted": 70
     },
     {
       "key": "cne_edu",
       "name": "충청남도교육청",
       "ok": true,
-      "accepted": 36
+      "accepted": 37
     },
     {
       "key": "esg_award",
       "name": "대한민국 ESG경영대상",
       "ok": true,
-      "accepted": 88
+      "accepted": 86
     },
     {
       "key": "forest",
@@ -46,13 +46,13 @@
       "key": "gbe_edu",
       "name": "경상북도교육청",
       "ok": true,
-      "accepted": 58
+      "accepted": 54
     },
     {
       "key": "gne_edu",
       "name": "경상남도교육청",
       "ok": true,
-      "accepted": 68
+      "accepted": 64
     },
     {
       "key": "goe_edu",
@@ -64,25 +64,25 @@
       "key": "ice_edu",
       "name": "인천광역시교육청",
       "ok": true,
-      "accepted": 99
+      "accepted": 100
     },
     {
       "key": "jbe_edu",
       "name": "전북특별자치도교육청",
       "ok": true,
-      "accepted": 98
+      "accepted": 100
     },
     {
       "key": "jje_edu",
       "name": "제주특별자치도교육청",
-      "ok": false,
-      "error": "HTTPError"
+      "ok": true,
+      "accepted": 92
     },
     {
       "key": "kedi",
       "name": "한국교육개발원(KEDI)",
-      "ok": false,
-      "error": "HTTPError"
+      "ok": true,
+      "accepted": 19
     },
     {
       "key": "keri",
@@ -105,20 +105,20 @@
     {
       "key": "knps",
       "name": "국립공원공단",
-      "ok": false,
-      "error": "HTTPError"
+      "ok": true,
+      "accepted": 10
     },
     {
       "key": "korea_policy",
       "name": "대한민국 정책브리핑",
-      "ok": false,
-      "error": "HTTPError"
+      "ok": true,
+      "accepted": 80
     },
     {
       "key": "mcee",
       "name": "기후에너지환경부(환경부)",
       "ok": true,
-      "accepted": 88
+      "accepted": 79
     },
     {
       "key": "moe",
@@ -130,19 +130,19 @@
       "key": "msit",
       "name": "과학기술정보통신부",
       "ok": true,
-      "accepted": 39
+      "accepted": 36
     },
     {
       "key": "necd",
       "name": "국가교육위원회",
       "ok": true,
-      "accepted": 81
+      "accepted": 82
     },
     {
       "key": "nipa",
       "name": "정보통신산업진흥원(NIPA)",
       "ok": true,
-      "accepted": 32
+      "accepted": 31
     },
     {
       "key": "oecd_edu",
@@ -154,7 +154,7 @@
       "key": "pen_edu",
       "name": "부산광역시교육청",
       "ok": true,
-      "accepted": 58
+      "accepted": 50
     },
     {
       "key": "sedunet",
@@ -165,8 +165,8 @@
     {
       "key": "sen_edu",
       "name": "서울특별시교육청",
-      "ok": false,
-      "error": "HTTPError"
+      "ok": true,
+      "accepted": 89
     },
     {
       "key": "un_news_climate",
@@ -189,8 +189,8 @@
     {
       "key": "unesco",
       "name": "UNESCO 유네스코",
-      "ok": false,
-      "error": "HTTPError"
+      "ok": true,
+      "accepted": 20
     },
     {
       "key": "unesco_kr",
