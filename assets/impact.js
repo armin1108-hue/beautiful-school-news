@@ -31,6 +31,34 @@
   }
 
   const state = {view:'schools', region:'', limit:5};
+  let reveal, shown=false;
+  function animateMetrics(band) {
+    reveal?.disconnect();
+    const motion=matchMedia('(prefers-reduced-motion: no-preference)');
+    if(shown||!motion.matches||!window.IntersectionObserver)return;
+    reveal=new IntersectionObserver(([entry],observer)=>{
+      if(!entry.isIntersecting||!band.isConnected)return;
+      observer.disconnect();
+      shown=true;
+      const values=Array.from(band.querySelectorAll('.impact-value'));
+      const start=performance.now();
+      function tick(now){
+        if(!band.isConnected)return;
+        let running=false;
+        values.forEach((el,i)=>{
+          const t=motion.matches?Math.max(0,Math.min(1,(now-start-i*75)/840)):1;
+          // Keep the real number in the accessibility tree and reserve its width.
+          const counter=el.querySelector('i');
+          if(t===1){counter.textContent='';return}
+          running=true;
+          counter.textContent=Math.floor(Number(el.dataset.total)*(1-(1-t)**3)).toLocaleString('ko-KR');
+        });
+        if(running)requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    },{threshold:0.18});
+    reveal.observe(band);
+  }
   function mount(host, articles, external, esc, url) {
     const own = articles.filter(a => a.official || a.source_type === 'bnews');
     const bySlug = new Map(own.map(a => [a.slug,a]));
@@ -53,10 +81,12 @@
       [level,schools.filter(s=>s.name.endsWith(level)).length]);
     host.innerHTML = `
       <div class="impact-band">
-        <div><span>아름다운학교신문</span><h2 id="impact-heading">숫자로 보는<br> 보도와 확산</h2></div>
+        <h2 id="impact-heading">숫자로 보는 보도와 확산</h2>
         <div class="impact-metrics">${metrics.map(([key,label,n,unit])=>
           `<button type="button" id="metric-${key}" data-view="${key}" aria-controls="impact-stories">
-            <span>${label}</span><strong>${n.toLocaleString('ko-KR')}</strong> ${unit}</button>`).join('')}</div>
+            <span class="impact-icon" aria-hidden="true"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><use href="./assets/impact-icons.svg#${key}"/></svg></span>
+            <span class="impact-label">${label}</span>
+            <span class="impact-value" data-total="${n}"><strong>${n.toLocaleString('ko-KR')}</strong><i aria-hidden="true"></i></span> ${unit}</button>`).join('')}</div>
       </div>
       <div class="impact-spread">
         <div class="atlas">
@@ -135,6 +165,7 @@
     };
     $('#atlas-select').onchange=e=>select('schools',e.target.value);
     update();
+    animateMetrics($('.impact-band'));
   }
   window.BnewsImpact={mount};
 })();

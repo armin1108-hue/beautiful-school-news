@@ -10,6 +10,7 @@ const errors=[];
 
 async function test(browser,width){
   const p=await browser.newPage({viewport:{width,height:900},isMobile:width<500,hasTouch:width<500});
+  await p.emulateMedia({reducedMotion:width===320?'reduce':'no-preference'});
   p.setDefaultTimeout(12000);
   p.on('pageerror',error=>errors.push(error.message));
   await p.route('**/*',route=>{
@@ -19,6 +20,8 @@ async function test(browser,width){
       if(req.method()==='GET'||(u.pathname.endsWith('/rpc/bs_news_request')&&['public_list','context'].includes(req.postDataJSON().p_action)))return route.continue();
       return route.abort();
     }
+    if(process.env.SITE_PUBLIC&&u.pathname==='/assets/images/hero/school-tradition-eco-v2.webp')
+      return route.fulfill({path:path.join(process.env.SITE_PUBLIC,u.pathname)});
     if(!req.url().startsWith(base))return route.abort();
     if(width===414&&u.pathname.endsWith('/auto-news.json'))return route.abort();
     const file=path.join(source,u.pathname.slice(6)||'index.html');
@@ -40,6 +43,14 @@ async function test(browser,width){
     assert(a.right<=b.left||b.right<=a.left||a.bottom<=b.top||b.bottom<=a.top,'overlap: '+width+' '+i);
   }
   await p.click('#jump-atlas');
+  if(width===390||width===1440||width===320){
+    if(width!==320)await p.waitForSelector('.impact-value i:not(:empty)',{state:'attached',timeout:2500});
+    await p.waitForTimeout(width===320?250:1150);
+    assert.equal(await p.locator('.impact-value i:not(:empty)').count(),0);
+    assert(await p.locator('.impact-icon svg').evaluateAll(nodes=>nodes.length===4&&nodes.every(n=>n.getBBox().width>0)));
+    assert.deepEqual(await p.locator('.impact-value strong').allTextContents(),metrics);
+    assert(await p.locator('.impact-metrics button').evaluateAll(nodes=>nodes.every(n=>n.scrollWidth<=n.clientWidth+1)));
+  }
   assert(await p.evaluate(()=>document.querySelector('#school-impact').getBoundingClientRect().top>=document.querySelector('.reader-bar').getBoundingClientRect().bottom-1));
   if ([390,1440].includes(width)){
     await p.waitForTimeout(550);

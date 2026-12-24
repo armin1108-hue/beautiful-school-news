@@ -27,21 +27,32 @@
 #readerRoot>.reader-award-record::before{content:"아름다운학교운동본부";font-size:13px;color:var(--ink-2)}
 
 /* Data spread */
-#school-impact{--press:#52222e;--brass:#e7c88a;letter-spacing:0;word-break:keep-all;margin-bottom:48px;scroll-margin-top:68px}
+#school-impact{--press:#52222e;letter-spacing:0;word-break:keep-all;margin-bottom:48px;scroll-margin-top:68px}
 #school-impact :is(button,select){cursor:pointer;font-family:var(--sans);letter-spacing:0}
 #school-impact :is(h2,h3,p,ol){margin:0;letter-spacing:0}
 #school-impact [hidden]{display:none!important}
 #school-impact:focus,#impact-stories:focus{outline:none}
-.impact-band{display:grid;grid-template-columns:1fr 4fr;background:var(--press);color:#fff;padding:28px 36px;align-items:center}
-.impact-band>div:first-child>span{font:500 12px var(--sans);color:var(--brass)}
-.impact-band h2{font:600 23px/1.4 var(--serif);padding-top:6px}
-.impact-metrics{display:grid;grid-auto-columns:1fr;grid-auto-flow:column}
-.impact-metrics button{position:relative;color:#fff8ef;background:none;border:0;border-left:1px solid #ffffff38;padding:8px 0 8px 19%;font-size:14px;text-align:left}
-.impact-metrics span{display:block;margin-bottom:8px;font-size:14px}
-.impact-metrics strong{color:white;font:normal 50px/1 Georgia,serif;font-variant-numeric:tabular-nums}
-.impact-metrics button:is(:hover,[aria-pressed=true]) strong{color:var(--brass)}
-.impact-metrics button[aria-pressed=true]::after{content:"";position:absolute;bottom:-28px;left:18%;right:18%;height:3px;background:var(--brass)}
-.impact-metrics button:focus-visible{outline:2px solid white}
+.impact-band{position:relative;isolation:isolate;background:#faf6f0;color:var(--ink);border-block:1px solid #cbbab0;padding:28px 36px 0}
+.impact-band::before{content:"";position:absolute;inset:0;z-index:-1;background:url("/assets/images/hero/school-tradition-eco-v2.webp") center 54%/cover;filter:grayscale(1) sepia(.25);opacity:.115}
+.impact-band h2{display:flex;align-items:center;gap:22px;justify-content:center;font:650 25px/1.45 var(--serif)}
+.impact-band h2::before,.impact-band h2::after{content:"";height:1px;background:#7b4a4552;flex:1}
+.impact-metrics{display:grid;grid-auto-columns:minmax(0,1fr);grid-auto-flow:column;margin-top:18px}
+.impact-metrics button{position:relative;background:none;color:var(--ink);border:none;border-radius:0;text-align:center;padding:4px 0 28px;font-size:15px;font-weight:500}
+.impact-metrics button+button::before{content:"";position:absolute;left:0;inset-block:12px 32px;width:1px;background:#7b4a4545}
+.impact-icon{display:grid;place-items:center;width:62px;height:62px;border-radius:50%;background:#fff;color:var(--press);margin:0 auto 12px;box-shadow:0 1px 4px #4225130d}
+.impact-label{display:block;font:600 16px/1.5 var(--sans);margin-bottom:4px}
+.impact-value{display:inline-grid;vertical-align:baseline;color:#821f39;font:700 58px/1.1 Arial,var(--sans);font-variant-numeric:tabular-nums}
+.impact-value :is(strong,i){grid-area:1/1;font:inherit}
+.impact-value:has(i:not(:empty)) strong{opacity:0}
+.impact-metrics button::after{content:"";position:absolute;bottom:-1px;left:14%;right:14%;height:3px;background:var(--accent);transform:scaleX(0)}
+.impact-metrics button[aria-pressed=true]::after{transform:scaleX(1)}
+.impact-metrics button[aria-pressed=true] .impact-icon{background:var(--accent);color:white}
+.impact-metrics button:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+@media(hover:hover){
+ .impact-metrics button:hover .impact-icon{transform:translateY(-4px);box-shadow:0 5px 12px #4017241a}
+ .impact-metrics button:hover .impact-label{color:var(--accent)}
+ .impact-metrics button[aria-pressed=false]:hover::after{transform:scaleX(.38);opacity:.55}
+}
 .impact-spread{display:grid;grid-template-columns:45% 1fr;border-bottom:1px solid var(--rule)}
 .atlas,#impact-stories{padding:30px 36px;scroll-margin-top:74px;min-width:0}
 .atlas{background:#f1ebe5}
@@ -49,7 +60,7 @@
  .atlas{position:sticky;top:54px;align-self:start}
 }
 @media(prefers-reduced-motion:no-preference){
- .impact-metrics strong{transition:color .24s}
+ .impact-icon,.impact-metrics button::after{transition:transform .32s ease,background-color .25s,color .25s,box-shadow .3s,opacity .25s}
  .impact-split div{transform-origin:left;animation:ink-spread .5s ease-out}
  @keyframes ink-spread{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 }
@@ -97,16 +108,15 @@
  .reader-headlines{grid-template-columns:repeat(3,minmax(0,1fr))}
  .reader-feature{gap:18px}
  .reader-headlines h3{font-size:19px}
- .impact-band{padding:22px 20px}
- .impact-band h2{font-size:20px}
- .impact-metrics button{padding-left:12%}
- .impact-metrics strong{font-size:42px}
- .impact-metrics button[aria-pressed=true]::after{bottom:-22px}
+ .impact-band{padding:22px 20px 0}
+ .impact-band h2{font-size:23px}
+ .impact-value{font-size:48px}
+ .impact-label{font-size:14px}
  .atlas,#impact-stories{padding:22px 18px}
  #impact-stories{padding-right:0}
  .impact-spread h3{font-size:19px}
  .atlas-plot button{font-size:12px;padding:4px}
- .impact-metrics span{font-size:13px}
+ .impact-icon{width:56px;height:56px}
  .atlas-key{gap:9px;font-size:11px}
 }
 @media(max-width:767px){
@@ -132,16 +142,17 @@
  #school-impact,.atlas,#impact-stories{scroll-margin-top:98px}
  .atlas-plot{width:86%}
  .atlas-plot button{min-height:25px}
- .impact-band{display:block;padding:18px}
- .impact-band>div:first-child{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
- .impact-band h2{padding:0;font-size:18px}
- .impact-band h2 br{display:none}
- .impact-metrics{grid-template-columns:1fr 1fr;grid-auto-flow:row;gap:0;margin-top:12px}
- .impact-metrics button{padding:12px 0 10px 14px;border-left:0;border-top:1px solid #ffffff40;font-size:12px}
- .impact-metrics button:nth-child(odd){padding-left:0}
- .impact-metrics span{font-size:13px;margin-bottom:5px}
- .impact-metrics strong{font-size:38px}
- .impact-metrics button[aria-pressed=true]::after{bottom:0;left:0;right:0;height:2px}
+ .impact-band{padding:18px 12px 0}
+ .impact-band h2{gap:10px;font-size:19px}
+ .impact-metrics{grid-template-columns:1fr 1fr;grid-auto-flow:row;margin-top:4px}
+ .impact-metrics button{padding:16px 0;font-size:12px}
+ .impact-metrics button:nth-child(odd)::before{display:none}
+ .impact-metrics button+button::before{inset-block:18px}
+ .impact-metrics button:nth-child(n+3){border-top:1px solid #7b4a4545}
+ .impact-icon{width:44px;height:44px;margin-bottom:6px}
+ .impact-icon svg{width:24px;height:24px}
+ .impact-label{font-size:13px;margin-bottom:2px}
+ .impact-value{font-size:36px}
  .impact-spread{display:block}
 
  .impact-metrics button:nth-child(3):last-child{grid-column:1/-1}
@@ -156,9 +167,10 @@
  .reader-cover h2{font-size:23px}
  .reader-cover .reader-meta{font-size:10px}
  #jump-atlas{font-size:11px}
- .impact-band{padding:14px}
- .impact-metrics button{padding-left:6px}
- .impact-metrics span{font-size:12px}
+ .impact-band{padding:16px 8px 0}
+ .impact-band h2{font-size:17px}
+ .impact-label{font-size:12px}
+ .impact-value{font-size:32px}
  .impact-spread h3{font-size:17px}
  .atlas-plot button{font-size:11px;padding:4px 3px}
  .atlas-key{font-size:10px;gap:7px}
