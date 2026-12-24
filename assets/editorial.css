@@ -180,6 +180,10 @@
 .brief-visual img[data-frame="1"]{transform:translate(-75%,-25%)}
 .brief-visual img[data-frame="2"]{transform:translate(-25%,-75%)}
 .brief-visual img[data-frame="3"]{transform:translate(-75%,-75%)}
+.brief-visual.brief-original img{position:static;display:block;width:100%;height:auto;transform:none}
+.reader-external-story footer .brief-sources{width:100%;border-top:1px solid var(--rule);line-height:1.65}
+.brief-sources summary{padding:14px 0;cursor:pointer;color:var(--ink-2)}
+.brief-sources a{display:block;font-size:14px;padding-block:8px;text-underline-offset:3px}
 .brief-visual figcaption{padding-top:9px;font-size:12px;line-height:1.6;color:var(--ink-3);word-break:keep-all}
 @media(max-width:600px){.brief-visual>div{aspect-ratio:1.58}}
 .reader-external-story strong{display:block;font-size:.88em;margin-bottom:6px}

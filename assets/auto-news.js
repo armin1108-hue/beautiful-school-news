@@ -13,9 +13,22 @@
   var host=document.getElementById('view-ingest');if(!host)return;var note=document.getElementById('autoNewsHealth');if(!note){note=document.createElement('p');note.id='autoNewsHealth';note.className='tip';host.insertBefore(note,host.firstChild);}
   note.textContent='외부 소식 '+count.toLocaleString('ko-KR')+'건 · 3시간마다 확인 · 최근 확인 '+new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(stamp));
  }
+ async function desk(){
+  try{
+   const response=await fetch('./data/desk.json',{cache:'no-cache',signal:AbortSignal.timeout(4000)});
+   if(!response.ok)return '';
+   const data=await response.json();
+   if(!Array.isArray(data.entries))return '';
+   for(const note of data.entries){
+    if(!Array.isArray(note.ids)||!note.summary||!note.meaning||!/^https:\/\//.test(note.href))continue;
+    for(const id of note.ids)window.BnewsBriefs.set(id,note);
+   }
+   return data.revision||'';
+  }catch(e){return '';}
+ }
  async function refresh(){
   if(pending)return;pending=true;var controller=new AbortController(),timer=setTimeout(function(){controller.abort();},12000);
-  try{var response=await fetch('./data/auto-news.json',{cache:'no-cache',signal:controller.signal});if(!response.ok)throw Error('Feed unavailable');var payload=await response.json();if(payload.version!==1||!Array.isArray(payload.items)||!Number.isFinite(Date.parse(payload.updated_at)))throw Error('Invalid feed');var version=payload.updated_at+'|'+payload.items.length;if(version===lastVersion)return;var items=clean(payload.items);if(payload.items.length&&!items.length)throw Error('Invalid entries');if(!items.length&&lastItems.length)return;lastVersion=version;lastItems=items;if(window.BnewsReader)window.BnewsReader.setExternal(items);health(payload.updated_at,items.length);}
+  try{var response=await fetch('./data/auto-news.json',{cache:'no-cache',signal:controller.signal});if(!response.ok)throw Error('Feed unavailable');var payload=await response.json();if(payload.version!==1||!Array.isArray(payload.items)||!Number.isFinite(Date.parse(payload.updated_at)))throw Error('Invalid feed');var version=payload.updated_at+'|'+payload.items.length+'|'+await desk();if(version===lastVersion)return;var items=clean(payload.items);if(payload.items.length&&!items.length)throw Error('Invalid entries');if(!items.length&&lastItems.length)return;lastVersion=version;lastItems=items;if(window.BnewsReader)window.BnewsReader.setExternal(items);health(payload.updated_at,items.length);}
   catch(e){/* Retain the last successful feed and the original newspaper. */}
   finally{clearTimeout(timer);pending=false;}
  }

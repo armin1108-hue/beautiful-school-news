@@ -15,10 +15,21 @@
  function shared(a){return a.source_type==='bnews'&&!a.preview?'https://www.school1004.net/news/story/'+encodeURIComponent(a.slug)+'.html':a.official?url(a):'https://www.school1004.net/news/'+url(a);}
  function photo(a,priority){return a.photo?'<img src="'+esc(a.photo)+'" alt="'+esc(a.photo_alt||a.title)+'" loading="'+(priority?'eager':'lazy')+'"'+(priority?' fetchpriority="high"':'')+' decoding="async">':'';}
  function date(s){return String(s||'').slice(0,10).replace(/-/g,'.');}
- function meta(a){return '<div class="reader-meta"><span>'+esc(labels[a.section]||a.section)+'</span><time datetime="'+esc(a.published_at)+'">'+esc(date(a.published_at))+'</time>'+(a.auto_source?'<span class="reader-external-label">외부 기사</span>':a.preview?'':'<span hidden data-news-views="'+esc(a.official?a.id:a.slug)+'"></span>')+'</div>';}
+ function meta(a){return '<div class="reader-meta"><span>'+esc(labels[a.section]||a.section)+'</span><time datetime="'+esc(a.published_at)+'">'+esc(date(a.published_at))+'</time>'+(a.auto_source?'<span class="reader-external-label">'+esc(a.auto_source&&window.BnewsBriefs?.get(a.id)?.ids.length>1?'외부 보도 종합':'외부 기사')+'</span>':a.preview?'':'<span hidden data-news-views="'+esc(a.official?a.id:a.slug)+'"></span>')+'</div>';}
  function saveButton(a){if(a.preview)return '';var on=prefs.saved.includes(String(a.id));return '<button class="reader-save" type="button" data-reader-save="'+esc(a.id)+'" aria-pressed="'+on+'" aria-label="'+esc(a.title)+(on?' 저장 취소':' 저장')+'">'+icon('bookmark')+'<span>'+(on?'저장됨':'저장')+'</span></button>';}
  function byline(a){return esc(a.author||a.byline||a.source_name||'아름다운학교신문');}
- function topicSections(){return '<section class="reader-topics" aria-label="분야별 주요 기사">'+['ESG·지속가능','AI·에듀테크'].map(function(section){var stories=all().filter(function(a){return a.section===section;}).slice(0,4);return '<section><button type="button" data-reader-topic="'+esc(section)+'">'+esc(labels[section])+'</button>'+stories.map(function(a,i){return '<a href="'+url(a)+'" class="'+(i===0?'reader-topic-lead':'')+'"><h3>'+esc(a.title)+'</h3><time>'+esc(date(a.published_at))+'</time></a>';}).join('')+'</section>';}).join('')+'</section>';}
+ function grouped(list){
+  if(state.saved||state.query)return list;
+  const seen=new Set();
+  return list.filter(a=>{
+   const note=a.auto_source&&window.BnewsBriefs.get(a.id);
+   if(!note||note.ids.length===1)return true;
+   if(seen.has(note))return false;
+   seen.add(note);
+   return true;
+  });
+ }
+ function topicSections(){return '<section class="reader-topics" aria-label="분야별 주요 기사">'+['ESG·지속가능','AI·에듀테크'].map(function(section){var stories=grouped(all()).filter(function(a){return a.section===section;}).slice(0,4);return '<section><button type="button" data-reader-topic="'+esc(section)+'">'+esc(labels[section])+'</button>'+stories.map(function(a,i){return '<a href="'+url(a)+'" class="'+(i===0?'reader-topic-lead':'')+'"><h3>'+esc(a.title)+'</h3><time>'+esc(date(a.published_at))+'</time></a>';}).join('')+'</section>';}).join('')+'</section>';}
  function row(a){return '<article class="reader-row"><div class="reader-row-copy">'+meta(a)+'<h3><a href="'+url(a)+'">'+esc(a.title)+'</a></h3><p>'+esc(a.dek||a.summary?.[0]||'')+'</p><div class="reader-row-foot"><span>'+byline(a)+'</span>'+saveButton(a)+'</div></div>'+(a.photo?'<a class="reader-row-photo" href="'+url(a)+'" tabindex="-1" aria-hidden="true">'+photo(a)+'</a>':'')+'</article>';}
  function tvSpotlight(){
   var programs=app.tvPrograms||[],groups=['학교의 변화','지속가능한 내일','AI와 배움'],items=groups.map(function(g){return programs.find(function(v){return v.group===g;});}).filter(Boolean);if(!items.length)return '';
@@ -66,6 +77,7 @@
    return front.concat(later);
  }
  function landing(list){
+  list=grouped(list);
   const special=state.query||state.saved||state.section!=='전체';
   const lead=!special&&(list.find(a=>a.featured&&a.photo)||list.find(a=>a.official)||list[0]);
   const heads=lead?[state.official[0],...picks.map(([slug])=>list.find(a=>a.slug===slug))]
@@ -97,8 +109,11 @@
  }
  function externalDetail(a){
   const brief=window.BnewsBrief.read(a);
+  const siblings=brief.ids?.length>1?state.external.filter(x=>x.id!==a.id&&brief.ids.includes(x.id)):[];
+  const sources=siblings.length?`<details class="brief-sources"><summary>같은 사안을 다룬 보도 ${siblings.length}건</summary>${siblings.map(x=>`<a href="${esc(x.source_url)}" target="_blank" rel="noopener noreferrer"><b>${esc(x.source_name)}</b> · ${esc(x.title)}</a>`).join('')}</details>`:'';
+  const custom=/^desk-\d{8}\.jpg$/.test(brief.image||'');
   const photo=window.BnewsBrief.image(a.title);
-  const figure=photo?`<figure class="brief-visual"><div><img src="${photo.src}" data-frame="${photo.position}" alt="" width="1536" height="1024"></div><figcaption>${esc(photo.caption)} · AI 생성 자료 이미지</figcaption></figure>`:'';
+  const figure=custom?`<figure class="brief-visual brief-original"><img src="./assets/photos/${brief.image}" alt=""><figcaption>${esc(brief.caption)} · AI 생성 자료 이미지</figcaption></figure>`:photo?`<figure class="brief-visual"><div><img src="${photo.src}" data-frame="${photo.position}" alt="" width="1536" height="1024"></div><figcaption>${esc(photo.caption)} · AI 생성 자료 이미지</figcaption></figure>`:'';
   const scope=brief.scope?'<div class="brief-scope"><strong>숫자의 기준</strong>'+esc(brief.scope)+'</div>':'';
   const facts=brief.summary
    ? '<p>'+esc(brief.summary)+'</p>'
@@ -110,7 +125,7 @@
   const others=state.external.filter(x=>x.title.length<=82&&x.id!==a.id&&window.BnewsBriefs?.get(x.id)!==brief)
    .map(x=>({item:x,score:(x.title.match(/[가-힣A-Za-z]{3,}/g)||[]).reduce((n,w)=>n+(words.has(w)?w.length:0),0)}))
    .filter(x=>x.score>=4).sort((x,y)=>y.score-x.score).map(x=>x.item);
-  const related=[...new Set([...others,...app.data.articles.filter(x=>x.section===a.section)])].slice(0,3);
+  const related=grouped([...others,...app.data.articles.filter(x=>x.section===a.section)]).slice(0,3);
   root.innerHTML=`<article class="reader-article reader-external-article">
    <a class="reader-back" href="${esc(location.pathname+location.search)}">전체 기사</a>
    <header class="reader-article-head">${meta(a)}<h1>${esc(a.title)}</h1>
@@ -119,13 +134,13 @@
    <div class="reader-article-grid">
     <div class="reader-external-story">
      <div class="reader-body" style="font-size:${prefs.font}px">
-      <section><h2>핵심 내용<small>${brief.href?'관련 자료 종합':brief.summary?'보도 제목 재구성':'공개 제목 기준'}</small></h2>${facts}${scope}</section>
+      <section><h2>핵심 내용<small>${brief.generated?'AI 정리 · 자료 대조':brief.href?'관련 자료 종합':brief.summary?'보도 제목 재구성':'공개 제목 기준'}</small></h2>${facts}${scope}</section>
       ${figure}
       <section><h2>교육적 의미<small>아름다운학교신문 해설</small></h2>
        ${brief.topic?'<strong>'+esc(brief.topic)+'</strong>':''}<p>${esc(brief.meaning)}</p>
       </section>
      </div>
-     <footer><div><b>${esc(a.source_name)}</b>${research}${total}</div>${original}</footer>
+     <footer><div><b>${esc(a.source_name)}</b>${research}${total}</div>${original}${sources}</footer>
     </div>
     <aside class="reader-sidebar"><section class="reader-related"><h2>함께 읽을 기사</h2>
      ${related.map(r=>'<a href="'+esc(url(r))+'"><small>'+esc(r.source_name||r.author)+'</small><h3>'+esc(r.title)+'</h3></a>').join('')}
