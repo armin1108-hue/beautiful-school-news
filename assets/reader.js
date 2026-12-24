@@ -27,12 +27,62 @@
  function participant(){return '<section class="reader-participate"><span class="reader-eyebrow">아름다운학교 시민기자단</span><h2>학교의 좋은 변화,<br>당신의 이름으로</h2><p class="reader-reporter-intro">현장에서 발견한 이야기를 기사로 남겨보세요</p><ul class="reader-reporter-benefits"><li>내 이름으로 공식 발행</li><li>기사에 학교 활동 영상 원본 링크를 취재 근거로 제출</li><li>편집 검토와 원고 보완</li><li>발행 후 기사 작성 실적 배지</li></ul><a class="reader-primary" href="https://www.school1004.net/news/write.html">첫 기사 쓰기</a><div class="reader-reporter-links"><a class="reader-text-link" href="./reporters.html">기자단 활동 안내</a><a class="reader-text-link" href="https://www.school1004.net/news/my.html">내 기사·배지</a></div></section>'+commercial();}
  function nav(){var buttons=$('#readerSections');buttons.innerHTML=Object.keys(labels).map(function(s){return '<button type="button" data-reader-section="'+esc(s)+'" aria-pressed="'+(s===state.section&&!state.saved)+'">'+esc(labels[s])+'</button>';}).join('');buttons.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){state.section=b.dataset.readerSection;state.saved=false;state.query='';state.limit=12;$('#readerSearchInput').value='';history.pushState(null,'',state.section==='아름다운학교TV'?'#tv':location.pathname+location.search);app.show('portal');});});$('#readerSaved').setAttribute('aria-pressed',String(state.saved));$('#readerSavedCount').textContent=prefs.saved.length||'';}
  function filtered(){var q=state.query.trim().normalize('NFKC').toLocaleLowerCase('ko');return all().filter(function(a){return (!state.saved||prefs.saved.includes(String(a.id)))&&(state.section==='전체'||a.section===state.section)&&(!q||[a.title,a.dek,a.body,a.author,a.source_name].join(' ').normalize('NFKC').toLocaleLowerCase('ko').includes(q));});}
+ // Keep the original article headlines intact on detail, search and saved pages.
+ const picks = [
+   ['giseong-elem-uljin','울진 기성초','전교생이 주니어 다이버, 바다가 교실이 된 학교','지역 기관 13곳과 함께 해양 생태와 안전을 교육과정에 담았다.'],
+   ['doan-elem-award','증평 도안초','학생들의 질문은 어떻게 마을의 안전을 바꿨나','4학년 학생들은 학급 투표로 고른 다섯 가지 질문을 군청에 전했다.'],
+   ['korea-univ-esg-minister-award','고려대학교','학생이 제안한 다회용컵, 캠퍼스의 일상을 바꾸다','다회용컵 순환부터 폐원단을 활용한 기저귀 가방까지.']
+ ];
+ function feature(lead,heads){
+   const ceremony=lead.slug==='award-2026-ceremony';
+   const title=ceremony?'<span>아름다운학교대상 28개교,</span> 대한민국 ESG경영대상 11개 기관 수상':esc(lead.title);
+   const dek=ceremony?'12월 17일 고려대학교에서 열린 공동 시상식에서 학교와 지역의 변화를 이끈 28개교와 11개 기관이 상을 받았다.':lead.dek;
+   return `<section class="reader-feature" aria-label="주요 기사">
+    <article class="reader-cover">
+      <div class="cover-line">${meta(lead)}<button type="button" id="jump-atlas">전국 학교 변화 지도</button></div>
+      <h2><a href="${url(lead)}">${title}</a></h2>
+      ${lead.photo?`<a class="reader-cover-photo" href="${url(lead)}" tabindex="-1" aria-hidden="true">${photo(lead,true)}</a>`:''}
+      <p class="reader-cover-dek">${esc(dek)}</p>
+      <div class="reader-row-foot"><span>${byline(lead)}</span>${saveButton(lead)}</div>${aiDesk(lead)}
+    </article>
+    <aside class="reader-headlines"><h2 class="reader-section-title">현장에서 만난 변화</h2>
+      ${heads.map((a,i)=>{
+        const pick=picks.find(([slug])=>slug===a.slug);
+        return `<article><span class="reader-headline-no">${String(i+1).padStart(2,'0')}</span>
+          <div class="reader-meta"><span>${esc(pick?pick[1]:a.byline||a.section)}</span><time>${esc(date(a.published_at))}</time></div>
+          <h3><a href="${url(a)}">${esc(pick?pick[2]:a.title)}</a></h3><p>${esc(pick?pick[3]:a.dek)}</p></article>`;
+      }).join('')}
+    </aside></section>`;
+ }
+ // Put repeat coverage later in the feed, without hiding it from search or pagination.
+ function diverseFront(stories){
+   const front=[],later=[],terms=[];
+   for(const a of stories){
+     if(front.length>=12){later.push(a);continue;}
+     const words=a.title.match(/[가-힣A-Za-z0-9]{3,}/g)||[];
+     if(a.auto_source && terms.some(set=>words.filter(w=>set.has(w)).length>=2)) later.push(a);
+     else {front.push(a);terms.push(new Set(words));}
+   }
+   return front.concat(later);
+ }
  function landing(list){
-  var special=state.query||state.saved||state.section!=='전체',lead=!special&&(list.find(function(a){return a.official;})||list.find(function(a){return a.featured;})||list[0]);
-  var heads=[];if(lead){['ESG·지속가능','AI·에듀테크','지역·현장학교'].forEach(function(section){var pick=list.find(function(a){return a.id!==lead.id&&a.section===section;});if(pick)heads.push(pick);});list.forEach(function(a){if(heads.length<3&&a.id!==lead.id&&!heads.includes(a))heads.push(a);});}var rest=lead?list.filter(function(a){return a.id!==lead.id&&!heads.includes(a);}):list;
-  var title=state.saved?'저장한 기사':state.query?'검색 결과':state.section==='전체'?'최신 기사':labels[state.section];
+  const special=state.query||state.saved||state.section!=='전체';
+  const lead=!special&&(list.find(a=>a.featured&&a.photo)||list.find(a=>a.official)||list[0]);
+  const heads=lead?[state.official[0],...picks.map(([slug])=>list.find(a=>a.slug===slug))]
+    .filter(a=>a&&a!==lead).slice(0,3):[];
+  const rest=lead?diverseFront(list.filter(a=>a!==lead&&!heads.includes(a))):list;
+  var title=state.saved?'저장한 기사':state.query?'검색 결과':state.section==='전체'?'교육계 주요 뉴스':labels[state.section];
   var spotlight=app.data.articles.find(function(a){return a.photo&&a.id!==lead?.id&&!heads.some(function(h){return h.id===a.id;})&&a.section==='지역·현장학교';});
-  root.innerHTML=(!special&&window.BnewsEvidence?window.BnewsEvidence.awardsMarkup():'')+(!special?tvSpotlight():'')+(lead?'<section class="reader-feature" aria-label="주요 기사"><article class="reader-cover">'+meta(lead)+'<h2><a href="'+url(lead)+'">'+esc(String(lead.title).replace(/^「[^」]+」\s*[.…]+\s*/,''))+'</a></h2>'+(lead.photo?'<a class="reader-cover-photo" href="'+url(lead)+'" tabindex="-1" aria-hidden="true">'+photo(lead,true)+'</a>':'')+'<p class="reader-cover-dek">'+esc(lead.dek||'')+'</p><div class="reader-row-foot"><span>'+byline(lead)+'</span>'+saveButton(lead)+'</div>'+aiDesk(lead)+'</article><aside class="reader-headlines"><h2 class="reader-section-title">함께 읽을 기사</h2>'+heads.map(function(a,i){return '<article><span class="reader-headline-no">'+String(i+1).padStart(2,'0')+'</span>'+meta(a)+'<h3><a href="'+url(a)+'">'+esc(a.title)+'</a></h3><p>'+esc(a.dek||'')+'</p>'+(a.photo?'<a class="reader-headline-image" href="'+url(a)+'" tabindex="-1" aria-hidden="true">'+photo(a)+'</a>':'')+'</article>';}).join('')+'</aside></section>':'')+'<div class="reader-main-grid"><section><header class="reader-list-head"><h2>'+esc(title)+'</h2><span>'+list.length+'건</span></header>'+(state.query?'<p class="reader-results"><b>'+esc(state.query)+'</b>에 관한 기사를 찾았습니다</p>':'')+(state.saved?'<p class="reader-results">저장한 기사는 이 기기에만 보관됩니다</p>':'')+'<div id="readerRows">'+(rest.length?rest.slice(0,state.limit).map(row).join(''):'<div class="reader-empty"><h3>'+(state.saved?'저장한 기사가 없습니다':'조건에 맞는 기사가 없습니다')+'</h3><p>'+(state.saved?'기사의 저장 버튼을 눌러 다시 읽을 기사를 모아 보세요':'검색어나 분야를 바꾸어 다시 찾아보세요')+'</p><button type="button" class="reader-outline" id="readerReset">전체 기사 보기</button></div>')+'</div>'+(rest.length>state.limit?'<button class="reader-more" type="button" id="readerMore">기사 더 보기 <span>'+Math.min(state.limit,rest.length)+' / '+rest.length+'</span></button>':'')+'</section><aside class="reader-sidebar">'+(spotlight&&!special?'<section class="reader-spotlight"><p class="reader-eyebrow">학교의 변화를 만나다</p><a href="'+url(spotlight)+'">'+photo(spotlight)+'<h3>'+esc(spotlight.title)+'</h3></a></section>':'')+participant()+'<section class="reader-about"><h2>학교 밖에서 학교를 돕는<br>교육 시민운동</h2><p>학교의 교육과정·문화·공동체·환경을 살피고, 현장의 좋은 변화를 기록해 나눕니다</p><a href="https://www.school1004.net/activity-records.html">운동본부 활동과 기록</a></section></aside></div>';
+  root.innerHTML=(lead?feature(lead,heads):'')+
+    (!special?'<section id="school-impact" tabindex="-1" aria-labelledby="impact-heading"></section>'+tvSpotlight():'')+
+    '<div class="reader-main-grid"><section><header class="reader-list-head"><h2>'+esc(title)+'</h2><span>'+rest.length+'건</span></header>'+(state.query?'<p class="reader-results"><b>'+esc(state.query)+'</b>에 관한 기사를 찾았습니다</p>':'')+(state.saved?'<p class="reader-results">저장한 기사는 이 기기에만 보관됩니다</p>':'')+'<div id="readerRows">'+(rest.length?rest.slice(0,state.limit).map(row).join(''):'<div class="reader-empty"><h3>'+(state.saved?'저장한 기사가 없습니다':'조건에 맞는 기사가 없습니다')+'</h3><p>'+(state.saved?'기사의 저장 버튼을 눌러 다시 읽을 기사를 모아 보세요':'검색어나 분야를 바꾸어 다시 찾아보세요')+'</p><button type="button" class="reader-outline" id="readerReset">전체 기사 보기</button></div>')+'</div>'+(rest.length>state.limit?'<button class="reader-more" type="button" id="readerMore">기사 더 보기 <span>'+Math.min(state.limit,rest.length)+' / '+rest.length+'</span></button>':'')+'</section><aside class="reader-sidebar">'+(spotlight&&!special?'<section class="reader-spotlight"><p class="reader-eyebrow">학교의 변화를 만나다</p><a href="'+url(spotlight)+'">'+photo(spotlight)+'<h3>'+esc(spotlight.title)+'</h3></a></section>':'')+participant()+'<section class="reader-about"><h2>학교 밖에서 학교를 돕는<br>교육 시민운동</h2><p>학교의 교육과정·문화·공동체·환경을 살피고, 현장의 좋은 변화를 기록해 나눕니다</p><a href="https://www.school1004.net/activity-records.html">운동본부 활동과 기록</a></section></aside></div>';
+  if(!special){
+    const host=$('#school-impact');
+    if(lead&&window.BnewsImpact&&window.BnewsRegions){
+      window.BnewsImpact.mount(host,list,state.external,esc,url);
+    }else $('#jump-atlas')?.remove();
+    if(window.BnewsEvidence)root.insertAdjacentHTML('beforeend',window.BnewsEvidence.awardsMarkup());
+  }
   var more=$('#readerMore');if(more)more.addEventListener('click',function(){var y=scrollY;state.limit+=12;render();scrollTo(0,y);});var reset=$('#readerReset');if(reset)reset.addEventListener('click',resetAll);
   if(!special){root.insertAdjacentHTML('beforeend',topicSections());root.querySelectorAll('[data-reader-topic]').forEach(function(b){b.addEventListener('click',function(){state.section=b.dataset.readerTopic;state.limit=12;app.show('portal');});});}
  }
