@@ -37,7 +37,7 @@
  }
  function folio(){
   return `<section class="folio-feature" aria-labelledby="folioHeadline">
-   <figure class="folio-art"><div class="folio-paper"><img src="./assets/author-sample.svg" width="600" height="600" alt="아름다운학교신문 기사 작성·공식 발행 인증 배지 예시"></div><figcaption>기사 작성·발행 인증 배지 예시</figcaption></figure>
+   <figure class="folio-art"><div class="folio-paper"><span class="press-mark"><img src="./assets/photos/press-1.jpg" width="550" height="550" alt=""><b>1<small>편</small></b></span><span class="press-mark"><img src="./assets/photos/press-5.jpg" width="550" height="550" alt=""><b>5<small>편</small></b></span><span class="press-mark"><img src="./assets/photos/press-10.jpg" width="550" height="550" alt=""><b>10<small>편</small></b></span></div><figcaption>누적 발행 기념 배지 · 1편, 5편, 10편</figcaption></figure>
    <div class="folio-copy"><p class="reporter-kicker">아름다운학교 시민기자단</p>
     <h2 id="folioHeadline">기사 한 편마다, 인증 배지 하나</h2>
     <p>편집 승인 후 공식 발행된 기사가 내 이름의 배지로 쌓입니다. 배지마다 기사 원문과 발급기관의 전자서명을 확인할 수 있습니다.</p>

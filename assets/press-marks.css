@@ -1,0 +1,15 @@
+.press-mark {
+  display:block;position:relative;aspect-ratio:1;container-type:inline-size;
+  filter:drop-shadow(1px 2px 1px #40150d50) drop-shadow(2px 6px 5px #39180442);
+}
+.press-mark img {
+  display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;
+  clip-path:circle(48.4% at 50% 50%)
+}
+.press-mark b {
+  position:absolute;inset:46% 0 auto;text-align:center;color:#fff2cb;
+  font:700 29cqi/1 Georgia,"Times New Roman",serif;
+}
+.press-mark:first-child b {color:#742f19}
+.press-mark:nth-child(2) b {color:#f1f4ff}
+.press-mark b small {font:700 12cqi/1 sans-serif;margin-left:1cqi}

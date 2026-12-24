@@ -5,20 +5,13 @@
 .folio-feature {padding:36px 0;margin:32px 0 40px;border-block:1px solid var(--rule)}
 .folio-art {margin:0;min-width:0}
 .folio-paper {
-  display:grid;place-items:center;aspect-ratio:16/9;isolation:isolate;
+  display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;
+  padding:0 13% 0 9%;box-sizing:border-box;
   background:#eedbc7 url(photos/folio.jpg) center/cover no-repeat;
 }
-.folio-paper img,.folio-paper::before,.folio-paper::after {
-  grid-area:1/1;width:43%;height:auto;aspect-ratio:1;
-  filter:drop-shadow(0 2px 1px #43240e55) drop-shadow(2px 9px 7px #39180459);
-}
-.folio-paper img {z-index:1;transform:translate(-4%,-3%)}
-.folio-paper::before,.folio-paper::after {
-  content:"";width:31%;background:url(author-sample.svg) center/contain no-repeat;
-  transform:translate(var(--spread),2%) rotate(var(--tilt));
-}
-.folio-paper::before {--spread:-68%;--tilt:-14deg}
-.folio-paper::after {--spread:57%;--tilt:14deg}
+.folio-paper .press-mark {flex:0 0 31%;margin-top:5%;transform:rotate(-8deg)}
+.folio-paper .press-mark:nth-child(2) {flex-basis:35%;margin:0 -3%;transform:rotate(-3deg)}
+.folio-paper .press-mark:last-child {flex-basis:40%;margin-top:-5%;transform:rotate(4deg)}
 .folio-art figcaption {
   display:flex;justify-content:center;align-items:center;gap:10px;margin-top:10px;
   color:var(--ink-2);font-size:12px;line-height:1.6;letter-spacing:0;
@@ -45,12 +38,13 @@
 .folio-feature *, .reporter-page .reporter-lead *, .reporter-benefits h2 {letter-spacing:0}
 #credentials {scroll-margin-top:100px}
 @media(prefers-reduced-motion:no-preference){
-  .folio-paper::before,.folio-paper::after {animation:folio-open 1.1s ease-out;transition:translate .5s}
-  .folio-paper img {transition:transform .5s}
-  .folio-paper:hover img {transform:translate(-4%,-6%) scale(1.045)}
-  .folio-paper:hover::before {translate:-9% 0}
-  .folio-paper:hover::after {translate:9% 0}
-  @keyframes folio-open {from {transform:translate(-5%,2%)}}
+  .folio-paper .press-mark {animation:folio-open .85s ease-out;transition:translate .5s,scale .5s}
+  .folio-paper .press-mark:first-child {--dx:46%}
+  .folio-paper .press-mark:last-child {--dx:-46%}
+  .folio-paper:hover .press-mark:first-child {translate:-6% 0}
+  .folio-paper:hover .press-mark:last-child {translate:6% -3%}
+  .folio-paper .press-mark:hover {scale:1.09;z-index:1}
+  @keyframes folio-open {from {translate:var(--dx,0%) 0}}
 }
 @media(max-width:1099px){
   .folio-feature,.reporter-page .reporter-lead {gap:26px}
