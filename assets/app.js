@@ -369,7 +369,7 @@
             <div class="tv-caption"><span class="tv-group">${esc(item.group)}</span>
             <h3>${esc(item.title)}</h3><p>${esc(item.blurb)}</p>
             <small>영상 출처: ${esc(item.channel || "아름다운학교운동본부")} · YouTube 플레이어</small>
-            <a href="https://www.youtube.com/watch?v=${item.id}" target="_blank" rel="noopener noreferrer">YouTube 원본 보기 ↗</a></div>
+            <a href="https://www.youtube.com/watch?v=${item.id}" target="_blank" rel="noopener noreferrer">YouTube 원본 보기</a></div>
           </article>
           <aside class="tv-schedule" aria-label="편성표"><h3>편성표</h3>
             <ol>${TV_PROGRAMS.map((v, index) => `<li><button type="button" data-tv-program="${index}" aria-pressed="${index === tvSelected}"><span>${String(index + 1).padStart(2, "0")}</span><span><small>${esc(v.group)}</small><strong>${esc(v.title)}</strong></span></button></li>`).join("")}</ol>

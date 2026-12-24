@@ -22,8 +22,6 @@
 .reach-trend>div>div:last-child i{background:var(--accent)}
 .reach-top{align-items:center}
 .reach-top button{padding:10px 0;background:none;color:var(--accent);border:0;cursor:pointer;font-size:13px;font-weight:600;min-height:44px}
-.reach-top button::after{content:"";display:inline-block;width:7px;height:7px;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg);margin:0 4px 3px 10px}
-.reach-top button[aria-expanded=true]::after{transform:rotate(225deg);margin-bottom:0}
 #reach-list{list-style:none;padding:0;border-bottom:1px solid var(--rule)}
 #reach-list a{display:grid;grid-template-columns:32px minmax(0,1fr) 21% minmax(64px,auto);gap:12px;padding:14px 0;align-items:center;border-top:1px solid var(--rule);color:var(--ink);text-decoration:none}
 #reach-list a:hover{color:var(--accent)}
