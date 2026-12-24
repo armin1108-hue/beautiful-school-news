@@ -3,6 +3,10 @@
   let section,expanded=false;
   const number=n=>n.toLocaleString('ko-KR');
   const date=day=>day.replace(/-/g,'.');
+  // API dates are Korean calendar dates, independent of the reader's time zone.
+  function ready(data){
+    return data.visits>=100 && Date.parse(data.day)-Date.parse(data.start)>=7*86400000;
+  }
   function mount(host,articles,esc,url){
     const key=a=>a.official?a.id:a.slug;
     const list=articles.filter(a=>key(a)&&!a.preview&&!a.auto_source);
@@ -35,6 +39,7 @@
       const signature=JSON.stringify(data);
       if(!host.isConnected||signature===last)return;
       last=signature;
+      if(!ready(data)){host.hidden=true;return}
       ranking=list.map(a=>({a,views:data.views[key(a)]||0})).sort((a,b)=>b.views-a.views||b.a.published_at.localeCompare(a.a.published_at));
       const total=Object.values(data.views).reduce((s,n)=>s+n,0);
       $('.reach-period').textContent=date(data.start)+' 집계 시작 · 한국시간';

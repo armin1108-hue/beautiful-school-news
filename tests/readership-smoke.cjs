@@ -11,7 +11,7 @@ async function test(b,width){
   p.on('pageerror',e=>errors.push(e.message));
   p.setDefaultTimeout(15000);
   const slug=profiles[0].slug;
-  let data={start:'2026-12-22',day:'2026-12-24',daily:[31,50,25].map((visitors,i)=>({day:'2026-12-'+(22+i),visitors})),visits:106,views:{[slug]:8,[profiles[1].slug]:3}};
+  let data={start:'2026-12-17',day:'2026-12-24',daily:[12,10,8,9,16,15,25].map((visitors,i)=>({day:'2026-12-'+(18+i),visitors})),visits:100,views:{[slug]:8,[profiles[1].slug]:3}};
   await p.route('**/*',r=>{
     const req=r.request(),u=new URL(req.url());
     if(u.pathname==='/api/news-stats'&&req.method()==='POST'){
@@ -35,7 +35,27 @@ async function test(b,width){
   const response=p.waitForResponse(r=>r.url().endsWith('/api/news-stats'));
   await p.goto(base,{waitUntil:'domcontentloaded'});
   if(live)data=await (await response).json();
+  await p.waitForSelector('#readerRoot [data-news-views]:not([hidden])',{state:'attached'});
+  if(live&&(data.visits<100||Date.parse(data.day)-Date.parse(data.start)<604800000)){
+    assert(await p.isVisible('#school-impact'));
+    assert.equal(await p.locator('#readership:visible,[data-news-views]:visible').count(),0);
+    assert.deepEqual(posts,[]);
+    assert.deepEqual(errors,[]);
+    console.log('PASS',width,'collection active, front page totals withheld');
+    await p.close();
+    return;
+  }
   await p.waitForSelector('#readership');
+  if(!live){
+    const show=detail=>p.evaluate(detail=>document.dispatchEvent(new CustomEvent('news:stats',{detail})),detail);
+    for(const override of [{start:'2026-12-18'},{visits:99}]){
+      await show({...data,...override});
+      assert.equal(await p.locator('#readership:visible,[data-news-views]:visible').count(),0);
+    }
+    await show(data);
+    assert(await p.isVisible('#readership'));
+    assert(await p.isVisible('.reader-cover [data-news-views]'));
+  }
   await p.evaluate(()=>document.fonts.ready);
   const metrics=await p.locator('.reach-metrics strong').allTextContents();
   assert.deepEqual(metrics.map(t=>Number(t.replaceAll(',',''))),[data.daily.at(-1).visitors,data.visits,Object.values(data.views).reduce((a,b)=>a+b,0)]);
