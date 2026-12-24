@@ -35,6 +35,8 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_news_update.py' -v
       - name: Collect public headlines
         run: python scripts/update_news.py
+      - name: Flag figure differences for editorial review
+        run: node scripts/check-figures.cjs >> "$GITHUB_STEP_SUMMARY"
       - name: Preserve and publish feed
         id: commit
         shell: bash

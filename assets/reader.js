@@ -96,7 +96,42 @@
   if(a.preview){root.insertAdjacentHTML('afterbegin','<div class="official-news-notice"><b>이 브라우저의 초안 미리보기</b><br>공식 발행·배지 발급 전의 원고입니다. <button class="reader-outline" type="button" id="readerPromoteDraft">공식 기사 작성으로 가져가기</button></div>');$('#readerShare').disabled=true;$('#readerShare').textContent='발행 후 공유';$('#readerPromoteDraft').addEventListener('click',function(){try{sessionStorage.setItem('school-news.compose-transfer.v1',JSON.stringify({createdAt:Date.now(),payload:{title:a.title,body:a.body,byline:'',summary:a.dek||'',section:a.section,sources:a.source_url||''}}));location.href='https://www.school1004.net/news/write.html?from=ai';}catch(e){notify('원고를 복사해 기사 쓰기에서 입력해 주세요');}});}
  }
  function externalDetail(a){
-  root.innerHTML='<article class="reader-article reader-external-article"><a class="reader-back" href="'+location.pathname+location.search+'">전체 기사</a><header class="reader-article-head">'+meta(a)+'<h1>'+esc(a.title)+'</h1><div class="reader-row-foot"><span>'+esc(a.source_name)+'</span>'+saveButton(a)+'</div></header><section class="reader-external-story"><a class="reader-primary" href="'+esc(a.source_url)+'" target="_blank" rel="noopener noreferrer">원문 기사 읽기</a></section><section class="reader-related"><h2>함께 읽을 기사</h2>'+all().filter(function(x){return x.id!==a.id&&x.section===a.section;}).slice(0,3).map(function(r){return '<a href="'+url(r)+'"><h3>'+esc(r.title)+'</h3></a>';}).join('')+'</section></article>';
+  const brief=window.BnewsBrief.read(a);
+  const photo=window.BnewsBrief.image(a.title);
+  const figure=photo?`<figure class="brief-visual"><div><img src="${photo.src}" data-frame="${photo.position}" alt="" width="1536" height="1024"></div><figcaption>${esc(photo.caption)} · AI 생성 자료 이미지</figcaption></figure>`:'';
+  const scope=brief.scope?'<div class="brief-scope"><strong>숫자의 기준</strong>'+esc(brief.scope)+'</div>':'';
+  const facts=brief.summary
+   ? '<p>'+esc(brief.summary)+'</p>'
+   : '<dl>'+brief.details.map(([label,value])=>'<div><dt>'+esc(label)+'</dt><dd>'+esc(value)+'</dd></div>').join('')+'</dl>';
+  const research=brief.href?'<a href="'+esc(brief.href)+'" target="_blank" rel="noopener noreferrer">참고 자료 · '+esc(brief.label)+'</a>':'';
+  const total=brief.totalSource?'<a href="'+esc(brief.totalSource)+'" target="_blank" rel="noopener noreferrer">참고 자료 · '+esc(brief.sourceLabel)+'</a>':'';
+  const original='<a class="reader-original" href="'+esc(a.source_url)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(a.source_name)+' 원문 기사 읽기 (새 창)">원문 기사 읽기</a>';
+  const words=new Set(a.title.match(/[가-힣A-Za-z]{3,}/g)||[]);
+  const others=state.external.filter(x=>x.title.length<=82&&x.id!==a.id&&window.BnewsBriefs?.get(x.id)!==brief)
+   .map(x=>({item:x,score:(x.title.match(/[가-힣A-Za-z]{3,}/g)||[]).reduce((n,w)=>n+(words.has(w)?w.length:0),0)}))
+   .filter(x=>x.score>=4).sort((x,y)=>y.score-x.score).map(x=>x.item);
+  const related=[...new Set([...others,...app.data.articles.filter(x=>x.section===a.section)])].slice(0,3);
+  root.innerHTML=`<article class="reader-article reader-external-article">
+   <a class="reader-back" href="${esc(location.pathname+location.search)}">전체 기사</a>
+   <header class="reader-article-head">${meta(a)}<h1>${esc(a.title)}</h1>
+    <div class="reader-row-foot"><span>원보도 · ${esc(a.source_name)}</span>${saveButton(a)}</div>
+   </header>
+   <div class="reader-article-grid">
+    <div class="reader-external-story">
+     <div class="reader-body" style="font-size:${prefs.font}px">
+      <section><h2>핵심 내용<small>${brief.href?'관련 자료 종합':brief.summary?'보도 제목 재구성':'공개 제목 기준'}</small></h2>${facts}${scope}</section>
+      ${figure}
+      <section><h2>교육적 의미<small>아름다운학교신문 해설</small></h2>
+       ${brief.topic?'<strong>'+esc(brief.topic)+'</strong>':''}<p>${esc(brief.meaning)}</p>
+      </section>
+     </div>
+     <footer><div><b>${esc(a.source_name)}</b>${research}${total}</div>${original}</footer>
+    </div>
+    <aside class="reader-sidebar"><section class="reader-related"><h2>함께 읽을 기사</h2>
+     ${related.map(r=>'<a href="'+esc(url(r))+'"><small>'+esc(r.source_name||r.author)+'</small><h3>'+esc(r.title)+'</h3></a>').join('')}
+    </section></aside>
+   </div>
+  </article>`;
  }
  function setFont(delta){prefs.font=Math.max(16,Math.min(24,prefs.font+delta));store();var body=$('.reader-body');if(body)body.style.fontSize=prefs.font+'px';if($('#readerFontDown'))$('#readerFontDown').disabled=prefs.font===16;if($('#readerFontUp'))$('#readerFontUp').disabled=prefs.font===24;progress();}
  function bind(){root.querySelectorAll('[data-reader-save]').forEach(function(b){b.addEventListener('click',function(){var id=b.dataset.readerSave,on=prefs.saved.includes(id);prefs.saved=on?prefs.saved.filter(function(x){return x!==id;}):prefs.saved.concat(id);store();var y=scrollY;render();scrollTo(0,y);var next=root.querySelector('[data-reader-save="'+id+'"]');if(next)next.focus({preventScroll:true});notify(on?'저장을 취소했습니다':'이 기기에 기사를 저장했습니다');});});}
