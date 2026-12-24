@@ -17,13 +17,13 @@ async function test(b,width){
     if(u.pathname==='/api/news-stats'&&req.method()==='POST'){
       posts.push(req.postDataJSON().article);
       if(live)return r.abort();
-      if(posts.at(-1)===slug)data.views[slug]++;
+      if(data.views&&posts.at(-1)===slug)data.views[slug]++;
     }
     if(live){
       if(req.method()==='GET'||(u.pathname.endsWith('/rpc/bs_news_request')&&['public_list','context'].includes(req.postDataJSON().p_action)))return r.continue();
       return r.abort();
     }
-    if(u.pathname==='/api/news-stats')return r.fulfill({json:data});
+    if(u.pathname==='/api/news-stats')return r.fulfill({json:width===320?{day:data.day,start:data.start,withheld:true}:data});
     if(u.pathname==='/assets/js/news-stats.js'){
       // Enable the client only in this fully intercepted offline fixture.
       return r.fulfill({contentType:'application/javascript',body:fs.readFileSync(process.env.STATS_JS,'utf8').replace('!navigator.webdriver','true')});
@@ -34,7 +34,26 @@ async function test(b,width){
   });
   const response=p.waitForResponse(r=>r.url().endsWith('/api/news-stats'));
   await p.goto(base,{waitUntil:'domcontentloaded'});
-  if(live)data=await (await response).json();
+  data=await (await response).json();
+  if(data.withheld){
+    await p.waitForSelector('#metric-schools');
+    if(!live){
+      await p.waitForTimeout(350);
+      assert.deepEqual(posts,[null]);
+    }
+    assert.equal(await p.locator('#readership:visible,[data-news-views]:visible').count(),0);
+    assert.deepEqual(errors,[]);
+    if(!live){
+      await p.evaluate(slug=>location.hash=slug,slug);
+      await p.waitForSelector('.reader-body');
+      await p.waitForTimeout(3400);
+      assert.deepEqual(posts,[null,slug]);
+      assert.equal(await p.locator('[data-news-views]:visible').count(),0);
+    }else assert.deepEqual(posts,[]);
+    console.log('PASS',width,'withheld');
+    await p.close();
+    return;
+  }
   await p.waitForSelector('#readerRoot [data-news-views]:not([hidden])',{state:'attached'});
   if(live&&(data.visits<100||Date.parse(data.day)-Date.parse(data.start)<604800000)){
     assert(await p.isVisible('#school-impact'));
