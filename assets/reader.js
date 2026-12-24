@@ -12,7 +12,7 @@
  function notify(text){var n=$('#readerNotice');n.textContent=text;n.hidden=false;clearTimeout(notify.timer);notify.timer=setTimeout(function(){n.hidden=true;},4500);}
  function all(){return state.official.concat(state.external,app.data.articles).slice().sort(function(a,b){return String(b.published_at||'').localeCompare(String(a.published_at||''));});}
  function url(a){return a.official?'https://www.school1004.net/news/article.html?id='+encodeURIComponent(a.id):'#'+encodeURIComponent(a.slug||'article-'+a.id);}
- function shared(a){return a.official?url(a):'https://www.school1004.net/news/'+url(a);}
+ function shared(a){return a.source_type==='bnews'&&!a.preview?'https://www.school1004.net/news/story/'+encodeURIComponent(a.slug)+'.html':a.official?url(a):'https://www.school1004.net/news/'+url(a);}
  function photo(a,priority){return a.photo?'<img src="'+esc(a.photo)+'" alt="'+esc(a.photo_alt||a.title)+'" loading="'+(priority?'eager':'lazy')+'"'+(priority?' fetchpriority="high"':'')+' decoding="async">':'';}
  function date(s){return String(s||'').slice(0,10).replace(/-/g,'.');}
  function meta(a){return '<div class="reader-meta"><span>'+esc(labels[a.section]||a.section)+'</span><time datetime="'+esc(a.published_at)+'">'+esc(date(a.published_at))+'</time>'+(a.auto_source?'<span class="reader-external-label">외부 기사</span>':a.preview?'':'<span hidden data-news-views="'+esc(a.official?a.id:a.slug)+'"></span>')+'</div>';}
