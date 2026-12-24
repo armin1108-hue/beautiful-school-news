@@ -1,0 +1,73 @@
+const assert=require('node:assert/strict');
+const path=require('node:path');
+const fs=require('node:fs');
+const {chromium}=require('playwright');
+const profiles=require('../data/bnews-data').articles;
+const base='https://www.school1004.net/news/';
+const live=process.env.IMPACT_LIVE==='1';
+async function test(b,width){
+  const p=await b.newPage({viewport:{width,height:900},isMobile:width<500,serviceWorkers:'block'});
+  const errors=[],posts=[];
+  p.on('pageerror',e=>errors.push(e.message));
+  p.setDefaultTimeout(15000);
+  const slug=profiles[0].slug;
+  let data={start:'2026-12-22',day:'2026-12-24',daily:[31,50,25].map((visitors,i)=>({day:'2026-12-'+(22+i),visitors})),visits:106,views:{[slug]:8,[profiles[1].slug]:3}};
+  await p.route('**/*',r=>{
+    const req=r.request(),u=new URL(req.url());
+    if(u.pathname==='/api/news-stats'&&req.method()==='POST'){
+      posts.push(req.postDataJSON().article);
+      if(live)return r.abort();
+      if(posts.at(-1)===slug)data.views[slug]++;
+    }
+    if(live){
+      if(req.method()==='GET'||(u.pathname.endsWith('/rpc/bs_news_request')&&['public_list','context'].includes(req.postDataJSON().p_action)))return r.continue();
+      return r.abort();
+    }
+    if(u.pathname==='/api/news-stats')return r.fulfill({json:data});
+    if(u.pathname==='/assets/js/news-stats.js'){
+      // Enable the client only in this fully intercepted offline fixture.
+      return r.fulfill({contentType:'application/javascript',body:fs.readFileSync(process.env.STATS_JS,'utf8').replace('!navigator.webdriver','true')});
+    }
+    if(!req.url().startsWith(base))return r.abort();
+    const file=path.resolve(__dirname,'..',u.pathname.slice(6)||'index.html');
+    return fs.existsSync(file)?r.fulfill({path:file}):r.abort();
+  });
+  const response=p.waitForResponse(r=>r.url().endsWith('/api/news-stats'));
+  await p.goto(base,{waitUntil:'domcontentloaded'});
+  if(live)data=await (await response).json();
+  await p.waitForSelector('#readership');
+  await p.evaluate(()=>document.fonts.ready);
+  const metrics=await p.locator('.reach-metrics strong').allTextContents();
+  assert.deepEqual(metrics.map(t=>Number(t.replaceAll(',',''))),[data.daily.at(-1).visitors,data.visits,Object.values(data.views).reduce((a,b)=>a+b,0)]);
+  assert.equal(await p.isVisible('.reach-trend'),data.daily.length>1);
+  if(!live)assert.equal(await p.locator('#reach-list a').count(),2);
+  await p.locator('#readership').evaluate(el=>window.scrollTo(0,el.getBoundingClientRect().top+scrollY-80));
+  await p.waitForTimeout(550);
+  await p.screenshot({path:'/tmp/'+(live?'live':'fixture')+'-reach-'+width+'.jpg'});
+  await p.click('.reach-top button');
+  assert.equal(await p.locator('#reach-list a').count(),profiles.length+await p.evaluate(()=>BnewsReader.state.official.length));
+  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  if(!live&&width===390){
+    const link=p.locator('#reach-list a').first();
+    await link.click();
+    await p.waitForSelector('.reader-body');
+    await p.waitForTimeout(1000);
+    assert.deepEqual(posts,[null]);
+    await p.waitForSelector('.reader-meta [data-news-views]:text("조회 9회")');
+    await p.goBack();
+    await p.waitForSelector('#readership');
+    assert.equal(await link.locator('b').innerText(),'9회');
+    await link.click();
+    await p.waitForTimeout(3300);
+    assert.deepEqual(posts,[null,slug]);
+  }
+  if(live)assert.deepEqual(posts,[]);
+  assert.deepEqual(errors,[]);
+  console.log('PASS',width,metrics);
+  await p.close();
+}
+(async()=>{
+  const b=await chromium.launch({executablePath:process.env.CHROME_PATH||undefined});
+  try{for(const w of live?[390,1440]:[320,1440,390])await test(b,w)}
+  finally{await b.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});

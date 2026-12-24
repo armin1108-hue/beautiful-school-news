@@ -12,7 +12,7 @@
 .reader-feature :is(h2,h3,p,span){letter-spacing:0}
 .reader-cover .cover-line{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:14px}
 .reader-cover .reader-meta{margin:0}
-#jump-atlas{border:0;background:none;padding:5px 0;font:600 13px var(--sans);color:#23594d;cursor:pointer}
+#jump-atlas{border:0;background:none;padding:5px 0;font:600 13px var(--sans);color:var(--accent);cursor:pointer}
 #jump-atlas::after{content:'';display:inline-block;width:7px;height:7px;margin:0 4px 3px 10px;border-right:1.5px solid;border-bottom:1.5px solid;transform:rotate(45deg)}
 .reader-cover h2 span{display:block}
 .reader-cover h2{font-size:38px;line-height:1.4;text-wrap:balance}
@@ -27,16 +27,16 @@
 #readerRoot>.reader-award-record::before{content:"아름다운학교운동본부";font-size:13px;color:var(--ink-2)}
 
 /* Data spread */
-#school-impact{--forest:#153f38;--brass:#e7c88a;letter-spacing:0;word-break:keep-all;margin-bottom:48px;scroll-margin-top:68px}
+#school-impact{--press:#52222e;--brass:#e7c88a;letter-spacing:0;word-break:keep-all;margin-bottom:48px;scroll-margin-top:68px}
 #school-impact :is(button,select){cursor:pointer;font-family:var(--sans);letter-spacing:0}
 #school-impact :is(h2,h3,p,ol){margin:0;letter-spacing:0}
 #school-impact [hidden]{display:none!important}
 #school-impact:focus,#impact-stories:focus{outline:none}
-.impact-band{display:grid;grid-template-columns:1fr 4fr;background:var(--forest);color:#fff;padding:28px 36px;align-items:center}
+.impact-band{display:grid;grid-template-columns:1fr 4fr;background:var(--press);color:#fff;padding:28px 36px;align-items:center}
 .impact-band>div:first-child>span{font:500 12px var(--sans);color:var(--brass)}
 .impact-band h2{font:600 23px/1.4 var(--serif);padding-top:6px}
 .impact-metrics{display:grid;grid-auto-columns:1fr;grid-auto-flow:column}
-.impact-metrics button{position:relative;color:#e4eee9;background:none;border:0;border-left:1px solid #ffffff38;padding:8px 0 8px 19%;font-size:14px;text-align:left}
+.impact-metrics button{position:relative;color:#fff8ef;background:none;border:0;border-left:1px solid #ffffff38;padding:8px 0 8px 19%;font-size:14px;text-align:left}
 .impact-metrics span{display:block;margin-bottom:8px;font-size:14px}
 .impact-metrics strong{color:white;font:normal 50px/1 Georgia,serif;font-variant-numeric:tabular-nums}
 .impact-metrics button:is(:hover,[aria-pressed=true]) strong{color:var(--brass)}
@@ -44,7 +44,7 @@
 .impact-metrics button:focus-visible{outline:2px solid white}
 .impact-spread{display:grid;grid-template-columns:45% 1fr;border-bottom:1px solid var(--rule)}
 .atlas,#impact-stories{padding:30px 36px;scroll-margin-top:74px;min-width:0}
-.atlas{background:#edf1eb}
+.atlas{background:#f1ebe5}
 @media(min-width:768px) and (min-height:760px){
  .atlas{position:sticky;top:54px;align-self:start}
 }
@@ -55,26 +55,26 @@
 }
 .atlas-head,.impact-title{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:40px}
 .impact-spread h3{font:650 22px/1.45 var(--serif)}
-#atlas-reset,#atlas-select{font-size:13px;color:var(--forest);background:transparent;padding:6px;border:0;border-bottom:1px solid #78968c;min-height:38px;border-radius:0}
+#atlas-reset,#atlas-select{font-size:13px;color:var(--press);background:transparent;padding:6px;border:0;border-bottom:1px solid #a68a82;min-height:38px;border-radius:0}
 .atlas-plot{position:relative;width:88%;max-width:394px;margin:6px auto 0;aspect-ratio:420/536}
 .atlas-plot svg{width:100%;height:100%;display:block;overflow:visible}
-.density-0{--tint:#cfd8cd}
-.density-1{--tint:#9bcbba}
-.density-2{--tint:#529681}
-.density-3{--tint:#236451}
-.atlas-plot path{stroke:#f7f9f4;stroke-width:1.4;fill:var(--tint);cursor:pointer;transition:fill .15s}
-.atlas-plot path:is(:hover,.selected){fill:var(--accent)}
-.atlas-plot :is(line,circle){stroke:#344f47;fill:#344f47;pointer-events:none}
-.atlas-plot button{position:absolute;transform:translate(-50%,-50%);padding:5px 7px;white-space:nowrap;line-height:1.3;border:1px solid #3e645622;background:#fffefa;color:#182e28;border-radius:4px;font-size:13px;min-height:26px;box-shadow:0 2px 4px #173b3212;font-weight:600}
-.atlas-plot b{color:#1a6451;margin-left:2px}
+.density-0{--tint:#d8d0c7}
+.density-1{--tint:#deb2ab}
+.density-2{--tint:#b96970}
+.density-3{--tint:#803548}
+.atlas-plot path{stroke:#fffaf5;stroke-width:1.4;fill:var(--tint);cursor:pointer;transition:fill .15s}
+.atlas-plot path:is(:hover,.selected){fill:#321a23}
+.atlas-plot :is(line,circle){stroke:#634641;fill:#634641;pointer-events:none}
+.atlas-plot button{position:absolute;transform:translate(-50%,-50%);padding:5px 7px;white-space:nowrap;line-height:1.3;border:1px solid #52352122;background:#fffefa;color:#352421;border-radius:4px;font-size:13px;min-height:26px;box-shadow:0 2px 4px #40251c12;font-weight:600}
+.atlas-plot b{color:#873546;margin-left:2px}
 .atlas-plot button:is(:hover,[aria-pressed=true]){background:var(--accent);color:white;z-index:1}
 .atlas-plot button:is(:hover,[aria-pressed=true]) b{color:white}
-.atlas-key{display:flex;gap:15px;justify-content:center;font:500 12px var(--sans);color:#3f504a}
+.atlas-key{display:flex;gap:15px;justify-content:center;font:500 12px var(--sans);color:#5e4b46}
 .atlas-key i,.impact-split span::before{content:"";display:inline-block;width:9px;height:9px;background:var(--tint);margin-right:5px}
 #impact-stories{padding-right:0}
 .impact-split{margin-top:20px}
 .impact-split div,.impact-split p{display:flex;gap:3px}
-.impact-split :is(i,span):nth-child(1){--tint:#226653}
+.impact-split :is(i,span):nth-child(1){--tint:#403a35}
 .impact-split :is(i,span):nth-child(2){--tint:#bc9555}
 .impact-split :is(i,span):nth-child(3){--tint:#86394a}
 .impact-split i{height:7px;background:var(--tint)}
@@ -87,7 +87,7 @@
 #impact-stories a:hover{color:var(--accent)}
 #impact-stories a span{display:block;color:var(--accent);font:600 13px/1.6 var(--sans);margin-bottom:4px}
 #impact-stories a strong{font:600 18px/1.5 var(--serif)}
-#impact-more{background:none;color:var(--forest);font-size:14px;font-weight:600;width:100%;padding:15px 0;border:none}
+#impact-more{background:none;color:var(--press);font-size:14px;font-weight:600;width:100%;padding:15px 0;border:none}
 .impact-source{color:var(--ink-2);font:400 13px/1.8 var(--sans)}
 .impact-source summary{cursor:pointer;padding:12px 0;width:fit-content}
 .impact-source p{padding-bottom:6px}

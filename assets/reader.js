@@ -15,7 +15,7 @@
  function shared(a){return a.official?url(a):'https://www.school1004.net/news/'+url(a);}
  function photo(a,priority){return a.photo?'<img src="'+esc(a.photo)+'" alt="'+esc(a.photo_alt||a.title)+'" loading="'+(priority?'eager':'lazy')+'"'+(priority?' fetchpriority="high"':'')+' decoding="async">':'';}
  function date(s){return String(s||'').slice(0,10).replace(/-/g,'.');}
- function meta(a){return '<div class="reader-meta"><span>'+esc(labels[a.section]||a.section)+'</span><time datetime="'+esc(a.published_at)+'">'+esc(date(a.published_at))+'</time>'+(a.auto_source?'<span class="reader-external-label">외부 기사</span>':'')+'</div>';}
+ function meta(a){return '<div class="reader-meta"><span>'+esc(labels[a.section]||a.section)+'</span><time datetime="'+esc(a.published_at)+'">'+esc(date(a.published_at))+'</time>'+(a.auto_source?'<span class="reader-external-label">외부 기사</span>':a.preview?'':'<span hidden data-news-views="'+esc(a.official?a.id:a.slug)+'"></span>')+'</div>';}
  function saveButton(a){if(a.preview)return '';var on=prefs.saved.includes(String(a.id));return '<button class="reader-save" type="button" data-reader-save="'+esc(a.id)+'" aria-pressed="'+on+'" aria-label="'+esc(a.title)+(on?' 저장 취소':' 저장')+'">'+icon('bookmark')+'<span>'+(on?'저장됨':'저장')+'</span></button>';}
  function byline(a){return esc(a.author||a.byline||a.source_name||'아름다운학교신문');}
  function topicSections(){return '<section class="reader-topics" aria-label="분야별 주요 기사">'+['ESG·지속가능','AI·에듀테크'].map(function(section){var stories=all().filter(function(a){return a.section===section;}).slice(0,4);return '<section><button type="button" data-reader-topic="'+esc(section)+'">'+esc(labels[section])+'</button>'+stories.map(function(a,i){return '<a href="'+url(a)+'" class="'+(i===0?'reader-topic-lead':'')+'"><h3>'+esc(a.title)+'</h3><time>'+esc(date(a.published_at))+'</time></a>';}).join('')+'</section>';}).join('')+'</section>';}
@@ -49,7 +49,7 @@
       ${heads.map((a,i)=>{
         const pick=picks.find(([slug])=>slug===a.slug);
         return `<article><span class="reader-headline-no">${String(i+1).padStart(2,'0')}</span>
-          <div class="reader-meta"><span>${esc(pick?pick[1]:a.byline||a.section)}</span><time>${esc(date(a.published_at))}</time></div>
+          <div class="reader-meta"><span>${esc(pick?pick[1]:a.byline||a.section)}</span><time>${esc(date(a.published_at))}</time><span hidden data-news-views="${esc(a.official?a.id:a.slug)}"></span></div>
           <h3><a href="${url(a)}">${esc(pick?pick[2]:a.title)}</a></h3><p>${esc(pick?pick[3]:a.dek)}</p></article>`;
       }).join('')}
     </aside></section>`;
@@ -74,7 +74,7 @@
   var title=state.saved?'저장한 기사':state.query?'검색 결과':state.section==='전체'?'교육계 주요 뉴스':labels[state.section];
   var spotlight=app.data.articles.find(function(a){return a.photo&&a.id!==lead?.id&&!heads.some(function(h){return h.id===a.id;})&&a.section==='지역·현장학교';});
   root.innerHTML=(lead?feature(lead,heads):'')+
-    (!special?'<section id="school-impact" tabindex="-1" aria-labelledby="impact-heading"></section>'+tvSpotlight():'')+
+    (!special?'<section id="readership" hidden aria-label="신문 독자 통계"></section><section id="school-impact" tabindex="-1" aria-labelledby="impact-heading"></section>'+tvSpotlight():'')+
     '<div class="reader-main-grid"><section><header class="reader-list-head"><h2>'+esc(title)+'</h2><span>'+rest.length+'건</span></header>'+(state.query?'<p class="reader-results"><b>'+esc(state.query)+'</b>에 관한 기사를 찾았습니다</p>':'')+(state.saved?'<p class="reader-results">저장한 기사는 이 기기에만 보관됩니다</p>':'')+'<div id="readerRows">'+(rest.length?rest.slice(0,state.limit).map(row).join(''):'<div class="reader-empty"><h3>'+(state.saved?'저장한 기사가 없습니다':'조건에 맞는 기사가 없습니다')+'</h3><p>'+(state.saved?'기사의 저장 버튼을 눌러 다시 읽을 기사를 모아 보세요':'검색어나 분야를 바꾸어 다시 찾아보세요')+'</p><button type="button" class="reader-outline" id="readerReset">전체 기사 보기</button></div>')+'</div>'+(rest.length>state.limit?'<button class="reader-more" type="button" id="readerMore">기사 더 보기 <span>'+Math.min(state.limit,rest.length)+' / '+rest.length+'</span></button>':'')+'</section><aside class="reader-sidebar">'+(spotlight&&!special?'<section class="reader-spotlight"><p class="reader-eyebrow">학교의 변화를 만나다</p><a href="'+url(spotlight)+'">'+photo(spotlight)+'<h3>'+esc(spotlight.title)+'</h3></a></section>':'')+participant()+'<section class="reader-about"><h2>학교 밖에서 학교를 돕는<br>교육 시민운동</h2><p>학교의 교육과정·문화·공동체·환경을 살피고, 현장의 좋은 변화를 기록해 나눕니다</p><a href="https://www.school1004.net/activity-records.html">운동본부 활동과 기록</a></section></aside></div>';
   if(!special){
     const host=$('#school-impact');
@@ -105,10 +105,12 @@
   document.querySelectorAll('.reader-services [data-reader-tool]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.readerTool==='portal'));});$('#charterPortal').hidden=true;$('#portalIndex').hidden=true;$('#articleDetail').hidden=true;root.hidden=false;nav();
   var hash;try{hash=decodeURIComponent(location.hash.slice(1));}catch(e){hash='';}
   if(hash!=='tv'&&state.section==='아름다운학교TV')state.section='전체';
-  if(hash==='tv'||state.section==='아름다운학교TV'){state.section='아름다운학교TV';nav();root.hidden=true;$('#portalIndex').hidden=false;app.renderTV();return;}
+  if(hash==='tv'||state.section==='아름다운학교TV'){state.section='아름다운학교TV';nav();root.hidden=true;$('#portalIndex').hidden=false;window.BnewsStats?.track(null);app.renderTV();return;}
   var a=all().find(function(x){return x.slug===hash||'article-'+x.id===hash||String(x.id)===hash;});
   if(!a&&hash.startsWith('draft-')){var draft=(app.persist.published||[]).find(function(x){return 'draft-'+x.id===hash;});if(draft)a=Object.assign({},draft,{preview:true});}
   document.title='아름다운학교신문 | 학교의 좋은 변화를 잇다';if(a)detail(a);else landing(filtered());bind();progress();
+  if($('#readership'))window.BnewsTraffic?.mount($('#readership'),app.data.articles.concat(state.official),esc,url);
+  window.BnewsStats?.track(a?.preview?undefined:a&&!a.auto_source?a.slug:null);
  }
  function progress(){var body=$('.reader-body'),bar=$('#readerProgress');if(!body||app.state.mod!=='portal'){bar.style.transform='scaleX(0)';bar.setAttribute('aria-valuenow','0');return;}var rect=body.getBoundingClientRect(),v=Math.max(0,Math.min(1,(innerHeight-rect.top)/Math.max(1,rect.height)));bar.style.transform='scaleX('+v+')';bar.setAttribute('aria-valuenow',String(Math.round(v*100)));}
  $('#readerSearchToggle').innerHTML=icon('search')+'<span>검색</span>';$('#readerSavedIcon').innerHTML=icon('bookmark');
