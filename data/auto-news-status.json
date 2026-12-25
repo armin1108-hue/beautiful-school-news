@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-25T10:51:16.646059Z",
+  "checked_at": "2026-12-25T18:52:05.007600Z",
   "interval_hours": 3,
-  "accepted_total": 2539,
-  "new_items": 68,
+  "accepted_total": 2565,
+  "new_items": 26,
   "sources_ok": 33,
   "sources_total": 33,
   "sources": [
@@ -22,19 +22,19 @@
       "key": "beautiful_school",
       "name": "아름다운학교운동본부",
       "ok": true,
-      "accepted": 72
+      "accepted": 69
     },
     {
       "key": "cne_edu",
       "name": "충청남도교육청",
       "ok": true,
-      "accepted": 23
+      "accepted": 22
     },
     {
       "key": "esg_award",
       "name": "대한민국 ESG경영대상",
       "ok": true,
-      "accepted": 86
+      "accepted": 84
     },
     {
       "key": "forest",
@@ -46,13 +46,13 @@
       "key": "gbe_edu",
       "name": "경상북도교육청",
       "ok": true,
-      "accepted": 48
+      "accepted": 49
     },
     {
       "key": "gne_edu",
       "name": "경상남도교육청",
       "ok": true,
-      "accepted": 60
+      "accepted": 56
     },
     {
       "key": "goe_edu",
@@ -76,7 +76,7 @@
       "key": "jje_edu",
       "name": "제주특별자치도교육청",
       "ok": true,
-      "accepted": 89
+      "accepted": 88
     },
     {
       "key": "kedi",
@@ -94,7 +94,7 @@
       "key": "keris",
       "name": "한국교육학술정보원(KERIS)",
       "ok": true,
-      "accepted": 26
+      "accepted": 29
     },
     {
       "key": "kma",
@@ -112,7 +112,7 @@
       "key": "korea_policy",
       "name": "대한민국 정책브리핑",
       "ok": true,
-      "accepted": 60
+      "accepted": 50
     },
     {
       "key": "mcee",
@@ -136,25 +136,25 @@
       "key": "necd",
       "name": "국가교육위원회",
       "ok": true,
-      "accepted": 68
+      "accepted": 65
     },
     {
       "key": "nipa",
       "name": "정보통신산업진흥원(NIPA)",
       "ok": true,
-      "accepted": 26
+      "accepted": 27
     },
     {
       "key": "oecd_edu",
       "name": "OECD Education",
       "ok": true,
-      "accepted": 32
+      "accepted": 31
     },
     {
       "key": "pen_edu",
       "name": "부산광역시교육청",
       "ok": true,
-      "accepted": 46
+      "accepted": 43
     },
     {
       "key": "sedunet",
@@ -166,7 +166,7 @@
       "key": "sen_edu",
       "name": "서울특별시교육청",
       "ok": true,
-      "accepted": 58
+      "accepted": 61
     },
     {
       "key": "un_news_climate",
@@ -190,13 +190,13 @@
       "key": "unesco",
       "name": "UNESCO 유네스코",
       "ok": true,
-      "accepted": 14
+      "accepted": 15
     },
     {
       "key": "unesco_kr",
       "name": "유네스코한국위원회",
       "ok": true,
-      "accepted": 2
+      "accepted": 3
     },
     {
       "key": "unicef",
