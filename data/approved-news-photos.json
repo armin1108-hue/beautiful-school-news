@@ -1,4 +1,37 @@
 {
   "version": 1,
-  "approvals": []
+  "approvals": [
+    {
+      "article_id": "external-392d82fbc98bef280961",
+      "article_title": "USGS flood response",
+      "article_source_url": "https://www.usgs.gov/mission-areas/water-resources/news/usgs-flood-response",
+      "event_key": "usgs-san-juan-river-rdg-202610",
+      "status": "approved",
+      "image": {
+        "src": "assets/approved-news/usgs-san-juan-river-2026-10.jpg",
+        "sha256": "40cb1aba2f40f30e91270ee0774a0707952dce51d7f12fdd648ac49f6d05e863",
+        "kind": "actual_event",
+        "alt": "산후안강 수위계와 홍수 전·중의 수위 비교 사진",
+        "caption": "미국 산후안강 수위계 설치 지점의 2026년 10월 21일·26일 비교 촬영. 미국지질조사국(USGS) 공개 사진.",
+        "credit": "KRaimer / USGS (Public Domain)",
+        "reference_for": "event:usgs-san-juan-river-rdg-202610",
+        "reuse": "none",
+        "rights": {
+          "basis": "license",
+          "status": "verified",
+          "proof_ref": "editorial-approval:USGS-FLOOD-20261226-R1",
+          "checked_on": "2026-12-26",
+          "public_use": true,
+          "license_url": "https://www.usgs.gov/media/images/san-juan-river-rapid-deployment-gage-and-after-flooding-october-2026"
+        },
+        "private_data": "none",
+        "visual_review": {
+          "status": "verified",
+          "reviewed_on": "2026-12-26",
+          "event_match": true
+        },
+        "photo_source_url": "https://www.usgs.gov/media/images/san-juan-river-rapid-deployment-gage-and-after-flooding-october-2026"
+      }
+    }
+  ]
 }
