@@ -1,6 +1,10 @@
 import copy
 import datetime as dt
 import unittest
+import json
+import tempfile
+from unittest.mock import patch
+import update_news
 from pathlib import Path
 from news_admission import admit, ledger, POLICY, LIMIT, kst_day
 from update_news import safe_url, title_key
@@ -90,6 +94,19 @@ class KSTPhotoAdmission(unittest.TestCase):
         with self.assertRaises(ValueError):ledger(p)
         r["approvals"].append(r["approvals"][0])
         with self.assertRaises(ValueError):run({"items":[]},a,r,time())
+    def test_collector_run_integration_no_approved_photo(self):
+        old={"items":[{"id":"legacy1","title":"기존 기사","photo":"assets/reference-category/old.svg","other":{"preserve":True}}]}
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder);(root/"data").mkdir()
+            for name,obj in [("news-sources.json",{"sources":[{"key":"fixture","name":"가상"}]}),
+                             ("approved-news-photos.json",{"version":1,"approvals":[]}),("auto-news.json",old)]:
+                (root/"data"/name).write_text(json.dumps(obj,ensure_ascii=False),encoding="utf-8")
+            (root/"data/bnews-data.js").write_text('const DATA = {"articles":[]};',encoding="utf-8")
+            with patch.object(update_news,"fetch_source",return_value=[item(1),item(2)]):
+                update_news.run(root)
+            result=json.loads((root/"data/auto-news.json").read_text(encoding="utf-8"))
+            status=json.loads((root/"data/auto-news-status.json").read_text(encoding="utf-8"))
+            self.assertEqual(result["items"],old["items"]);self.assertEqual(status["new_items"],0);self.assertEqual(result["daily_admissions"],{})
     def test_aware_time_required(self):
         with self.assertRaises(ValueError):kst_day(dt.datetime(2026,12,27))
 if __name__=="__main__":unittest.main(verbosity=2)
