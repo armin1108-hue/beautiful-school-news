@@ -14,6 +14,8 @@ on:
       - 'scripts/apply_category_fallbacks.py'
       - 'scripts/news_admission.py'
       - 'data/approved-news-photos.json'
+      - 'data/approved-official-candidates.json'
+      - 'requirements-news-image.txt'
       - 'assets/approved-news/**'
       - 'assets/reference-category/**'
 
@@ -37,6 +39,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Install pinned approved raster decoder (fail closed)
+        run: python -m pip install --index-url https://pypi.org/simple --only-binary=:all: --no-deps --require-hashes -r requirements-news-image.txt
+      - name: Test reviewed official candidate input and actual local asset
+        run: PYTHONPATH=scripts python -m unittest discover -s tests -p 'test_official_candidates.py' -v
       - name: Test feed validation and deduplication
         run: python -m unittest discover -s tests -p 'test_news_update.py' -v
       - name: Test KST daily cap and real-photo admission
