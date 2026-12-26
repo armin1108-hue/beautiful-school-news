@@ -175,8 +175,10 @@ def approved_official_candidates(root, now):
         published = dt.date.fromisoformat(row["published_on"])
         checked = dt.date.fromisoformat(row["verified_on"])
         today = now.astimezone(dt.timezone(dt.timedelta(hours=9))).date()
-        if published>today or checked>today or checked<published or (today-checked).days>30:
+        if published>today or checked>today or checked<published:
             raise ValueError("Official source date or review date outside bounds")
+        if (today-checked).days>30:
+            continue  # stale candidate HOLD; do not block existing 33 feeds
         if row["section"] not in {"아름다운학교대상","ESG·지속가능","AI·에듀테크","지역·현장학교","정책·교육청"}:
             raise ValueError("Invalid official category")
         if not re.fullmatch(r"editorial-approval:[A-Za-z0-9_-]{4,80}",row["evidence_ref"]):
