@@ -10,6 +10,9 @@ on:
       - '.github/workflows/update-news.yml'
       - 'scripts/update_news.py'
       - 'data/news-sources.json'
+      - 'scripts/validate_news_images.py'
+      - 'scripts/apply_category_fallbacks.py'
+      - 'assets/reference-category/**'
 
 permissions:
   contents: write
@@ -33,8 +36,16 @@ jobs:
           python-version: '3.12'
       - name: Test feed validation and deduplication
         run: python -m unittest discover -s tests -p 'test_news_update.py' -v
+      - name: Test mandatory image validation
+        run: PYTHONPATH=scripts python -m unittest discover -s tests -p 'test_news_images.py' -v
+      - name: Test card image rendering contract
+        run: |
+          node tests/test_news_card_image.cjs
+          node tests/test_tv_image_contract.cjs
       - name: Collect public headlines
         run: python scripts/update_news.py
+      - name: Verify mandatory image gate
+        run: python scripts/validate_news_images.py --records data/auto-news.json --asset-root .
       - name: Flag figure differences for editorial review
         run: node scripts/check-figures.cjs >> "$GITHUB_STEP_SUMMARY"
       - name: Preserve and publish feed

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+<title>연결된 노드와 화면으로 표현한 교육 기술 개념 도식</title><rect width="1200" height="675" rx="28" fill="#28334d"/>
+<circle cx="1030" cy="125" r="226" fill="#89d7ec" opacity=".15"/>
+<circle cx="155" cy="610" r="190" fill="#89d7ec" opacity=".10"/>
+<g fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"><rect x="385" y="190" width="430" height="280" rx="33"/><path d="M600 470 V514 M480 514 H720 M470 320 H730 M600 230 V415"/><circle cx="470" cy="320" r="28" fill="#89d7ec"/><circle cx="600" cy="265" r="28" fill="#89d7ec"/><circle cx="730" cy="320" r="28" fill="#89d7ec"/><circle cx="600" cy="390" r="28" fill="#89d7ec"/></g>
+<path d="M120 548 H1080" stroke="#ffffff" stroke-width="3" opacity=".35"/>
+<circle cx="120" cy="548" r="11" fill="#89d7ec"/><circle cx="1080" cy="548" r="11" fill="#89d7ec"/>
+</svg>

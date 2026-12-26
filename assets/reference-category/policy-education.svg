@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+<title>공공 문서와 확인 표시를 나타내는 교육정책 개념 도식</title><rect width="1200" height="675" rx="28" fill="#3a3452"/>
+<circle cx="1030" cy="125" r="226" fill="#d5c2ff" opacity=".15"/>
+<circle cx="155" cy="610" r="190" fill="#d5c2ff" opacity=".10"/>
+<g fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"><rect x="395" y="155" width="410" height="365" rx="28"/><path d="M475 245 H710 M475 322 H705 M475 400 H610"/><circle cx="802" cy="422" r="90" fill="#3a3452"/><path d="M760 421 L790 451 L844 390" stroke="#d5c2ff"/></g>
+<path d="M120 548 H1080" stroke="#ffffff" stroke-width="3" opacity=".35"/>
+<circle cx="120" cy="548" r="11" fill="#d5c2ff"/><circle cx="1080" cy="548" r="11" fill="#d5c2ff"/>
+</svg>

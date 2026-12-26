@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+<title>영상 재생 화면과 신호선을 나타내는 방송 개념 도식</title><rect width="1200" height="675" rx="28" fill="#382f3d"/>
+<circle cx="1030" cy="125" r="226" fill="#f1b98f" opacity=".15"/>
+<circle cx="155" cy="610" r="190" fill="#f1b98f" opacity=".10"/>
+<g fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"><rect x="355" y="170" width="490" height="330" rx="38"/><path d="M555 265 L700 335 L555 405 Z" fill="#f1b98f" stroke="none"/><path d="M470 540 H730"/></g>
+<path d="M120 548 H1080" stroke="#ffffff" stroke-width="3" opacity=".35"/>
+<circle cx="120" cy="548" r="11" fill="#f1b98f"/><circle cx="1080" cy="548" r="11" fill="#f1b98f"/>
+</svg>
