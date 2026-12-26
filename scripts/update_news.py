@@ -146,6 +146,48 @@ def fetch_source(source, now):
     return parse(payload, source, now)
 
 
+# A reviewed official-article candidate is another input, not an admission path.
+# No direct network fetch occurs. The existing 33 scheduled sources remain intact.
+OFFICIAL_CANDIDATE_HOSTS = {"www.usgs.gov": ("official-reviewed-usgs", "U.S. Geological Survey")}
+def approved_official_candidates(root, now):
+    path = root / "data/approved-official-candidates.json"
+    if not path.exists():
+        return []
+    document = json.loads(path.read_text(encoding="utf-8"))
+    if document.get("version") != 1 or not isinstance(document.get("candidates"), list):
+        raise ValueError("Invalid official candidate manifest")
+    output = []
+    for row in document["candidates"]:
+        if row.get("status") != "approved":
+            continue
+        if set(row) != {"status","source_url","title","source_name","published_on","section","verified_on","evidence_ref"}:
+            raise ValueError("Unexpected official candidate fields")
+        url = safe_url(row["source_url"])
+        if not url or url != row["source_url"]:
+            raise ValueError("Official source URL must be exact canonical HTTPS")
+        host = urllib.parse.urlsplit(url).hostname
+        publisher = OFFICIAL_CANDIDATE_HOSTS.get(host)
+        if not publisher or publisher[1] != row["source_name"]:
+            raise ValueError("Unapproved official publisher")
+        title = row["title"]
+        if not isinstance(title,str) or text(title)!=title or not title or len(title)>260:
+            raise ValueError("Invalid official title")
+        published = dt.date.fromisoformat(row["published_on"])
+        checked = dt.date.fromisoformat(row["verified_on"])
+        today = now.astimezone(dt.timezone(dt.timedelta(hours=9))).date()
+        if published>today or checked>today or checked<published or (today-checked).days>30:
+            raise ValueError("Official source date or review date outside bounds")
+        if row["section"] not in {"아름다운학교대상","ESG·지속가능","AI·에듀테크","지역·현장학교","정책·교육청"}:
+            raise ValueError("Invalid official category")
+        if not re.fullmatch(r"editorial-approval:[A-Za-z0-9_-]{4,80}",row["evidence_ref"]):
+            raise ValueError("Evidence must be a non-sensitive review ID")
+        ident = "external-"+hashlib.sha256(url.encode()).hexdigest()[:20]
+        output.append({"id":ident,"slug":ident,"title":title,"source_name":publisher[1],
+                       "source_url":url,"source_key":publisher[0],"section":row["section"],
+                       "published_at":published.isoformat(),"published_date_precision":"day",
+                       "auto_source":True})
+    return output
+
 def seed_keys(root):
     source = (root / "data/bnews-data.js").read_text(encoding="utf-8")
     seed, _ = json.JSONDecoder().raw_decode(source.split("const DATA =", 1)[1].lstrip())
@@ -198,12 +240,13 @@ def run(root=ROOT):
     # Historical records remain unchanged; display-only fallback is not eligibility.
     from news_admission import admit
     registry = json.loads((root / "data/approved-news-photos.json").read_text(encoding="utf-8"))
-    payload, gate = admit(previous, incoming, registry, root, now, safe_url, title_key, titles, urls)
+    official = approved_official_candidates(root, now)
+    payload, gate = admit(previous, incoming+official, registry, root, now, safe_url, title_key, titles, urls)
     checked = now.isoformat().replace("+00:00", "Z")
     payload.update(version=1, updated_at=checked)
     write_json(output, payload)
     report = {"checked_at": checked, "interval_hours": 3, "accepted_total": len(payload["items"]),
-              "sources_ok": succeeded, "sources_total": len(status),
+              "sources_ok": succeeded, "sources_total": len(status), "approved_official_candidates":len(official),
               "sources": sorted(status, key=lambda x: x["key"]), **gate}
     write_json(root / "data/auto-news-status.json", report)
     print(json.dumps({k:v for k,v in report.items() if k!="sources"}, ensure_ascii=False))
