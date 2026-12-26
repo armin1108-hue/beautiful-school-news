@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T08:25:02.769086Z",
+  "updated_at": "2026-12-26T08:29:53.841824Z",
   "items": [
     {
       "id": "external-51f3f99cfe630ca1a044",
@@ -99372,5 +99372,6 @@
       "photo_alt": "학교의 변화와 성장을 나타내는 책과 별 도식",
       "photo_caption": "분야 공통 참고 이미지 · 실제 사건 사진 아님"
     }
-  ]
+  ],
+  "daily_admissions": {}
 }
