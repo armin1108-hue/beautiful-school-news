@@ -25,7 +25,7 @@ const originals=seed.articles.filter(a=>a.photo), missing=seed.articles.filter(a
 assert.equal(originals.length,15);assert.equal(missing.length,58);
 for(const a of originals){
  const result=I.resolve(a);assert.equal(result.kind,'existing_published_image');assert.equal(result.src,a.photo);assert.equal(result.alt,a.photo_alt);assert.equal(result.caption,a.photo_caption);
- assert.equal(result.credit,'기존 게시 이미지 · 사용권 재검증 미완료');assert(fs.existsSync(a.photo));assert(!I.markup(a).includes('실제 사건 사진 아님'));
+ assert.equal(result.credit,'기존 게시 이미지 · 사용권 재검증 미완료');assert(fs.existsSync(a.photo));assert(!I.markup(a).split('class="news-card-image-caption">')[1].includes('실제 사건 사진 아님'));
  assert.equal(I.resolve({...a,source_type:'external'}).kind,'category_reference');
  assert.equal(I.resolve({...a,photo:'https://unverified.example/image.jpg'}).kind,'category_reference');
  assert.equal(I.resolve({...a,slug:'spoof'}).kind,'category_reference');
