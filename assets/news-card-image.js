@@ -5,9 +5,20 @@ const defaults=Object.freeze({"아름다운학교대상": {"src": "assets/refere
 const aliases={'아름다운학교':'아름다운학교대상','AI·교육혁신':'AI·에듀테크','학교·지역':'지역·현장학교','교육정책':'정책·교육청'};
 const text=x=>typeof x==='string'&&x.trim().length>0;
 const safe=x=>text(x)&&/^assets\/[A-Za-z0-9_/.-]+\.(svg|png|jpe?g|webp)$/.test(x)&&!x.split('/').some(p=>p==='..'||p==='.');
+// Preserve previously published, first-party local seed images without fetching,
+// copying, or asserting newly verified event/usage rights. Match only the exact
+// baseline slug/path and existing seed alt/caption, not an arbitrary article URL.
+const legacyAllowlist=Object.freeze({"award-2026-ceremony":"assets/photos/lead.jpg","korea-univ-esg-minister-award":"assets/photos/korea-univ.jpg","south-power-esg":"assets/photos/south-power.jpg","cheongju-corp-esg":"assets/photos/cheongju-corp.jpg","kib-green-finance-esg":"assets/photos/kib.jpg","hoseo-univ-esg":"assets/photos/hoseo.jpg","doan-elem-award":"assets/photos/doan-elem.jpg","gaeseong-mid-award":"assets/photos/gaeseong-mid.jpg","cheongwon-girls-award":"assets/photos/cheongwon-girls.jpg","yangdo-mid-award":"assets/photos/yangdo-mid.jpg","giseong-elem-uljin":"assets/photos/giseong-elem.jpg","sinwol-mid-eco":"assets/photos/sinwol-mid.jpg","seoil-girls-ai":"assets/photos/seoil-girls.jpg","hongnam-elem-ai":"assets/photos/hongnam-elem.jpg","heunghae-mid-space-ai":"assets/photos/heunghae-mid.jpg"});
+const legacySeed=new Map((window.BNEWS_SEED?.articles||[]).filter(a=>a.source_type==='bnews'&&legacyAllowlist[a.slug]===a.photo&&text(a.photo_alt)&&text(a.photo_caption)).map(a=>[a.slug,Object.freeze({src:a.photo,alt:a.photo_alt,caption:a.photo_caption})]));
+function legacyImage(a){
+ const old=legacySeed.get(a.slug);
+ if(a.source_type!=='bnews'||!old||a.photo!==old.src||a.photo_alt!==old.alt||a.photo_caption!==old.caption)return null;
+ return {...old,kind:'existing_published_image',credit:'기존 게시 이미지 · 사용권 재검증 미완료'};
+}
 function fallback(a){return defaults[aliases[a.section]||a.section]||defaults['정책·교육청'];}
 function resolve(a){
- const f=fallback(a), i=a.image, r=i?.rights, v=i?.visual_review;
+ const f=fallback(a), old=legacyImage(a), i=a.image, r=i?.rights, v=i?.visual_review;
+ if(old)return old;
  if(a.source_type!=='external'||!i||i.kind==='category_reference')return f;
  if(!safe(i.src)||!text(i.alt)||!text(i.caption)||!text(i.credit)||!text(i.sha256)||!r||r.status!=='verified'||r.public_use!==true||!text(r.proof_ref)||!v||v.status!=='verified'||!['none','authorized_reviewed'].includes(i.private_data))return f;
  const labels={licensed_reference:'참고 이미지 · 실제 사건 사진 아님',original_reference:'참고 이미지 · 실제 사건 사진 아님',ai_reference:'AI 생성 참고 이미지 · 실제 사건 사진 아님'};
