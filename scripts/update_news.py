@@ -195,6 +195,16 @@ def run(root=ROOT):
         raise RuntimeError("All sources unavailable; preserved last successful feed")
     titles, urls = seed_keys(root)
     items = merge(previous.get("items", []), incoming, titles, urls)
+    # Validate all archived and incoming records before replacing the accepted feed.
+    from apply_category_fallbacks import enrich
+    from validate_news_images import validate
+    manifest = json.loads((root / "assets/reference-category/manifest.json").read_text(encoding="utf-8"))
+    candidate, assigned = enrich({"items": items}, manifest)
+    enriched = candidate["items"]
+    issues = validate(enriched, root, as_of=now.date(), category_manifest=manifest)
+    if issues:
+        raise RuntimeError(f"Image gate HOLD: {len(issues)} issues; preserved last successful feed")
+    items = enriched
     checked = now.isoformat().replace("+00:00", "Z")
     write_json(output, {"version": 1, "updated_at": checked, "items": items})
     write_json(root / "data/auto-news-status.json", {"checked_at": checked, "interval_hours": 3,

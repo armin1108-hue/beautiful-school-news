@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+<title>학교와 마을의 연결을 나타내는 건물 및 점선 도식</title><rect width="1200" height="675" rx="28" fill="#31453e"/>
+<circle cx="1030" cy="125" r="226" fill="#e1bc79" opacity=".15"/>
+<circle cx="155" cy="610" r="190" fill="#e1bc79" opacity=".10"/>
+<g fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"><path d="M320 420 V275 L455 175 L590 275 V420 Z M610 420 V320 H870 V420 Z M405 420 V345 H505 V420 M660 355 H700 M780 355 H820 M560 310 H640" /><path d="M330 475 H870" stroke-dasharray="2 36"/></g>
+<path d="M120 548 H1080" stroke="#ffffff" stroke-width="3" opacity=".35"/>
+<circle cx="120" cy="548" r="11" fill="#e1bc79"/><circle cx="1080" cy="548" r="11" fill="#e1bc79"/>
+</svg>

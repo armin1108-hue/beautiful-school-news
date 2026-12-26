@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+<title>학교의 변화와 성장을 나타내는 책과 별 도식</title><rect width="1200" height="675" rx="28" fill="#153a49"/>
+<circle cx="1030" cy="125" r="226" fill="#f0cf76" opacity=".15"/>
+<circle cx="155" cy="610" r="190" fill="#f0cf76" opacity=".10"/>
+<g fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"><path d="M335 220 Q465 165 600 240 Q735 165 865 220 V450 Q735 395 600 470 Q465 395 335 450 Z M600 240 V470"/><path d="M600 100 L621 146 L672 152 L635 185 L645 234 L600 210 L555 234 L565 185 L528 152 L579 146 Z" fill="#f0cf76" stroke="none"/></g>
+<path d="M120 548 H1080" stroke="#ffffff" stroke-width="3" opacity=".35"/>
+<circle cx="120" cy="548" r="11" fill="#f0cf76"/><circle cx="1080" cy="548" r="11" fill="#f0cf76"/>
+</svg>

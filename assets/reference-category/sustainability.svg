@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+<title>잎과 순환을 나타내는 지속가능성 개념 도식</title><rect width="1200" height="675" rx="28" fill="#173b35"/>
+<circle cx="1030" cy="125" r="226" fill="#9bd6b0" opacity=".15"/>
+<circle cx="155" cy="610" r="190" fill="#9bd6b0" opacity=".10"/>
+<g fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"><path d="M600 444 C430 435 400 210 705 155 C722 380 655 423 600 444 Z M600 444 C550 390 505 300 705 155"/><path d="M365 342 A240 240 0 0 1 455 172 M448 135 L455 172 L491 184 M835 340 A240 240 0 0 1 745 514 M738 551 L745 514 L709 503"/></g>
+<path d="M120 548 H1080" stroke="#ffffff" stroke-width="3" opacity=".35"/>
+<circle cx="120" cy="548" r="11" fill="#9bd6b0"/><circle cx="1080" cy="548" r="11" fill="#9bd6b0"/>
+</svg>
