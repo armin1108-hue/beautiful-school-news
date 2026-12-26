@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-26T08:42:01.722029Z",
+  "checked_at": "2026-12-26T10:22:17.449888Z",
   "interval_hours": 3,
   "accepted_total": 2615,
-  "sources_ok": 30,
+  "sources_ok": 33,
   "sources_total": 33,
   "approved_official_candidates": 1,
   "sources": [
@@ -45,8 +45,8 @@
     {
       "key": "gbe_edu",
       "name": "경상북도교육청",
-      "ok": false,
-      "error": "HTTPError"
+      "ok": true,
+      "accepted": 49
     },
     {
       "key": "gne_edu",
@@ -76,7 +76,7 @@
       "key": "jje_edu",
       "name": "제주특별자치도교육청",
       "ok": true,
-      "accepted": 87
+      "accepted": 86
     },
     {
       "key": "kedi",
@@ -93,8 +93,8 @@
     {
       "key": "keris",
       "name": "한국교육학술정보원(KERIS)",
-      "ok": false,
-      "error": "HTTPError"
+      "ok": true,
+      "accepted": 26
     },
     {
       "key": "kma",
@@ -112,31 +112,31 @@
       "key": "korea_policy",
       "name": "대한민국 정책브리핑",
       "ok": true,
-      "accepted": 42
+      "accepted": 43
     },
     {
       "key": "mcee",
       "name": "기후에너지환경부(환경부)",
       "ok": true,
-      "accepted": 66
+      "accepted": 65
     },
     {
       "key": "moe",
       "name": "교육부",
-      "ok": false,
-      "error": "HTTPError"
+      "ok": true,
+      "accepted": 100
     },
     {
       "key": "msit",
       "name": "과학기술정보통신부",
       "ok": true,
-      "accepted": 39
+      "accepted": 38
     },
     {
       "key": "necd",
       "name": "국가교육위원회",
       "ok": true,
-      "accepted": 70
+      "accepted": 69
     },
     {
       "key": "nipa",
@@ -148,13 +148,13 @@
       "key": "oecd_edu",
       "name": "OECD Education",
       "ok": true,
-      "accepted": 28
+      "accepted": 30
     },
     {
       "key": "pen_edu",
       "name": "부산광역시교육청",
       "ok": true,
-      "accepted": 39
+      "accepted": 38
     },
     {
       "key": "sedunet",
@@ -166,7 +166,7 @@
       "key": "sen_edu",
       "name": "서울특별시교육청",
       "ok": true,
-      "accepted": 59
+      "accepted": 58
     },
     {
       "key": "un_news_climate",
@@ -190,13 +190,13 @@
       "key": "unesco",
       "name": "UNESCO 유네스코",
       "ok": true,
-      "accepted": 15
+      "accepted": 14
     },
     {
       "key": "unesco_kr",
       "name": "유네스코한국위원회",
       "ok": true,
-      "accepted": 2
+      "accepted": 3
     },
     {
       "key": "unicef",
