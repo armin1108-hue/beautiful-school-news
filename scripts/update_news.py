@@ -194,24 +194,20 @@ def run(root=ROOT):
     if not succeeded:
         raise RuntimeError("All sources unavailable; preserved last successful feed")
     titles, urls = seed_keys(root)
-    items = merge(previous.get("items", []), incoming, titles, urls)
-    # Validate all archived and incoming records before replacing the accepted feed.
-    from apply_category_fallbacks import enrich
-    from validate_news_images import validate
-    manifest = json.loads((root / "assets/reference-category/manifest.json").read_text(encoding="utf-8"))
-    candidate, assigned = enrich({"items": items}, manifest)
-    enriched = candidate["items"]
-    issues = validate(enriched, root, as_of=now.date(), category_manifest=manifest)
-    if issues:
-        raise RuntimeError(f"Image gate HOLD: {len(issues)} issues; preserved last successful feed")
-    items = enriched
+    # Only new, photo-proven candidates count against the KST admission cap.
+    # Historical records remain unchanged; display-only fallback is not eligibility.
+    from news_admission import admit
+    registry = json.loads((root / "data/approved-news-photos.json").read_text(encoding="utf-8"))
+    payload, gate = admit(previous, incoming, registry, root, now, safe_url, title_key, titles, urls)
     checked = now.isoformat().replace("+00:00", "Z")
-    write_json(output, {"version": 1, "updated_at": checked, "items": items})
-    write_json(root / "data/auto-news-status.json", {"checked_at": checked, "interval_hours": 3,
-               "accepted_total": len(items), "new_items": max(0, len(items) - len(previous.get("items", []))),
-               "sources_ok": succeeded, "sources_total": len(status), "sources": sorted(status, key=lambda x: x["key"])})
-    print(json.dumps({"sources_ok": succeeded, "sources_total": len(status), "accepted_total": len(items),
-                      "new_items": max(0, len(items) - len(previous.get("items", [])))}, ensure_ascii=False))
+    payload.update(version=1, updated_at=checked)
+    write_json(output, payload)
+    report = {"checked_at": checked, "interval_hours": 3, "accepted_total": len(payload["items"]),
+              "sources_ok": succeeded, "sources_total": len(status),
+              "sources": sorted(status, key=lambda x: x["key"]), **gate}
+    write_json(root / "data/auto-news-status.json", report)
+    print(json.dumps({k:v for k,v in report.items() if k!="sources"}, ensure_ascii=False))
+
 
 
 if __name__ == "__main__":

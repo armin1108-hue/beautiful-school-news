@@ -12,6 +12,9 @@ on:
       - 'data/news-sources.json'
       - 'scripts/validate_news_images.py'
       - 'scripts/apply_category_fallbacks.py'
+      - 'scripts/news_admission.py'
+      - 'data/approved-news-photos.json'
+      - 'assets/approved-news/**'
       - 'assets/reference-category/**'
 
 permissions:
@@ -36,6 +39,8 @@ jobs:
           python-version: '3.12'
       - name: Test feed validation and deduplication
         run: python -m unittest discover -s tests -p 'test_news_update.py' -v
+      - name: Test KST daily cap and real-photo admission
+        run: PYTHONPATH=scripts python -m unittest discover -s tests -p 'test_news_admission.py' -v
       - name: Test mandatory image validation
         run: PYTHONPATH=scripts python -m unittest discover -s tests -p 'test_news_images.py' -v
       - name: Test card image rendering contract
@@ -44,8 +49,8 @@ jobs:
           node tests/test_tv_image_contract.cjs
       - name: Collect public headlines
         run: python scripts/update_news.py
-      - name: Verify mandatory image gate
-        run: python scripts/validate_news_images.py --records data/auto-news.json --asset-root .
+      - name: Verify KST admission ledger (new photo candidates validated before archive append)
+        run: python scripts/news_admission.py --verify data/auto-news.json
       - name: Flag figure differences for editorial review
         run: node scripts/check-figures.cjs >> "$GITHUB_STEP_SUMMARY"
       - name: Preserve and publish feed
@@ -78,5 +83,5 @@ jobs:
         if: always()
         run: |
           if test -f data/auto-news-status.json; then
-            python -c "import json; d=json.load(open('data/auto-news-status.json')); print('Sources: %s/%s; archived headlines: %s; new: %s' % (d['sources_ok'],d['sources_total'],d['accepted_total'],d['new_items']))" >> "$GITHUB_STEP_SUMMARY"
+            python -c "import json; d=json.load(open('data/auto-news-status.json')); print('Sources: %s/%s; archived headlines: %s; added: %s; KST day: %s; admitted today: %s/%s; transition HOLD: %s' % (d['sources_ok'],d['sources_total'],d['accepted_total'],d['new_items'],d.get('admission_kst_date','legacy'),d.get('admitted_today','legacy'),d.get('daily_limit',20),d.get('transition_hold','legacy')))" >> "$GITHUB_STEP_SUMMARY"
           fi

@@ -11,7 +11,7 @@
  }
  function health(stamp,count){
   var host=document.getElementById('view-ingest');if(!host)return;var note=document.getElementById('autoNewsHealth');if(!note){note=document.createElement('p');note.id='autoNewsHealth';note.className='tip';host.insertBefore(note,host.firstChild);}
-  note.textContent='외부 소식 '+count.toLocaleString('ko-KR')+'건 · 3시간마다 확인 · 최근 확인 '+new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(stamp));
+  note.textContent='외부 소식 '+count.toLocaleString('ko-KR')+'건 · 3시간마다 확인 · 신규 하루 최대 20건(한국시간), 실제 사진 검증 필수 · 최근 확인 '+new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(stamp));
  }
  async function desk(){
   try{
