@@ -1,9 +1,10 @@
 {
-  "checked_at": "2026-12-26T08:29:53.841824Z",
+  "checked_at": "2026-12-26T08:42:01.722029Z",
   "interval_hours": 3,
   "accepted_total": 2615,
-  "sources_ok": 32,
+  "sources_ok": 30,
   "sources_total": 33,
+  "approved_official_candidates": 1,
   "sources": [
     {
       "key": "1edtech",
@@ -44,8 +45,8 @@
     {
       "key": "gbe_edu",
       "name": "경상북도교육청",
-      "ok": true,
-      "accepted": 49
+      "ok": false,
+      "error": "HTTPError"
     },
     {
       "key": "gne_edu",
@@ -92,8 +93,8 @@
     {
       "key": "keris",
       "name": "한국교육학술정보원(KERIS)",
-      "ok": true,
-      "accepted": 26
+      "ok": false,
+      "error": "HTTPError"
     },
     {
       "key": "kma",
@@ -122,20 +123,20 @@
     {
       "key": "moe",
       "name": "교육부",
-      "ok": true,
-      "accepted": 100
+      "ok": false,
+      "error": "HTTPError"
     },
     {
       "key": "msit",
       "name": "과학기술정보통신부",
       "ok": true,
-      "accepted": 38
+      "accepted": 39
     },
     {
       "key": "necd",
       "name": "국가교육위원회",
       "ok": true,
-      "accepted": 69
+      "accepted": 70
     },
     {
       "key": "nipa",
@@ -147,7 +148,7 @@
       "key": "oecd_edu",
       "name": "OECD Education",
       "ok": true,
-      "accepted": 29
+      "accepted": 28
     },
     {
       "key": "pen_edu",
@@ -165,7 +166,7 @@
       "key": "sen_edu",
       "name": "서울특별시교육청",
       "ok": true,
-      "accepted": 58
+      "accepted": 59
     },
     {
       "key": "un_news_climate",
@@ -176,14 +177,14 @@
     {
       "key": "un_news_edu",
       "name": "UN News 교육·문화",
-      "ok": false,
-      "error": "HTTPError"
+      "ok": true,
+      "accepted": 0
     },
     {
       "key": "unep",
       "name": "UNEP 유엔환경계획",
       "ok": true,
-      "accepted": 4
+      "accepted": 5
     },
     {
       "key": "unesco",
