@@ -18,6 +18,13 @@ on:
       - 'requirements-news-image.txt'
       - 'assets/approved-news/**'
       - 'assets/reference-category/**'
+      - 'assets/news-card-image.js'
+      - 'assets/reader.js'
+      - 'assets/reader.css'
+      - 'assets/auto-news.js'
+      - 'tests/test_news_card_image.cjs'
+      - 'tests/test_tv_image_contract.cjs'
+      - 'index.html'
 
 permissions:
   contents: write
@@ -82,7 +89,7 @@ jobs:
           done
           exit 1
       - name: Request Pages refresh
-        if: steps.commit.outputs.changed == 'true'
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'push'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
