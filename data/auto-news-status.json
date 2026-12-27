@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T22:07:37.881365Z",
+  "checked_at": "2026-12-27T00:09:28.293405Z",
   "interval_hours": 3,
   "accepted_total": 2616,
   "sources_ok": 33,
@@ -16,19 +16,19 @@
       "key": "beautiful_award",
       "name": "아름다운학교대상",
       "ok": true,
-      "accepted": 48
+      "accepted": 47
     },
     {
       "key": "beautiful_school",
       "name": "아름다운학교운동본부",
       "ok": true,
-      "accepted": 71
+      "accepted": 72
     },
     {
       "key": "cne_edu",
       "name": "충청남도교육청",
       "ok": true,
-      "accepted": 21
+      "accepted": 19
     },
     {
       "key": "esg_award",
@@ -52,7 +52,7 @@
       "key": "gne_edu",
       "name": "경상남도교육청",
       "ok": true,
-      "accepted": 46
+      "accepted": 48
     },
     {
       "key": "goe_edu",
@@ -76,13 +76,13 @@
       "key": "jje_edu",
       "name": "제주특별자치도교육청",
       "ok": true,
-      "accepted": 79
+      "accepted": 84
     },
     {
       "key": "kedi",
       "name": "한국교육개발원(KEDI)",
       "ok": true,
-      "accepted": 22
+      "accepted": 23
     },
     {
       "key": "keri",
@@ -106,19 +106,19 @@
       "key": "knps",
       "name": "국립공원공단",
       "ok": true,
-      "accepted": 8
+      "accepted": 9
     },
     {
       "key": "korea_policy",
       "name": "대한민국 정책브리핑",
       "ok": true,
-      "accepted": 38
+      "accepted": 37
     },
     {
       "key": "mcee",
       "name": "기후에너지환경부(환경부)",
       "ok": true,
-      "accepted": 65
+      "accepted": 66
     },
     {
       "key": "moe",
@@ -130,7 +130,7 @@
       "key": "msit",
       "name": "과학기술정보통신부",
       "ok": true,
-      "accepted": 39
+      "accepted": 40
     },
     {
       "key": "necd",
@@ -166,7 +166,7 @@
       "key": "sen_edu",
       "name": "서울특별시교육청",
       "ok": true,
-      "accepted": 49
+      "accepted": 50
     },
     {
       "key": "un_news_climate",
@@ -190,7 +190,7 @@
       "key": "unesco",
       "name": "UNESCO 유네스코",
       "ok": true,
-      "accepted": 12
+      "accepted": 11
     },
     {
       "key": "unesco_kr",
@@ -210,6 +210,6 @@
   "admitted_today": 1,
   "transition_hold": false,
   "new_items": 0,
-  "skipped_no_verified_photo": 54,
-  "skipped_duplicate": 1289
+  "skipped_no_verified_photo": 68,
+  "skipped_duplicate": 1283
 }
