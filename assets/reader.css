@@ -33,3 +33,6 @@ body{background:var(--paper);font-family:var(--sans);font-size:16px;line-height:
 .news-card-visual.image-gate-error{outline:2px solid #a22}
 
 .reader-tv-image{aspect-ratio:auto!important;overflow:visible!important}.reader-tv-image .reader-tv-play{top:40%}
+
+/* Missing photographs are never represented by repeated illustrative cards. */
+.news-card-visual[hidden],.news-card-visual img[hidden]{display:none!important}.reader-tv-image{aspect-ratio:16/9!important;background:linear-gradient(135deg,#15382c,#234d41);overflow:hidden!important}.reader-tv-image .reader-tv-play{inset:50% auto auto 50%;transform:translate(-50%,-50%);background:rgba(255,255,255,.16)}
