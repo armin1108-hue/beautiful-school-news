@@ -27,14 +27,21 @@ function resolve(a){
  return i;
 }
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Public cards require a genuine, local event photograph (or the exact existing first-party seed image).
+const failed=new Set();
+function hasPhoto(a){const i=resolve(a);return !!i&&['actual_event','existing_published_image'].includes(i.kind)&&/\.(?:png|jpe?g|webp)$/i.test(i.src)&&!failed.has(i.src);}
+function publicPath(src){return typeof location!=='undefined'&&/^(?:www\.)?school1004\.net$/i.test(location.hostname)?'/news/'+src:'./'+src;}
 function markup(a,priority){
- const i=resolve(a), f=fallback(a);return '<span class="news-card-visual" data-news-fallback="'+esc(f.src)+'" data-news-fallback-alt="'+esc(f.alt)+'" data-news-fallback-caption="'+esc(f.caption+' · '+f.credit)+'"><img src="./'+esc(i.src)+'" alt="'+esc(i.alt)+'" loading="'+(priority?'eager':'lazy')+'" width="1200" height="675" decoding="async"><span class="news-card-image-caption">'+esc(i.caption+' · '+i.credit)+'</span></span>';
+ if(!hasPhoto(a))return '';
+ const i=resolve(a);return '<span class="news-card-visual" data-news-source="'+esc(i.src)+'"><img src="'+esc(publicPath(i.src))+'" alt="'+esc(i.alt)+'" loading="'+(priority?'eager':'lazy')+'" width="1200" height="675" decoding="async"><span class="news-card-image-caption">'+esc(i.caption+' · '+i.credit)+'</span></span>';
 }
 document.addEventListener('error',function(e){
- const img=e.target, host=img?.closest?.('.news-card-visual');
+ const img=e.target,host=img?.closest?.('.news-card-visual');
  if(!host||img.tagName!=='IMG')return;
- if(img.dataset.fallbackTried==='yes'){host.classList.add('image-gate-error');host.querySelector('.news-card-image-caption').textContent='이미지 오류 · 편집 확인 필요';return;}
- img.dataset.fallbackTried='yes';img.alt=host.dataset.newsFallbackAlt;host.querySelector('.news-card-image-caption').textContent=host.dataset.newsFallbackCaption;img.src='./'+host.dataset.newsFallback;
+ const src=host.dataset.newsSource;if(!src||failed.has(src))return;
+ failed.add(src);host.hidden=true;img.hidden=true;
+ // No replacement picture, no duplicate fallback, no deletion of source articles.
+ if(window.BnewsReader?.render)window.BnewsReader.render();
 },true);
-window.BnewsCardImage={resolve,fallback,markup};
+window.BnewsCardImage={resolve,fallback,hasPhoto,publicPath,markup};
 })();
