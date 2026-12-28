@@ -205,3 +205,14 @@
 
 .reader-utility-right a{white-space:nowrap}
 .reader-row-copy>p:empty,.reader-headlines p:empty{display:none}
+
+/* Compact desktop companion stories so their photos do not hold the lead open. */
+@media(min-width:1100px){
+ .reader-feature .reader-headlines article{display:grid;grid-template-columns:minmax(0,1fr) 106px;column-gap:16px;row-gap:8px;padding:17px 0 19px}
+ .reader-feature .reader-headlines .reader-meta{grid-column:1/-1;grid-row:1;margin:0;padding-right:25px}
+ .reader-feature .reader-headlines h3{grid-column:1;grid-row:2;margin:0;font-size:18px;line-height:1.55}
+ .reader-feature .reader-headlines .news-card-visual{display:contents}
+ .reader-feature .reader-headlines .news-card-visual img{grid-column:2;grid-row:2;width:106px;max-width:106px;height:auto;max-height:88px;object-fit:contain;align-self:start;margin:0}
+ .reader-feature .reader-headlines .news-card-image-caption{grid-column:1/-1;grid-row:4;display:block;font-size:10px;line-height:1.55;margin:0}
+ .reader-feature .reader-headlines article>p{grid-column:1/-1;grid-row:3;margin:0;font-size:12px;line-height:1.75}
+}
