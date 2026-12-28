@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-28T11:56:59.088464Z",
+  "checked_at": "2026-12-28T22:46:23.744805Z",
   "interval_hours": 3,
   "accepted_total": 2616,
-  "sources_ok": 33,
+  "sources_ok": 31,
   "sources_total": 33,
   "approved_official_candidates": 1,
   "sources": [
@@ -16,13 +16,13 @@
       "key": "beautiful_award",
       "name": "아름다운학교대상",
       "ok": true,
-      "accepted": 49
+      "accepted": 50
     },
     {
       "key": "beautiful_school",
       "name": "아름다운학교운동본부",
       "ok": true,
-      "accepted": 78
+      "accepted": 80
     },
     {
       "key": "cne_edu",
@@ -75,8 +75,8 @@
     {
       "key": "jje_edu",
       "name": "제주특별자치도교육청",
-      "ok": true,
-      "accepted": 72
+      "ok": false,
+      "error": "HTTPError"
     },
     {
       "key": "kedi",
@@ -94,13 +94,13 @@
       "key": "keris",
       "name": "한국교육학술정보원(KERIS)",
       "ok": true,
-      "accepted": 26
+      "accepted": 25
     },
     {
       "key": "kma",
       "name": "기상청",
       "ok": true,
-      "accepted": 7
+      "accepted": 8
     },
     {
       "key": "knps",
@@ -112,49 +112,49 @@
       "key": "korea_policy",
       "name": "대한민국 정책브리핑",
       "ok": true,
-      "accepted": 26
+      "accepted": 31
     },
     {
       "key": "mcee",
       "name": "기후에너지환경부(환경부)",
       "ok": true,
-      "accepted": 57
+      "accepted": 54
     },
     {
       "key": "moe",
       "name": "교육부",
-      "ok": true,
-      "accepted": 100
+      "ok": false,
+      "error": "HTTPError"
     },
     {
       "key": "msit",
       "name": "과학기술정보통신부",
       "ok": true,
-      "accepted": 31
+      "accepted": 30
     },
     {
       "key": "necd",
       "name": "국가교육위원회",
       "ok": true,
-      "accepted": 89
+      "accepted": 88
     },
     {
       "key": "nipa",
       "name": "정보통신산업진흥원(NIPA)",
       "ok": true,
-      "accepted": 27
+      "accepted": 24
     },
     {
       "key": "oecd_edu",
       "name": "OECD Education",
       "ok": true,
-      "accepted": 34
+      "accepted": 32
     },
     {
       "key": "pen_edu",
       "name": "부산광역시교육청",
       "ok": true,
-      "accepted": 30
+      "accepted": 26
     },
     {
       "key": "sedunet",
@@ -166,7 +166,7 @@
       "key": "sen_edu",
       "name": "서울특별시교육청",
       "ok": true,
-      "accepted": 51
+      "accepted": 54
     },
     {
       "key": "un_news_climate",
@@ -184,7 +184,7 @@
       "key": "unep",
       "name": "UNEP 유엔환경계획",
       "ok": true,
-      "accepted": 6
+      "accepted": 5
     },
     {
       "key": "unesco",
@@ -206,10 +206,10 @@
     }
   ],
   "daily_limit": 20,
-  "admission_kst_date": "2026-12-28",
+  "admission_kst_date": "2026-12-29",
   "admitted_today": 0,
   "transition_hold": false,
   "new_items": 0,
-  "skipped_no_verified_photo": 402,
-  "skipped_duplicate": 941
+  "skipped_no_verified_photo": 400,
+  "skipped_duplicate": 767
 }
