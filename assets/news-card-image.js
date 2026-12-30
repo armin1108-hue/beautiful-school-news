@@ -16,7 +16,11 @@ function legacyImage(a){
  return {...old,kind:'existing_published_image',credit:'기존 게시 이미지 · 사용권 재검증 미완료'};
 }
 function fallback(a){return defaults[aliases[a.section]||a.section]||defaults['정책·교육청'];}
+// The editorial graphic uses three of the movement's published badge designs.
 function resolve(a){
+ if(a.source_type==='bnews'&&a.slug==='contribution-badges-2026'&&a.photo==='assets/photos/contribution-2026.jpg'&&text(a.photo_alt)&&text(a.photo_caption)){
+  return {kind:'editorial_graphic',src:'assets/photos/contribution-2026.jpg',alt:a.photo_alt,caption:a.photo_caption,credit:'그래픽 제공 아름다운학교운동본부'};
+ }
  const f=fallback(a), old=legacyImage(a), i=a.image, r=i?.rights, v=i?.visual_review;
  if(old)return old;
  if(a.source_type!=='external'||!i||i.kind==='category_reference')return f;
@@ -27,9 +31,9 @@ function resolve(a){
  return i;
 }
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-// Public cards require a genuine, local event photograph (or the exact existing first-party seed image).
+// Public cards require a genuine, local event photograph (an approved editorial graphic or the exact existing first-party seed image).
 const failed=new Set();
-function hasPhoto(a){const i=resolve(a);return !!i&&['actual_event','existing_published_image'].includes(i.kind)&&/\.(?:png|jpe?g|webp)$/i.test(i.src)&&!failed.has(i.src);}
+function hasPhoto(a){const i=resolve(a);return !!i&&['actual_event','existing_published_image','editorial_graphic'].includes(i.kind)&&/\.(?:png|jpe?g|webp)$/i.test(i.src)&&!failed.has(i.src);}
 function publicPath(src){return typeof location!=='undefined'&&/^(?:www\.)?school1004\.net$/i.test(location.hostname)?'/news/'+src:'./'+src;}
 function markup(a,priority){
  if(!hasPhoto(a))return '';
