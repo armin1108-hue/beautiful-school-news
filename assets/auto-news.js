@@ -9,9 +9,25 @@
    if(seen.has(a.id))return false;seen.add(a.id);return true;
   }).map(function(a){return {id:a.id,slug:a.id,title:a.title,section:a.section,published_at:a.published_at,source_name:a.source_name.slice(0,100),source_url:a.source_url,author:a.source_name.slice(0,100),source_type:'external',auto_source:true,image:a.image,event_key:a.event_key,body:'',summary:[],dek:'',tags:[]};});
  }
+ function pressLinks(archive,rows){
+  if(!Array.isArray(rows))return archive;
+  const meta=new Map(rows.filter(a=>a&&typeof a.press_event==='string'&&a.press_event.length<=290&&
+   ['movement','school','esg'].includes(a.press_kind)&&Number.isInteger(a.press_art)&&a.press_art>=0&&a.press_art<=8&&
+   /^\d{4}-\d\d-\d\d$/.test(a.press_day)).map(a=>[a.id,a]));
+  const byId=new Map(archive.map(a=>[a.id,a])), news=[];
+  for(const a of clean(rows)){
+   const m=meta.get(a.id);
+   if(!m||m.source_url!==a.source_url)continue;
+   let item=byId.get(a.id);
+   if(item&&item.source_url!==a.source_url)continue;
+   if(!item){item=a;news.push(item);}
+   Object.assign(item,{press_event:m.press_event,press_day:m.press_day,press_kind:m.press_kind,press_art:m.press_art});
+  }
+  return news.concat(archive).sort((a,b)=>b.published_at.localeCompare(a.published_at));
+ }
  function health(stamp,count){
   var host=document.getElementById('view-ingest');if(!host)return;var note=document.getElementById('autoNewsHealth');if(!note){note=document.createElement('p');note.id='autoNewsHealth';note.className='tip';host.insertBefore(note,host.firstChild);}
-  note.textContent='외부 소식 보관 '+count.toLocaleString('ko-KR')+'건 · 실제 사진 확인 기사만 공개 · 3시간마다 확인 · 신규 하루 최대 20건(한국시간), 실제 사진 검증 필수 · 최근 확인 '+new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(stamp));
+  note.textContent='외부 소식 보관 '+count.toLocaleString('ko-KR')+'건 · 3시간마다 확인 · 사진 기사 하루 최대 20건 · 관련 언론 보도는 원문 링크로 별도 제공 · 최근 확인 '+new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(stamp));
  }
  async function desk(){
   try{
@@ -28,7 +44,7 @@
  }
  async function refresh(){
   if(pending)return;pending=true;var controller=new AbortController(),timer=setTimeout(function(){controller.abort();},12000);
-  try{var response=await fetch('./data/auto-news.json',{cache:'no-cache',signal:controller.signal});if(!response.ok)throw Error('Feed unavailable');var payload=await response.json();if(payload.version!==1||!Array.isArray(payload.items)||!Number.isFinite(Date.parse(payload.updated_at)))throw Error('Invalid feed');var version=payload.updated_at+'|'+payload.items.length+'|'+await desk();if(version===lastVersion)return;var items=clean(payload.items);if(payload.items.length&&!items.length)throw Error('Invalid entries');if(!items.length&&lastItems.length)return;lastVersion=version;lastItems=items;if(window.BnewsReader)window.BnewsReader.setExternal(items);health(payload.updated_at,items.length);}
+  try{var response=await fetch('./data/auto-news.json',{cache:'no-cache',signal:controller.signal});if(!response.ok)throw Error('Feed unavailable');var payload=await response.json();if(payload.version!==1||!Array.isArray(payload.items)||!Number.isFinite(Date.parse(payload.updated_at)))throw Error('Invalid feed');var version=payload.updated_at+'|'+payload.items.length+'|'+await desk();if(version===lastVersion)return;var items=pressLinks(clean(payload.items),payload.press);if(payload.items.length&&!items.length)throw Error('Invalid entries');if(!items.length&&lastItems.length)return;lastVersion=version;lastItems=items;if(window.BnewsReader)window.BnewsReader.setExternal(items);health(payload.updated_at,items.length);}
   catch(e){
    if(!lastItems.length&&window.BnewsReader){
     window.BnewsReader.state.feedFailed=true;

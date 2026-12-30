@@ -25,6 +25,7 @@
     if (!a.source_name.trim() || /블로그|blog|세듀넷|아름다운학교신문/i.test(a.source_name)) return false;
     const day = new Date(Date.parse(a.published_at) + 9*3600000).toISOString().slice(0,10);
     if (day < '2026-11-25' || day > '2026-12-31') return false;
+    if(a.press_event)return a.press_kind!=='movement'&&!a.press_event.startsWith('headline:');
     const t = a.title.replace(/[^가-힣0-9A-Za-z]/g,'');
     return (/아름다운학교대상/.test(t) && /제27회|공동시상식|도안초|기성초|기북초|수륜중|선덕여(자)?중|흥해중|양도중|청원여(자)?고|부산개성중|신월중/.test(t)) ||
       (/ESG경영대상/i.test(t) && /고려대|호서대|인천대|장애인개발원|남부발전|청주도시공사|기술보증기금|서민금융진흥원|지리산국립공원|웰컴투동해시|아동청소년안전교육협회/.test(t));
@@ -114,7 +115,7 @@
       </div>
       <details class="impact-source"><summary>집계 기준과 출처</summary>
         <p>자체 보도는 현재 지면의 아름다운학교신문 기사와 불러온 편집 승인 기사입니다. 외부 뉴스와 초안은 제외합니다. 지도는 제27회 아름다운학교대상 개별 사례 기사에 실린 초·중·고를 학교당 한 번 집계합니다. 색은 수상 순위가 아닌 소개 학교 수를 나타냅니다.</p>
-        <p>외부 보도는 2026.11.25~12.31 사이에 발행된 수집 기사 중 두 대상의 명칭과 회차·수상처 등을 제목으로 대조한 관련 기사입니다. 같은 제목·주소와 블로그는 제외하며, 신문 인용이나 독자 수를 뜻하지 않습니다.</p>
+        <p>외부 보도는 2026.11.25~12.31 사이에 발행된 수집 기사 중 두 대상의 명칭과 회차·수상처 등을 제목으로 대조한 관련 기사입니다. 같은 주소와 같은 매체의 중복 제목, 블로그는 제외하며, 신문 인용이나 독자 수를 뜻하지 않습니다.</p>
         <p>지도: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a> 기반 시도별 안내도</p>
       </details>`;
     const $ = selector => host.querySelector(selector);
@@ -133,7 +134,7 @@
       $('ol').innerHTML=list.slice(0,limit).map(item=>{
         const article=isMap?item.article:item;
         const label=isMap?item.region+' · '+item.name:article.source_name||article.byline||'아름다운학교신문';
-        return `<li><a href="${url(article)}"><span>${esc(label)}${isMap?'':' · '+esc(article.published_at.slice(0,10).replace(/-/g,'.'))}</span><strong>${esc(item.title)}</strong></a></li>`;
+        return `<li><a href="${url(article)}"><span>${esc(label)}${isMap?'':' · '+esc((article.press_day||article.published_at).slice(0,10).replace(/-/g,'.'))}</span><strong>${esc(item.title)}</strong></a></li>`;
       }).join('');
       $('#impact-more').hidden=list.length<=5;
       $('#impact-more').dataset.collapse=String(limit>=list.length);

@@ -1,0 +1,44 @@
+/* Newspaper press digest */
+#press{scroll-margin-top:100px;margin:0 0 44px;color:var(--ink);font-family:var(--sans);border-top:2px solid var(--ink)}
+#press[hidden]{display:none}
+#press header,#press footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#press header{padding:17px 0 18px;border-bottom:1px solid var(--rule)}
+#press h2{font:700 clamp(22px,2vw,29px)/1.4 var(--serif);letter-spacing:-.055em;color:var(--ink);margin:0;word-break:keep-all}
+#press header span{color:var(--ink-2);font-size:13px;white-space:nowrap}
+#press header b{color:var(--accent);font-size:17px;margin-left:3px}
+.press-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+.press-item{position:relative;padding:22px 0;border-bottom:1px solid var(--rule);--pic:clamp(136px,13vw,177px);--gap:20px;min-width:0}
+.press-line{display:grid;grid-template-columns:var(--pic) 1fr;gap:var(--gap);align-items:start}
+.press-art{display:block;background:var(--paper-2) url('./press-art.webp') var(--x) var(--y)/300% 300% no-repeat;aspect-ratio:1.5;transform:scale(1.025)}
+.press-picture,.press-detail{overflow:hidden;display:block}
+.press-detail{margin:22px auto 8px;width:min(100%,390px)}
+.press-detail+figcaption{font:12px/1.6 var(--sans);text-align:center;color:var(--ink-3);margin:0 0 22px}
+#press a{text-decoration:none;color:inherit}
+#press .press-copy{min-width:0}
+#press .press-credit{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:12px;line-height:1.4}
+#press b{color:var(--accent);font-weight:650}
+#press time{font:12px/1.4 var(--sans);color:var(--ink-3);font-variant-numeric:tabular-nums}
+#press h3{font:650 clamp(17px,1.4vw,20px)/1.52 var(--serif);margin:6px 0 0;color:var(--ink);letter-spacing:-.04em;word-break:keep-all;overflow-wrap:anywhere}
+#press details{margin:0}
+#press summary,#press .press-copy>a{display:flex;align-items:center;gap:9px;cursor:pointer;width:fit-content;min-height:35px;font:600 13px/1.45 var(--sans);color:var(--accent);list-style:none}
+#press summary{margin-left:calc(var(--pic) + var(--gap))}
+#press summary::-webkit-details-marker{display:none}
+#press summary:after{content:'';width:6px;height:6px;border-right:1.5px solid;border-bottom:1.5px solid;transform:rotate(45deg);margin-top:-4px}
+#press details[open] summary:after{transform:rotate(225deg);margin-top:4px}
+#press ol{list-style:none;padding:0;margin:6px 0 0}
+#press li{border-top:1px dotted var(--rule)}
+#press li a{display:block;font-size:12px;padding:12px 0}
+#press li time{margin-left:10px}
+#press li span{display:block;margin-top:4px;font-size:14px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+#press footer{padding:8px 0 0;margin:0;border:0}
+.press-item{--art-height:calc(var(--pic) * 2 / 3)}
+.press-line{position:relative;display:block;margin-left:calc(var(--pic) + var(--gap));min-height:calc(var(--art-height) - 32px)}
+.press-picture{position:absolute;left:calc(0px - var(--pic) - var(--gap));top:0;width:var(--pic)}
+.press-line:only-child{min-height:var(--art-height)}
+#press details[open] ol{max-height:300px;overflow:auto;overscroll-behavior:contain;padding-right:8px;scrollbar-width:thin}
+#press small{color:var(--ink-3);font:12px/1.5 var(--sans);word-break:keep-all}
+#press button{border:0;padding:0;background:none;color:var(--accent);cursor:pointer;min-height:42px;font:650 14px/1.5 var(--sans);white-space:nowrap}
+#press a:hover,#press summary:hover,#press button:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1020px){.press-grid{column-gap:25px}.press-item{--pic:113px;--gap:14px}}
+@media(max-width:800px){#press footer{flex-direction:column;gap:0;padding-top:12px}#press footer small{align-self:flex-start}#press #press-more{min-height:48px;padding:0 18px}.press-grid{grid-template-columns:1fr}.press-item{--pic:clamp(110px,30vw,155px);padding:17px 0 13px}#press header{align-items:baseline;flex-wrap:wrap;gap:4px 10px}#press h2{font-size:21px}#press header span,#press .press-credit,#press time{font-size:11px}#press header b{font-size:13px}#press h3{font-size:16px}#press summary,#press .press-copy>a{min-height:42px}#press small{font-size:11px}#press button{font-size:13px}#press{margin-bottom:28px}}
+@media(max-width:374px){.press-item{--pic:90px;--gap:11px}#press h2{font-size:19px}#press .press-credit{gap:4px 8px}}

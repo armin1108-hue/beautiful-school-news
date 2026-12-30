@@ -19,3 +19,9 @@ GitHub 기본 작업 토큰을 사용하며 별도 API 키·결제·유료 저�
 검증: `python -m unittest discover -s tests -p test_news_update.py -v`. 실수집: `python scripts/update_news.py`. Python 표준 라이브러리만 사용한다.
 
 참고: https://docs.github.com/en/rest/pages/pages#request-a-github-pages-build · https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+## 언론이 주목한 아름다운학교
+
+2026년 11월 25일 이후 운동본부와 두 대상의 관련 보도는 scripts/press_digest.py에서 제목·출처·일자·원문 링크로 분류해 data/auto-news.json의 press에 누적한다. 기존 items의 사진 기사 심사와 일일 한도는 그대로 유지한다. 각 실행의 press_links, press_groups, press_new를 data/auto-news-status.json에서 확인할 수 있다. 다른 주최 기관의 ESG 시상식이 섞이지 않도록 공식 수상기관과 이름·회차를 대조한다. 다음 회차에는 ESG 및 학교 약칭과 회차가 일치하는지 확인한다.
+
+같은 회차·학교 또는 기관·수상 내용의 보도는 묶어 매체별 원문을 제공한다. 제목과 주소가 달라도 같은 매체의 동일 제목은 한 번만 표시하며, 같은 제목이라도 다른 매체가 발행한 경우 별도 출처로 보존한다. 보도 분야별 그림은 생성한 신문 삽화 9종 중 선택하며 실제 사건 사진으로 사용하지 않는다. 자동 분류는 제목에 근거하므로 동명이거나 주최 기관이 모호한 사례는 주기적으로 검토한다.

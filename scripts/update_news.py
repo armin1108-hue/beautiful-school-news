@@ -262,10 +262,14 @@ def run(root=ROOT):
     official = approved_official_candidates(root, now)
     payload, gate = admit(previous, incoming+official, registry, root, now, safe_url, title_key, titles, urls)
     checked = now.isoformat().replace("+00:00", "Z")
-    payload.update(version=1, updated_at=checked)
+    from press_digest import digest
+    press = digest(payload["items"], previous.get("press", []), incoming, now, safe_url)
+    payload.update(version=1, updated_at=checked, press=press)
     write_json(output, payload)
     report = {"checked_at": checked, "interval_hours": 3, "accepted_total": len(payload["items"]),
               "sources_ok": succeeded, "sources_total": len(status), "approved_official_candidates":len(official),
+              "press_links": len(press), "press_groups": len({p["press_event"] for p in press}),
+              "press_new": len({p["id"] for p in press} - {p["id"] for p in previous.get("press", [])}),
               "sources": sorted(status, key=lambda x: x["key"]), **gate}
     write_json(root / "data/auto-news-status.json", report)
     print(json.dumps({k:v for k,v in report.items() if k!="sources"}, ensure_ascii=False))

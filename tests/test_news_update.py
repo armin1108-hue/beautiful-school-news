@@ -18,6 +18,32 @@ def item(title="학교의 지속가능한 교육", url="https://example.org/news
     return M.normalize(title, url, "Mon, 21 Dec 2026 12:00:00 GMT", "발행 매체", SOURCE, NOW)
 
 
+class PressDigest(unittest.TestCase):
+    def setUp(self):
+        spec = importlib.util.spec_from_file_location("press_digest", Path(__file__).parents[1] / "scripts/press_digest.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        self.collect = lambda rows, old=(): module.digest([],old,rows,NOW,M.safe_url)
+
+    def test_related_press_group_by_school_and_outlet(self):
+        titles = ["감성초, 아름다운학교대상 수상", "세종 감성초등학교, 제27회 아름다운 학교 대상 교육감상",
+                  "홍남초, 아름다운학교대상 수상", "감성초, 아름다운학교대상 수상"]
+        rows = [item(t,"https://example.org/"+str(i)) for i,t in enumerate(titles)]
+        rows[-1]["source_name"]="다른 신문"
+        links = self.collect(rows+[rows[0]])
+        self.assertEqual(len(links),4)
+        self.assertEqual(len({a["press_event"] for a in links}),2)
+        self.assertEqual(links,self.collect([],links))
+        self.assertTrue(all("image" not in a and "body" not in a for a in links))
+
+    def test_exclude_similar_awards_and_unsafe_links(self):
+        bad = [item("교육청 돌봄 지원"), item("제3회 대한민국 ESG경영대상 고려대 수상"),
+               item("제5회 대한민국 ESG경영대상 다른 기관 수상"),
+               dict(item("감성초 아름다운학교대상 수상"),source_url="javascript:void(0)"),
+               dict(item("홍남초 아름다운학교대상 수상"),source_name="블로그")]
+        self.assertFalse(self.collect(bad))
+        self.assertEqual(len(self.collect([item("고려대, 제5회 대한민국 ESG경영대상 수상")])),1)
+
 class FeedValidation(unittest.TestCase):
     def test_rss_metadata_not_body(self):
         payload = b'<rss><channel><item><title>AI education - Publisher</title><link>https://example.org/1</link><pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate><source>Publisher</source><description>Full copyrighted body is not copied</description></item></channel></rss>'
