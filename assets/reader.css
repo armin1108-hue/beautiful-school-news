@@ -54,5 +54,5 @@ body{background:var(--paper);font-family:var(--sans);font-size:16px;line-height:
 .tv-start>.tv-play-icon,.reader-tv-image .reader-tv-play{display:grid;place-items:center;box-sizing:border-box;width:44px;height:44px;padding:0 0 0 3px;background:#29161ee6;border:1px solid #ffffff9c;border-radius:50%;font-size:17px;color:white}
 .tv-start>.tv-play-icon{width:clamp(46px,5vw,68px);height:auto;aspect-ratio:1;font-size:clamp(17px,2vw,24px)}
 
-.reader-tv-shelf .reader-tv-heading p:last-child::after{content:" · 표지는 AI 생성 이미지입니다.";font-size:.82em;color:#655e58}
+.reader-tv-shelf .reader-tv-heading p:last-child::after{content:" · AI 생성 표지";white-space:nowrap;font-size:.82em;color:#655e58}
 .tv-screen:has(.tv-start) .tv-caption small::after{content:" · AI 생성 표지"}
