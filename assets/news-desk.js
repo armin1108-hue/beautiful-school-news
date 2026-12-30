@@ -4,16 +4,22 @@
 const beats=['정책·교육청','ESG·지속가능','AI·에듀테크'];
 const names=['교육계 주요 뉴스','ESG·지속가능','AI·교육혁신'];
 const rules=[
+ [/녹색배달|다회용기|배달용기|친환경.{0,5}포장/,'box','친환경 소비'],
+ [/강수|강우|폭우|홍수|기후변화|가뭄|폭염/,'rain','기후변화'],
+ [/유치원|영유아|유아교육|어린이집|보육/,'kindergarten','유아교육'],
+ [/임금|교육비|등록금|장학금|학비|교육재정|교육예산/,'budget','교육재정'],
+ [/연수|설명회|포럼|심포지엄|세미나/,'seminar','연수·포럼'],
+ [/생성형|챗GPT|챗봇|언어모델/i,'model','생성형 AI'],
  [/재활용|폐자원|업사이클|분리배출|폐기물/,'recycle','자원순환'],
  [/다회용|플라스틱|제로웨이스트/,'cup','자원순환'],
  [/급식|잔반|식생활|식습관|먹거리/,'lunch','학교급식'],
- [/태양광|전력|전기|탄소|에너지|풍력/,'energy','에너지'],
+ [/태양광|전력|전기|탄소|에너지(?!환경부)|풍력/,'energy','에너지'],
  [/텃밭|농업|먹거리/,'garden','생태교육'],
  [/숲|산림|나무|녹지/,'forest','숲과 환경'],
  [/하천|해양|습지|생태|생물다양성|환경교육/,'river','환경교육'],
  [/해킹|정보보호|사이버|보안|데이터센터/,'data','정보보호'],
  [/반도체|칩셋/,'chip','기술교육'],
- [/산업|자동화|스마트팩토리|직업계고/,'factory','진로교육'],
+ [/산업현장|자동화|스마트팩토리|직업계고/,'factory','진로교육'],
  [/로봇|피지컬|코딩|메이커/,'robot','융합교육'],
  [/에듀테크|태블릿|교과서|디지털|플랫폼|리터러시/,'tablet','디지털 교육'],
  [/과학|실험|연구실/,'science','과학교육'],
@@ -44,7 +50,8 @@ function category(a){
  return school.test(t)?0:-1;
 }
 function art(a,i){
- if(i===2&&/교사|교과서|리터러시|디지털|연수/.test(a.title))return ['tablet','AI 수업'];
+ if(/부정행위|임용|합격자/.test(a.title))return ['exam','시험·평가'];
+ if(i===2&&/교과서|리터러시|디지털/.test(a.title))return ['tablet','AI 수업'];
  if(i===1&&/지속가능발전교육|텃밭/.test(a.title))return ['garden','환경교육'];
  const match=rules.find(([re,key])=>re.test(a.title)&&!(i===2&&['policy','school','exam'].includes(key))&&!(i===1&&key==='policy'));
  if(match)return match.slice(1);
@@ -56,11 +63,20 @@ function figure(a,esc){
  return '<figure class="nd-figure"><img src="./assets/desk-'+art(a,i)[0]+'.webp" alt="" loading="lazy"><figcaption>기사 주제를 표현한 AI 생성 이미지</figcaption></figure>';
 }
 function norm(s){return String(s||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'').replace(/초등학교/g,'초').replace(/중학교/g,'중').replace(/고등학교/g,'고').replace(/대학교/g,'대').replace(/뉴스$/,'')}
+function sourceKey(a){
+ try{
+   if(!a.source_url)return '';
+   const u=new URL(a.source_url);
+   for(const k of [...u.searchParams.keys()])if(/^(utm_|fbclid$|gclid$)/i.test(k))u.searchParams.delete(k);
+   u.searchParams.sort();
+   return u.origin+u.pathname.replace(/\/$/,'')+u.search;
+ }catch{return String(a.source_url||'');}
+}
 function identity(a){
  const t=norm(a.title);
  const grams=new Set();for(let i=0;i+2<t.length;i++)grams.add(t.slice(i,i+3));
  const notes=window.BnewsBriefs?.get(a.id)?.ids;
- const source=(a.source_url||'').replace(/#.*$/,'').replace(/([?&])(utm_[^=]+|fbclid|gclid)=[^&]*/gi,'').replace(/\/$/,'');
+ const source=sourceKey(a);
  return {id:a.id,slug:a.slug,source,t,grams,stamp:Date.parse(a.published_at),event:a.press_event||a.event_key||notes?.[0]};
 }
 function same(a,b){
@@ -71,16 +87,18 @@ function same(a,b){
 }
 function select(items,blocked,now=Date.now()){
  const groups=[[],[],[]],used=blocked.filter(Boolean).map(identity),artUsed=new Set();
- const pool=[];
+ const pool=[],latest=new Map();
  for(const a of items){
    const i=category(a),time=Date.parse(a.published_at);
-   if(i<0||!Number.isFinite(time)||time>now||/주식|정부지원사업|부고|동정|광고|사설|결혼|사업설명회|인사발령/.test(a.title))continue;
+   if(i<0||!Number.isFinite(time)||time>now||/주식|정부지원사업|부고|동정|광고|사설|결혼|사업설명회|인사발령|임명|취임|부임/.test(a.title))continue;
    const [key,label]=art(a,i);
    const age=(now-time)/36e5;
-   const relevance=/학생|학교|수업|교실|교육과정|교사|학습|급식|교원|학부모|동아리|교과서|교육현장|진학|늘봄/.test(a.title);
-   const score=(age<72?1000:0)-age+(relevance?27:0)+(school.test(a.title)?12:0)+(a.official?6:0)-Math.max(0,a.title.length-38)*.55-(/업무협약|협약 체결|방문|찾은|간담회/.test(a.title)?22:0);
-   pool.push({a,i,key,label,score});
+   const relevance=/학생|학교|수업|교실|교육과정|교사|학습|급식|교원|학부모|동아리|교과서|교육현장|진학|늘봄|독서교육|유치원/.test(a.title);
+   const score=(age<72?1000:0)-age*1.6+(relevance?27:0)+(/수업|실천|한마당|캠페인|나눔|돌봄|가이드|안내서|학습|학생자치|무상교육/.test(a.title)?13:0)+(school.test(a.title)?12:0)+(a.official?6:0)-Math.max(0,a.title.length-38)*.55-(/업무협약|협약 체결|방문|찾은|간담회/.test(a.title)?22:0);
+   const source=a.source_url||a.id;
+   if(!latest.has(source)||time>latest.get(source).time)latest.set(source,{a,i,key,label,score,time});
  }
+ pool.push(...latest.values());
  pool.sort((x,y)=>y.score-x.score||String(x.a.id).localeCompare(String(y.a.id)));
  for(const strict of [true,false]){
    for(const item of pool){
@@ -97,6 +115,7 @@ function select(items,blocked,now=Date.now()){
 function markup(groups,esc,url){
  if(!groups.some(g=>g.length))return '';
  const columns=groups.map((group,i)=>{
+   if(!group.length)return '';
    const links=group.map(({a,key,label},j)=>{
      const title=!a.auto_source&&Object.hasOwn(specials,a.slug)?specials[a.slug][1]:a.title.replace(/\s*(?:>|»)\s*뉴스.*$/,'');
      const day=new Date(Date.parse(a.published_at)+324e5).toISOString().slice(0,10);
