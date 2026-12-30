@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T02:05:59.513439Z",
+  "updated_at": "2026-12-30T02:37:33.760679Z",
   "items": [
     {
       "id": "external-392d82fbc98bef280961",
@@ -100370,6 +100370,120 @@
       "press_kind": "esg",
       "press_art": 8,
       "press_day": "2026-12-17"
+    }
+  ],
+  "headlines": [
+    {
+      "id": "external-2a723141fc3849d42f55",
+      "title": "경기도교육청, 2027년 생활임금 12,990원 확정…전년 대비 130원 인상·최저임금의 121.4% 수준",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2TWxoZEd5Uk5BbndSbFJxbERidU91TF8xZUFUbHp4cktaNlpEMXV3UC1FWEpkaGVpWVFDY2tFRDNGbUE2M210N0gwOXF6V2lpNXpPeVF6ZU1IM2k0VWZWaGFxUE1jbjdSMElXc1dETQ?oc=5",
+      "source_name": "월드장애인사랑뉴스",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T02:31:18Z"
+    },
+    {
+      "id": "external-17169528787b223f1ca0",
+      "title": "노형중학교, 기부 도서 1,300여 권이 모인 교육공동체 나눔 캠페인 ‘수북수북 북트리’ 운영",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1bnFfbk1TWXlFd0c4am0zVW5PZVlqbXpMV3BDUGM3X3piTWozZkZxODc2OW5SNUs1Y1ktNXBPc3VucWVRSURyVjI3VnRzRnBD?oc=5",
+      "source_name": "뉴스미터",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T02:27:32Z"
+    },
+    {
+      "id": "external-c12f2150b87051e6c258",
+      "title": "전북교육청, 사립유치원 3~5세 전면 무상교육 실시",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CMVdSQVVLVUpFdnhjd0pvNnl2U0ZFVVJSTUJTYlBGM0hMMHZId2tvZHFDeFN5NzV0ZXlXQmdieG5HY19rMEtZMExkSVhoU2VmOHJUYjlsUmxnZkRlT1htWlpOUjFaaVE?oc=5",
+      "source_name": "대한지방자치뉴스",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T02:27:00Z"
+    },
+    {
+      "id": "external-6e1d4c64042e3086a02a",
+      "title": "부산교육청, 중등교사 1차 합격자 825명 발표",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYRjVSUElMdzhUUkFrdVRaV1hwWE5hckpzRUdtLWc0LWtsY1ltc3hsYnlKcDcwZXFqUkd2TDZ4WUhrekFnN1o1b3R0ZUhUdTctRHdiUS1qQkw5bTdDUHpJS2l0UXR2bG1SVW0xZ3Nn?oc=5",
+      "source_name": "전국매일신문",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T02:24:52Z"
+    },
+    {
+      "id": "external-60fc94adb4783b142cac",
+      "title": "경기도교육청, 양성평등교육 우수 운영교 25곳 선정",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwNk5pVml4Zm5ENUV2NDZYdUFJOFF5NFlya2hSNUN6MlVrRkhWby00WVdZS2NjTF8ybjZoREl2VDBrUGs2QWd0bm54RkR5bG9Ya1RVcG5zaW9CR1ZTUUw4dUVqNHNGUnNSRkk0a213?oc=5",
+      "source_name": "전국매일신문",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T02:12:22Z"
+    },
+    {
+      "id": "external-592a489b138b0079d2c4",
+      "title": "전북 부교육감에 이강복 교육부 교원교육자치지원관 임명",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wa1NNQzJEQlFwdXk3XzRFNDJwTzdjRm0tSTZmcVpnTGlCZ2dNMEhPdDNDX0YwN0NONVg5QmNKcUZQNjRnMzYzOWtMRkpWbFV5eEg5YlNFZXFsaXVGNUN3bHVkSGU1ejc2?oc=5",
+      "source_name": "에듀프레스",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T01:51:53Z"
+    },
+    {
+      "id": "external-998e6ac81e6929535dda",
+      "title": "“생성형 AI 올바르게 씁시다” 교육부 활용 안내서 배포",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1YzYtM0lqMkEzSzYtUjdvNGdLY2h2RGhUWmlZM0FsbDh1V0NYMkExLS13UFViTFFDVGJRLTltdHVQczhZU1d2dWFjSmdtcWlwQ1gwdHhOZG5DMnlqa3NLN0Z5UXpfZ2tOdmc?oc=5",
+      "source_name": "경남도민일보",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-30T01:49:47Z"
+    },
+    {
+      "id": "external-1f17e2a90b7e9eaed3c4",
+      "title": "광명시, 기후부·기업 녹색배달 확대…친환경 소비문화 확산",
+      "source_url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQQ0FyOXpEMUJaNzUyeDhJN1RiOU52bE5uQlFJMGtvcmJGTjg3NGFSUlRjcWtheFp5ekFFTzIwblVsNTlNdG56V1pEMEZVRDhMYmNvZEQxcVVZRXhaVGNSUnVyNmNoUnIyR2JMeXFPei0ySzZoVUdhbEZKTURqX2lCeFZpOEFSelUyNkVuR2x5dkJQenhSMS1TQnpMU0lzeGlNR1FEdkZRanVDSGxiYmpBRWoyeW41aFJadEhFVjBCazBPY1NFaFRBNVdCa1FoRjdaQjRITEhlaXNjU0wyOFFRSlo2dEIwYjBNQ3c4bjAtTjdxYnVwMjcwWV9DdXBVT1MweEVLZkJfTE5sUlREajZTWXR0akV6bFRkMXB3YVo2bS03RHVTLW8xZFVvV2pkZw?oc=5",
+      "source_name": "데일리안",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-30T01:46:00Z"
+    },
+    {
+      "id": "external-6ca38db8f074a368ed43",
+      "title": "[기후부] 민관 재생에너지 비용평가 전담반 출범",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vQ1pqZ3FsSmpFZXhnckZiTHNTZzFPUlpUOEF5Z1lNeEg1Uk0zSkpiX2NlTk9WY09IcEZYNlRqeXd5Z1lrQXZhNnM2ZkhOdENyS1pnUHpmdWJxYXR0bkpmY3ZxbU1KYllzYVBGaWtYdlNod9IBdkFVX3lxTE5zb2lTSEhmMTBvSlpuUEJNWGpQRkJTUmU5UE1TSkkyT1h3eXl4VFNKaGo3THFkeE8yU21JWElmWk5sbVFpbHcyQzBETk15VVJCc2M3TG42MFA1RVN5NkN5UXgzV1hpeC1aZnV5SnZjQTNhaTNMd0E?oc=5",
+      "source_name": "워터저널",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-29T23:52:54Z"
+    },
+    {
+      "id": "external-0b20a71510b92256033b",
+      "title": "경북교육청, 2027년 AI 중심 교육 대전환…수업·평가 전면 개편",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NYm5QSXR4b0RRNUtHR2FMS3pTM04tbGY1UEFiQzBaNDRUSGhPcWRURUxaT095T3U4cTZYeHhzSEZ3Q2ZBa0ZFczdjQlJtb05Ic01adThLam5WNklPTEt1WmQ3NzF5LXd5NDRaSQ?oc=5",
+      "source_name": "베이비뉴스",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T23:13:01Z"
+    },
+    {
+      "id": "external-9233b10d1130d2c26e90",
+      "title": "기후변화 상황지도, 유역별 극한강수 전망 제공",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVYkw2d1ZHNFlKR0VlS3RiaGo2dUUyQnBxTUF0V3lBZkgtLU5qeDI0OTZmeGU0N0M5QXBQSk9PcG5iM3ptWFg2NTctTHR3Q3lxVlU4ZDZGSnZ4M2MzS043djMyQnNSQQ?oc=5",
+      "source_name": "비건뉴스",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-29T23:07:17Z"
+    },
+    {
+      "id": "external-043679bc67e38a81d756",
+      "title": "첨단산업 전력공급부터 태양광 보급까지…기후부 전담조직 신설",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HRV9wSUY4RDl3YldCLS1uTkJHVkhiS0dCaE55V29IN3lOV1BIRmJGOFNoTVM1TWcwY2lPNWRuWHdwWE1fcWF0LXR6cUg1N2hPN1lwNVZiNFhkWkhESlNjdEtrYloyUVl6NV9n0gFwQVVfeXFMTkR3U0lXbDNnN1BPMklLaFZRQTJCMG04NGxIZzJKRVRBRDRaaXZmNDk0MThENzJmTzIwVVljTS1Qb2o0MmlGb05BLWp2eEd1dlZzMjhpMWFjZGdyd1V1dXd0STRscFctTGp2Sy1FTXJEQw?oc=5",
+      "source_name": "머니투데이",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-29T17:05:53Z"
+    },
+    {
+      "id": "external-f50456918bc04abaa62d",
+      "title": "경기도교육청, 중등교사 임용 1차 3593명 합격… AI 악용 부정행위 관리 강화",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIdzlaVUF3My1Qd0lFUDBNSk9PY1JlN2dxUUc1NGdmNUkxYzhyYi1odG5KX0k4elJ1M2JTdDUwN0RRM0x2WFM2VnlrZHNPbDZLSTFmdHJXUmtYZS1hb2k0eGwyMXUwX3dlMFE?oc=5",
+      "source_name": "천지일보",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T13:36:45Z"
+    },
+    {
+      "id": "external-2c91c528f667b2f4c302",
+      "title": "전북교육청, 교사 임용 2차 시험‘AI 부정행위’원천 차단 총력",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HS3lra0JjRVZWSDcyYWRpS2g3emc2V2NyOUxmZlRHcG4tWF8xajNrenBHQy1WRUwtZ2FSc3E4RC1JTFF3QWtZMEFYZFg3Mm1sTTM3ME9KUXBvRG8xeHk0Q21ycjRvcnNQNUwxZ3VxMWxjamFq?oc=5",
+      "source_name": "글로벌뉴스통신GNA",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T12:50:00Z"
     }
   ]
 }
