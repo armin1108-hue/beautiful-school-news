@@ -8,6 +8,7 @@ import html
 import ipaddress
 import json
 import re
+import time
 import unicodedata
 import urllib.error
 import urllib.parse
@@ -138,8 +139,24 @@ def fetch_source(source, now):
         raise ValueError("Feed host is not configured")
     request = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/json, text/xml"})
     opener = urllib.request.build_opener(FeedRedirects())
-    with opener.open(request, timeout=18) as response:
-        payload = response.read(3_000_001)
+    # Retry a temporary feed outage once, within the scheduled job budget.
+    for attempt in range(2):
+        try:
+            with opener.open(request, timeout=18) as response:
+                payload = response.read(3_000_001)
+            break
+        except urllib.error.HTTPError as error:
+            if attempt or error.code not in {408, 429, 500, 502, 503, 504}:
+                raise
+            delay = (error.headers or {}).get("Retry-After", "5").strip()
+            if not delay.isdecimal() or int(delay) > 30:
+                raise
+            error.close()
+            time.sleep(max(3, int(delay)))
+        except (TimeoutError, urllib.error.URLError):
+            if attempt:
+                raise
+            time.sleep(3)
     if len(payload) > 3_000_000:
         raise ValueError("Feed exceeds size limit")
     parse = parse_sedunet if source["type"] == "sedunet" else parse_rss
@@ -233,7 +250,7 @@ def run(root=ROOT):
                 incoming.extend(items)
                 status.append({"key": source["key"], "name": source["name"], "ok": True, "accepted": len(items)})
             except Exception as error:
-                status.append({"key": source["key"], "name": source["name"], "ok": False, "error": type(error).__name__})
+                status.append({"key": source["key"], "name": source["name"], "ok": False, "error": f"HTTP {error.code}" if isinstance(error, urllib.error.HTTPError) else type(error).__name__})
     succeeded = sum(row["ok"] for row in status)
     if not succeeded:
         raise RuntimeError("All sources unavailable; preserved last successful feed")

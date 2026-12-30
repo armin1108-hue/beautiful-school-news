@@ -3,6 +3,8 @@ import importlib.util
 import json
 import tempfile
 import unittest
+from unittest.mock import patch
+from io import BytesIO
 from pathlib import Path
 
 spec = importlib.util.spec_from_file_location("news_update", Path(__file__).parents[1] / "scripts/update_news.py")
@@ -70,6 +72,22 @@ class FeedValidation(unittest.TestCase):
     def test_sedunet_structure(self):
         payload = json.dumps({"news": [{"id": "news-a", "title": "지속가능 교육", "date": "2026-12-17"}]}).encode()
         self.assertEqual(len(M.parse_sedunet(payload, SOURCE, NOW)), 1)
+
+    def test_transient_feed_retry(self):
+        source = dict(SOURCE, url="https://news.google.com/rss/search", type="rss")
+        with patch.object(M.urllib.request, "build_opener") as build, patch.object(M.time, "sleep") as sleep:
+            read = build.return_value.open
+            read.side_effect = [M.urllib.error.HTTPError(source["url"], 503, "", {"Retry-After":"6"}, None),
+                                BytesIO(b"<rss><channel/></rss>")]
+            self.assertEqual(M.fetch_source(source, NOW), [])
+            self.assertEqual(read.call_count, 2)
+            sleep.assert_called_once_with(6)
+            for code, headers in [(404, {}), (429, {"Retry-After": "60"})]:
+                read.reset_mock()
+                read.side_effect = M.urllib.error.HTTPError(source["url"], code, "", headers, None)
+                with self.assertRaises(M.urllib.error.HTTPError):
+                    M.fetch_source(source, NOW)
+                self.assertEqual(read.call_count, 1)
 
     def test_atomic_write(self):
         with tempfile.TemporaryDirectory() as folder:
