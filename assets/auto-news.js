@@ -29,7 +29,12 @@
  async function refresh(){
   if(pending)return;pending=true;var controller=new AbortController(),timer=setTimeout(function(){controller.abort();},12000);
   try{var response=await fetch('./data/auto-news.json',{cache:'no-cache',signal:controller.signal});if(!response.ok)throw Error('Feed unavailable');var payload=await response.json();if(payload.version!==1||!Array.isArray(payload.items)||!Number.isFinite(Date.parse(payload.updated_at)))throw Error('Invalid feed');var version=payload.updated_at+'|'+payload.items.length+'|'+await desk();if(version===lastVersion)return;var items=clean(payload.items);if(payload.items.length&&!items.length)throw Error('Invalid entries');if(!items.length&&lastItems.length)return;lastVersion=version;lastItems=items;if(window.BnewsReader)window.BnewsReader.setExternal(items);health(payload.updated_at,items.length);}
-  catch(e){/* Retain the last successful feed and the original newspaper. */}
+  catch(e){
+   if(!lastItems.length&&window.BnewsReader){
+    window.BnewsReader.state.feedFailed=true;
+    if(/^#external-[a-f0-9]{20}$/.test(location.hash))window.BnewsReader.render();
+   }
+  }
   finally{clearTimeout(timer);pending=false;}
  }
  window.BnewsAutoNews={refresh:refresh,clean:clean,get items(){return lastItems.slice();}};

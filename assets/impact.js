@@ -167,5 +167,5 @@
     update();
     animateMetrics($('.impact-band'));
   }
-  window.BnewsImpact={mount};
+  window.BnewsImpact={mount,related};
 })();
