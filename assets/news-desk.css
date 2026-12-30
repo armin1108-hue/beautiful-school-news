@@ -1,0 +1,23 @@
+/* Three editorial desks, shared grid with the newspaper front. */
+#news-desk{margin:44px 0 36px;padding:23px 0 0;border-top:3px double #312721;scroll-margin-top:120px}
+.nd-columns{display:grid;grid-template-columns:1.06fr 1fr 1fr;gap:clamp(16px,1.7vw,25px)}
+.nd-col{min-width:0}
+.nd-col+.nd-col{padding-left:clamp(16px,1.7vw,25px);border-left:1px solid #d6ccbe}
+#news-desk h2,#news-desk h3{color:#211e1b;font-family:Hahmlet,"Noto Serif KR",serif;font-weight:700;word-break:keep-all;overflow-wrap:anywhere;letter-spacing:-.055em;text-wrap:pretty}
+#news-desk h2{margin:0 0 18px;font-size:clamp(21px,2vw,26px);line-height:1.44}
+#news-desk h2 button{display:flex;align-items:center;justify-content:space-between;width:100%;padding:0;border:0;background:transparent;letter-spacing:inherit;text-align:left;font:inherit;color:inherit;cursor:pointer}
+#news-desk h2 span{color:#85243b;font:20px Arial,sans-serif}
+#news-desk .nd-link{display:block;text-decoration:none;color:inherit}
+.nd-link+.nd-link{border-top:1px solid #dbd2c7;margin-top:17px;padding-top:16px}
+.nd-meta{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:10px;font:500 12px/1.55 "Noto Sans KR",sans-serif;color:#675f57;overflow-wrap:anywhere}
+.nd-meta b{color:#87263d}
+#news-desk h3{font-size:clamp(16px,1.28vw,18px);line-height:1.48;margin:6px 0 0}
+#news-desk .nd-link:first-of-type h3{font-size:clamp(19px,1.62vw,23px);line-height:1.43}
+#news-desk img{width:100%;height:auto;aspect-ratio:2.1;object-fit:cover;display:block;margin-bottom:13px}
+#news-desk button:hover,#news-desk a:is(:hover,:focus-visible) h3{color:#85243b;text-decoration:underline;text-underline-offset:4px}
+#news-desk :focus-visible{outline:2px solid #85243b;outline-offset:4px}
+#news-desk .nd-credit,.nd-figure figcaption{color:#71665f;font-size:12px;margin:18px 0 0}
+.nd-figure{margin:24px 0}.nd-figure img{width:100%;height:auto;display:block}.nd-figure figcaption{margin-top:6px}
+.nd-archive>summary{padding:14px 0;font-weight:700;cursor:pointer;border-block:1px solid #dbd2c7}.nd-archive>summary span{color:#812838;font-size:13px}
+.nd-archive .reader-list-head{display:none}
+@media(max-width:840px){#news-desk{margin:34px 0 25px;padding-top:17px}.nd-columns{display:block}.nd-col+.nd-col{border-left:0;padding:19px 0 0;border-top:1px solid #251d17;margin-top:25px}#news-desk h2{font-size:21px;margin-bottom:13px}#news-desk .nd-link:first-of-type h3{font-size:20px}.nd-link+.nd-link{margin-top:14px;padding-top:12px}}

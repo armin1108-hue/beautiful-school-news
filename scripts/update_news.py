@@ -235,6 +235,54 @@ def write_json(path, data):
     temp.replace(path)
 
 
+
+def desk_links(previous, incoming, occupied, now, seed_titles, seed_urls):
+    """Public source links only. Never classify a generated cover as a verified photo."""
+    existing = previous.get("headlines", [])
+    ids = {a["id"] for a in occupied}
+    urls = set(seed_urls) | {safe_url(a.get("source_url")) for a in occupied}
+    titles = set(seed_titles) | {title_key(a["title"]) for a in occupied}
+    keep = []
+    for a in existing:
+        if a["id"] not in ids and a["source_url"] not in urls and title_key(a["title"]) not in titles:
+            keep.append(a)
+            ids.add(a["id"]); urls.add(a["source_url"]); titles.add(title_key(a["title"]))
+    # A bounded selection per refresh. Retain previously published links for bookmarks.
+    caps = {"정책·교육청": 6, "ESG·지속가능": 4, "AI·에듀테크": 4}
+    added = []
+    for a in sorted(incoming, key=lambda x:(x["published_at"],x["id"]), reverse=True):
+        title = re.sub(r"\s*(?:>|»)\s*뉴스.*$", "", a["title"]).strip()
+        key = title_key(title)
+        link = safe_url(a["source_url"])
+        stamp = date(a["published_at"])
+        publisher = a["source_name"].strip()
+        if not link or not stamp or not now-dt.timedelta(days=7) <= stamp <= now or not publisher:
+            continue
+        if a["id"] in ids or link in urls or key in titles or not 10 <= len(title) <= 94:
+            continue
+        if not re.search("[가-힣]",title) or re.search("블로그|blog|세듀넷|아름다운학교신문|^https?://",publisher,re.I):
+            continue
+        if OWN.search(title) or re.search(r"부고|인사발령|인사명단|장관상|수상|수여|시상|동정|포토뉴스|사진 출처|대회장상|감사패|표창|주가|종목|코인|성폭력|사망|살인|자살|성범죄|피해자|학대|폭행|광고|기자회견문|사설\]|^\[?(?:인사|포토|사진)\]",title):
+            continue
+        edu = re.search('교육|학교|학생|교사|교원|교실|학습|돌봄|대학|청소년',title) or re.search(r"학교|급식|초등|고교|진로|수능|대입|캠퍼스|늘봄|학부모|유치원|입시|초교|학생",title)
+        if re.search(r"인공지능|에듀테크|챗GPT|생성형|(?<![a-z])ai(?![a-z])|디지털.{0,6}(교육|학습|교과서|수업|배지|전환)|코딩",title,re.I):
+            if not edu and not re.search("에듀테크|디지털배지|디지털교과서",title):
+                continue
+            category = "AI·에듀테크"
+        elif re.search(r"탄소|기후위기|기후변화|기후행동|기후교육|재생에너지|에너지\s*(절감|절약|전환)|친환경|생태전환|환경교육|생물다양성|태양광|풍력|폐자원|자원순환|재활용|다회용|ESG|SDGs|지속가능|학교숲|잔반|텃밭|플라스틱",title,re.I):
+            category = "ESG·지속가능"
+        elif edu:
+            category = "정책·교육청"
+        else:
+            continue
+        if not caps[category]:
+            continue
+        caps[category] -= 1
+        ids.add(a["id"]); urls.add(link); titles.add(key)
+        added.append(dict(id=a["id"],title=title,source_url=link,source_name=publisher,
+                          section=category,published_at=a["published_at"]))
+    return added + keep, len(added)
+
 def run(root=ROOT):
     now = dt.datetime.now(dt.timezone.utc)
     config = json.loads((root / "data/news-sources.json").read_text(encoding="utf-8"))
@@ -264,10 +312,12 @@ def run(root=ROOT):
     checked = now.isoformat().replace("+00:00", "Z")
     from press_digest import digest
     press = digest(payload["items"], previous.get("press", []), incoming, now, safe_url)
-    payload.update(version=1, updated_at=checked, press=press)
+    links, new_links = desk_links(previous, incoming, payload["items"] + press, now, titles, urls)
+    payload.update(version=1, updated_at=checked, press=press, headlines=links)
     write_json(output, payload)
     report = {"checked_at": checked, "interval_hours": 3, "accepted_total": len(payload["items"]),
               "sources_ok": succeeded, "sources_total": len(status), "approved_official_candidates":len(official),
+              "headline_links":len(links), "headline_new":new_links,
               "press_links": len(press), "press_groups": len({p["press_event"] for p in press}),
               "press_new": len({p["id"] for p in press} - {p["id"] for p in previous.get("press", [])}),
               "sources": sorted(status, key=lambda x: x["key"]), **gate}

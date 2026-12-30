@@ -27,7 +27,7 @@
  }
  function health(stamp,count){
   var host=document.getElementById('view-ingest');if(!host)return;var note=document.getElementById('autoNewsHealth');if(!note){note=document.createElement('p');note.id='autoNewsHealth';note.className='tip';host.insertBefore(note,host.firstChild);}
-  note.textContent='외부 소식 보관 '+count.toLocaleString('ko-KR')+'건 · 3시간마다 확인 · 사진 기사 하루 최대 20건 · 관련 언론 보도는 원문 링크로 별도 제공 · 최근 확인 '+new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(stamp));
+  note.textContent='외부 소식 보관 '+count.toLocaleString('ko-KR')+'건 · 3시간마다 확인 · 사진 기사 하루 최대 20건 · 교육계 주요 뉴스는 출처 링크로 갱신 · 관련 언론 보도는 원문 링크로 별도 제공 · 최근 확인 '+new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(stamp));
  }
  async function desk(){
   try{
@@ -44,7 +44,17 @@
  }
  async function refresh(){
   if(pending)return;pending=true;var controller=new AbortController(),timer=setTimeout(function(){controller.abort();},12000);
-  try{var response=await fetch('./data/auto-news.json',{cache:'no-cache',signal:controller.signal});if(!response.ok)throw Error('Feed unavailable');var payload=await response.json();if(payload.version!==1||!Array.isArray(payload.items)||!Number.isFinite(Date.parse(payload.updated_at)))throw Error('Invalid feed');var version=payload.updated_at+'|'+payload.items.length+'|'+await desk();if(version===lastVersion)return;var items=pressLinks(clean(payload.items),payload.press);if(payload.items.length&&!items.length)throw Error('Invalid entries');if(!items.length&&lastItems.length)return;lastVersion=version;lastItems=items;if(window.BnewsReader)window.BnewsReader.setExternal(items);health(payload.updated_at,items.length);}
+  try{var response=await fetch('./data/auto-news.json',{cache:'no-cache',signal:controller.signal});if(!response.ok)throw Error('Feed unavailable');var payload=await response.json();if(payload.version!==1||!Array.isArray(payload.items)||!Number.isFinite(Date.parse(payload.updated_at)))throw Error('Invalid feed');var version=payload.updated_at+'|'+payload.items.length+'|'+await desk();if(version===lastVersion)return;var items=pressLinks(clean(payload.items),payload.press);
+    const ids=new Set(items.map(x=>x.id));
+    if(Array.isArray(payload.headlines)){
+      for(const link of clean(payload.headlines)){
+        if(ids.has(link.id)) continue;
+        ids.add(link.id);
+        delete link.image;
+        link.desk_link=true;
+        items.push(link);
+      }
+    }if(payload.items.length&&!items.length)throw Error('Invalid entries');if(!items.length&&lastItems.length)return;lastVersion=version;lastItems=items;if(window.BnewsReader)window.BnewsReader.setExternal(items);health(payload.updated_at,items.length);}
   catch(e){
    if(!lastItems.length&&window.BnewsReader){
     window.BnewsReader.state.feedFailed=true;
