@@ -364,15 +364,15 @@
         <div class="tv-layout">
           <article class="tv-screen">
             <div class="tv-video">${play ?
-              '<iframe src="https://www.youtube-nocookie.com/embed/' + item.id + '?autoplay=1" title="' + esc(item.title) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>' :
-              '<button class="tv-start" type="button" aria-label="' + esc(item.title) + ' 재생">' + window.BnewsCardImage.markup({section:TV_SECTION},true) + '<span class="tv-play-icon" aria-hidden="true">▶</span></button>'}</div>
+              '<iframe src="https://www.youtube-nocookie.com/embed/' + item.id + '?autoplay=1&playsinline=1&rel=0" title="' + esc(item.title) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>' :
+              '<button class="tv-start" data-video="' + esc(item.id) + '" type="button" aria-label="' + esc(item.title) + ' 재생">' + '<span class="tv-poster-name">' + esc(item.title) + '</span>' + '<span class="tv-play-icon" aria-hidden="true">▶</span></button>'}</div>
             <div class="tv-caption"><span class="tv-group">${esc(item.group)}</span>
             <h3>${esc(item.title)}</h3><p>${esc(item.blurb)}</p>
             <small>영상 출처: ${esc(item.channel || "아름다운학교운동본부")} · YouTube 플레이어</small>
             <a href="https://www.youtube.com/watch?v=${item.id}" target="_blank" rel="noopener noreferrer">YouTube 원본 보기</a></div>
           </article>
           <aside class="tv-schedule" aria-label="편성표"><h3>편성표</h3>
-            <ol>${TV_PROGRAMS.map((v, index) => `<li><button type="button" data-tv-program="${index}" aria-pressed="${index === tvSelected}"><span>${String(index + 1).padStart(2, "0")}</span><span><small>${esc(v.group)}</small><strong>${esc(v.title)}</strong></span>${window.BnewsCardImage.markup({section:TV_SECTION})}</button></li>`).join("")}</ol>
+            <ol>${TV_PROGRAMS.map((v, index) => `<li><button type="button" data-tv-program="${index}" aria-pressed="${index === tvSelected}"><span>${String(index + 1).padStart(2, "0")}</span><span><small>${esc(v.group)}</small><strong>${esc(v.title)}</strong></span></button></li>`).join("")}</ol>
           </aside>
         </div>
       </section>`;
@@ -380,8 +380,10 @@
     if (b) b.addEventListener("click", () => { renderTV(true); mast.querySelector("iframe").focus(); });
     mast.querySelectorAll("[data-tv-program]").forEach(el => el.addEventListener("click", () => {
       tvSelected = Number(el.dataset.tvProgram);
-      renderTV();
-      mast.querySelector('[data-tv-program="' + tvSelected + '"]').focus();
+      renderTV(true);
+      const player = mast.querySelector("iframe");
+      player.focus({preventScroll:true});
+      player.scrollIntoView({block:"center"});
     }));
   }
 
