@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T17:10:39.710118Z",
+  "updated_at": "2026-12-30T23:49:02.421849Z",
   "items": [
     {
       "id": "external-392d82fbc98bef280961",
@@ -99501,6 +99501,19 @@
       "press_day": "2026-12-29"
     },
     {
+      "id": "external-204842c5b551104145bf",
+      "title": "감성초, 아름다운학교대상 세종시교육감상 수상",
+      "published_at": "2026-12-29T00:16:22Z",
+      "section": "아름다운학교대상",
+      "source_key": "beautiful_school",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wVDlnOHQzX08zS3FwNW9hLWJIYlB0RTFjWU1nU2xtM3EzalhCSm1vZTlJNGRFMm04dFJRWDhSdmg0bjhCVUY4ZzVTb3lLOHhZZlNZRnVzZVNrNkN2TE83RXFJY2wxaFlWU2I1dw?oc=5",
+      "source_name": "메가충청뉴스",
+      "press_event": "school:2026:감성초",
+      "press_kind": "school",
+      "press_art": 0,
+      "press_day": "2026-12-29"
+    },
+    {
       "id": "external-20a618d41202cfa64856",
       "title": "홍남초, 아름다운학교대상…충남교육감상 쾌거",
       "published_at": "2026-12-28T06:50:31Z",
@@ -100373,6 +100386,118 @@
     }
   ],
   "headlines": [
+    {
+      "id": "external-0f84705af8a9c807d6b6",
+      "title": "청와대 “교육부 장관 각계 추천 받는 중”…새해 초 지명 가능성",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jNE1wV24xSVNJTUpoVkJwaTlhRjRpcTlwdS1aUEZwX2p6eWNIRFFUREdpZXBLS2x1el9Fc1ZvQ1BzN1NDZnF3d3lac3BzWE1ieGdUUy1jRzB2R0UyU1RXSXNnRlJnQzNl?oc=5",
+      "source_name": "에듀프레스",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T23:31:36Z"
+    },
+    {
+      "id": "external-4e76450ddf113269dbf6",
+      "title": "“7만 교원의 연구가 학교를 깨운다” 서울교육, 2027년‘연구하는 학교’본격화",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5MFNKVEY3M3MyMkJIRm1fS0tpOFFOT2ZDaHoxeXB6X296UmJ3NlVTMXdrZEdwWmpGLWtYWkYxLUsxN3V1Z1lDLUpuVVVtbHJtSl9hQmxLNkxxY19KVjRLc01TUFk4dHFRZUJobkNxV25Rdw?oc=5",
+      "source_name": "웹이코노미",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T23:05:01Z"
+    },
+    {
+      "id": "external-2eb6a69fd76025aa948e",
+      "title": "소방서장급 지휘관 교육, 4주에서 6개월로 대폭 확대",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONnY1T1F3R2htZDFVeTVqZXlsN1Z1Z1c2bzJ6ZFI1blVDMVE0Xy1qdjY4T3pUT2Q3RW1Ed2ZMcl9lS2xld1BnQ3pOLThRaFJ2TWE2ZXFnMVBKUk9sSVFfWV9GXzA0OUN5ZmZWdng2bk5rbWQxZzVVQjhwVGpEVk5hT3lCZzBPV0pIRTRsMEVnclA1QQ?oc=5",
+      "source_name": "대한민국 정책브리핑",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T22:00:00Z"
+    },
+    {
+      "id": "external-ebbb09162ce619d4c028",
+      "title": "[차정인 위원장에게 듣는다] 들리지 않는 교육정책, 합의는?",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xNUJ5MFc5SmY4RlhVMlFIMHNaWWFJZEZYamM3WkVpRnV4Z1ZQemJTUjd6eVlGT0ZVc3ZGaUdFalVUWHhuYWpkMHdnb2J6RVhTOG42Z19SQjNPLU1HRFM2aFNaTTF2anZMNTBEMTJ1VkNWa1pOcjg1RVpyWQ?oc=5",
+      "source_name": "EBS",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T20:26:15Z"
+    },
+    {
+      "id": "external-6bfc3689757d24aaffbd",
+      "title": "경기도교육청 “학생이 시작한 폰프리, 올해 도내 48.7% 참여”",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jM3lEbU9uRkN0ZnZRMWZ1VGRpRnJSRGJlUElHLVVieEJMVzJmQU1RZ25GQTZ2dDIza0l5UkVmYTJUYkhDMThMMGE5OWVOcDJUNzhOZGRzdVpwdlFKdGNBY043emc?oc=5",
+      "source_name": "매일일보",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T16:54:50Z"
+    },
+    {
+      "id": "external-005b592b0fb12adc93c4",
+      "title": "인천 청소년들, G20 정상회의 유치 ‘글로벌 홍보대사’로 나선다",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oU0VsMXlYWG1rR1RzQzl2Um1XdVFwMk9zdlZnb1JZMWZlZl9XenJuTnowcDlxNVJxMW9GSTlqZXFLaVVudkhiRzlxNHpCX3hmYzc1TVp3M2RjUFVyZ0F5U0JKc3hwclB3WUxtVXpJekZ3Zw?oc=5",
+      "source_name": "인더스트리뉴스",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T14:07:50Z"
+    },
+    {
+      "id": "external-b9822f6dce1ccd3a6062",
+      "title": "인천광역시교육청서구도서관, 생성형 인공지능 활용해 이용자 편의와 업무 효율 높여",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91TWVfbHZZVXNuSWttd0dRWTMwcVVzMjhTWWRKRDdMQjg5S21HTk8zUl9FblpjMVJQcmt3U1dNVDdXamRjWTFJcFhmWHh2cmVRcnJLeWlMVE5ad3ZIRTZGa2ZMMVlnNTdSdEVILWtESmRWQQ?oc=5",
+      "source_name": "웹이코노미",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T07:09:53Z"
+    },
+    {
+      "id": "external-f3a0335cc962acee1c24",
+      "title": "[초점] 기후부, 전력·태양광·순환경제 조직 확대…산업 지원과 환경관리 함께 시험대",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mbmhnT2lmVGtvd21LNUZTaENpR3dGU2pVek5jN3VRdTZIUk1QY2VSUjdvUFZkSlhpeHJzTUh0NXhXb3VlbnZBZzhnUDhlcWt3STBvSHNpMHhOUmtTbmFEY3dNU1d2THIwU1lDTWdiWXAzZw?oc=5",
+      "source_name": "에너지데일리",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-29T06:21:58Z"
+    },
+    {
+      "id": "external-f6495df7b9f4448a51c9",
+      "title": "“태양광 늘리고 반도체 전기 댄다”…기후에너지부 전담 조직 신설",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44MzNXMzljZmxFb0RxTEJNSGlCcWdwMVRPYUs3ZXBFSVA1V1hLN25nbGY1MjRMSWFXRTU1bDRpME92ZjhtTlh2RE5FUmRwZjFlTXVXcVg0cTExX0lidFo2Y0gwVGlPQdIBakFVX3lxTE5pS2t1R1NVYTJMelNiLVhmeHNkdmpwQ01NUXFHY0JvcWNLdEdFWEYwZXg3bXpzVWM1X3BZajdGMkI1Z1ZUNll4eXlqQmw0QmJhSXEwUmRYYU5kNUFfMEk4UE1jMVo3VW5tdmc?oc=5",
+      "source_name": "파인드비",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-29T06:09:17Z"
+    },
+    {
+      "id": "external-65e023e78b2e0ccc1572",
+      "title": "교육부 조직개편…교권 보호·청년 지원·AI 인재양성에 힘 싣는다",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5EYWtkMFpjWHpjY0ZOZUdYZVd2LXQ5UEsyZ1hYeHFnYm5Sc3BmQjRsdjE5aXFUQy03STFxY2xYTU9iZk9LbW9xSU1oV05SQQ?oc=5",
+      "source_name": "전자신문",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T05:16:12Z"
+    },
+    {
+      "id": "external-d6b9bd20165497fd0262",
+      "title": "기후부, ‘태양광 보급’ 조직 확대…순환경제정책실·국립기후과학원 신설",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84cFE4OTM3TnMyZlN6eVdwLXplQXNmQlRUamlRV2s3amZEeU80OUlGWWp0SUpOZ1VuMk1IZzZoMDh4bFpyWHN1TVI0TTRqWUExZThINWNHd1JqMVFlT0hlR2E2cWZJd05HOXpGeg?oc=5",
+      "source_name": "한겨레",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-29T05:13:00Z"
+    },
+    {
+      "id": "external-7e639750c8edc16d2782",
+      "title": "[2027 기후·멸종숙제] ② 1.5도 결국 넘는데, 탈탄소와 화석연료에 양다리 걸친 한국",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MdDZvTWNselFaN1FTR19JLTVfTVNiaHB4VDUxcFNTUjNLVDFtaDUxQ05vUTZ0VFl0eEJldUd5VUxUNmdyc2tMSENURVhTWUVPZDBReFhLZmNoOFNNRjRfR2M1V0c4TnE2ZFZSa0R30gFyQVVfeXFMTmR6VVl4ZEVJdUpEY2ZweUZuRDFYNFh2dkpuYjkxUmZ6Z2NoR3lRbTM3SHdXMTJjc2Y1UU5WTmJ0X04zYVdRdXR5bkZuVVdqUzZ5SDdXZHBvU1BZbUpHa0NVQTFUeG8zUENydVJ4Y1NUbWVn?oc=5",
+      "source_name": "뉴스펭귄",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-29T04:51:27Z"
+    },
+    {
+      "id": "external-e32f670893ca8a9a4b31",
+      "title": "일상으로 스며든 인공지능 교육 '2026년 인공지능 디지털 배움터 성과 공유회' 개최",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnd1NoX0M4N0JseU5VWlhUNm5oTGhURkxvS2tDbnNQemdyc016Y090bTV2YTVxV0ltNHJoaW5TT1ZYRkFLYmFvWUlfcHRxVGh0YkpNMkpoSW5tbWQxeGotNkZXRlFDdzE4dkp5NlVsSHYwVFN6?oc=5",
+      "source_name": "대한민국 정책브리핑",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T04:30:00Z"
+    },
+    {
+      "id": "external-7e155d129ce1dcc34613",
+      "title": "학교 AI 활용 어디까지? 교육부, 학생·교사별 가이드라인 제시",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vY2JXcUc2UGYzdjY1SkE2MW5rT2E0Z3pUOUxVSlBhdzNVUkpheVptd09UcVRfSHF4XzMtSmFDWHN2LTdpYVdVMnowU3R0MThkOVBrQUZrQXNUOERIZE9ocDlMMzlyQnp5RWpPQlZ30gFyQVVfeXFMTXFIVXVHOFRtMFF1Q2I4WHZuaXRYb1BWRlZLWTlTUzRUc08zdkdUdzVsaWxMZDN1R0lKeXM4V19weWFaemhSZllpeEZaRllheHozenRnZDU5ZEJTLUNPOV9OWDkzN0N3Y1VxZjIxb1ROSG13?oc=5",
+      "source_name": "에듀플러스",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T04:00:00Z"
+    },
     {
       "id": "external-99b15e37b734c76731ff",
       "title": "[차정인 위원장에게 듣는다] 국가교육발전계획 시안 발표",

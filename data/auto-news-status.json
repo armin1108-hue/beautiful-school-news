@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-30T17:10:39.710118Z",
+  "checked_at": "2026-12-30T23:49:02.421849Z",
   "interval_hours": 3,
   "accepted_total": 2616,
   "sources_ok": 33,
   "sources_total": 33,
   "approved_official_candidates": 1,
-  "headline_links": 56,
+  "headline_links": 70,
   "headline_new": 14,
-  "press_links": 73,
+  "press_links": 74,
   "press_groups": 14,
-  "press_new": 0,
+  "press_new": 1,
   "sources": [
     {
       "key": "1edtech",
@@ -21,13 +21,13 @@
       "key": "beautiful_award",
       "name": "아름다운학교대상",
       "ok": true,
-      "accepted": 57
+      "accepted": 55
     },
     {
       "key": "beautiful_school",
       "name": "아름다운학교운동본부",
       "ok": true,
-      "accepted": 90
+      "accepted": 91
     },
     {
       "key": "cne_edu",
@@ -39,7 +39,7 @@
       "key": "esg_award",
       "name": "대한민국 ESG경영대상",
       "ok": true,
-      "accepted": 83
+      "accepted": 84
     },
     {
       "key": "forest",
@@ -81,7 +81,7 @@
       "key": "jje_edu",
       "name": "제주특별자치도교육청",
       "ok": true,
-      "accepted": 78
+      "accepted": 76
     },
     {
       "key": "kedi",
@@ -105,7 +105,7 @@
       "key": "kma",
       "name": "기상청",
       "ok": true,
-      "accepted": 22
+      "accepted": 20
     },
     {
       "key": "knps",
@@ -117,7 +117,7 @@
       "key": "korea_policy",
       "name": "대한민국 정책브리핑",
       "ok": true,
-      "accepted": 64
+      "accepted": 66
     },
     {
       "key": "mcee",
@@ -135,7 +135,7 @@
       "key": "msit",
       "name": "과학기술정보통신부",
       "ok": true,
-      "accepted": 36
+      "accepted": 37
     },
     {
       "key": "necd",
@@ -153,13 +153,13 @@
       "key": "oecd_edu",
       "name": "OECD Education",
       "ok": true,
-      "accepted": 29
+      "accepted": 30
     },
     {
       "key": "pen_edu",
       "name": "부산광역시교육청",
       "ok": true,
-      "accepted": 27
+      "accepted": 26
     },
     {
       "key": "sedunet",
@@ -189,13 +189,13 @@
       "key": "unep",
       "name": "UNEP 유엔환경계획",
       "ok": true,
-      "accepted": 7
+      "accepted": 8
     },
     {
       "key": "unesco",
       "name": "UNESCO 유네스코",
       "ok": true,
-      "accepted": 16
+      "accepted": 17
     },
     {
       "key": "unesco_kr",
@@ -207,7 +207,7 @@
       "key": "unicef",
       "name": "UNICEF 유니세프",
       "ok": true,
-      "accepted": 7
+      "accepted": 5
     }
   ],
   "daily_limit": 20,
@@ -215,6 +215,6 @@
   "admitted_today": 0,
   "transition_hold": false,
   "new_items": 0,
-  "skipped_no_verified_photo": 912,
-  "skipped_duplicate": 526
+  "skipped_no_verified_photo": 914,
+  "skipped_duplicate": 523
 }
