@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T06:53:48.228841Z",
+  "updated_at": "2026-12-30T17:10:39.710118Z",
   "items": [
     {
       "id": "external-392d82fbc98bef280961",
@@ -99631,6 +99631,19 @@
       "press_day": "2026-12-22"
     },
     {
+      "id": "external-d60db836e0da4900c17e",
+      "title": "고려대, ‘대한민국ESG경영대상’서 기후에너지환경부 장관상 수상",
+      "published_at": "2026-12-22T08:00:00Z",
+      "section": "ESG·지속가능",
+      "source_key": "esg_award",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMndKcGlXUVlPWlJxZC1VMGVFVTNlblphX1I5MUl4OEx1NHB1OHAzcGJ0ZzQ0SGI5c0VVS2phRnpPSWxncFVOVE5Sd1VFQ3JicnNaM25hRjdJZDRoM2VvZnVWeUt0ZDV0dUVONjYzemRvZzdqd29PQWV2ZEpYM2lXeA?oc=5",
+      "source_name": "edaily.co.kr",
+      "press_event": "esg:2026:고려대",
+      "press_kind": "esg",
+      "press_art": 4,
+      "press_day": "2026-12-22"
+    },
+    {
       "id": "external-4887c54204c6b184fd08",
       "title": "고려대, 제5회 대한민국ESG경영대상에서 기후에너지환경부장관상 수상",
       "published_at": "2026-12-22T07:55:14Z",
@@ -99664,19 +99677,6 @@
       "source_key": "mcee",
       "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IOERzaEV6RktYNE5jZGpfY0ZtTUhPMFFPbVE4UWE2anBONlpxakViYUltYkZQSHAxTGtYTnp0R29iLWZmalBXVTNscGNQQWNjcWo1WmRmelgtU0V4WGc2QmVaclZsR2JOdDQ2WXZHOHnSAXRBVV95cUxNVnR3UjdMU1g0UlpvcWs4NWNEZ0dyZzU3Q2lIVVZBbkhtWnppWHhINkZtRDhLaWFBcDJocWV6YVpQc2Y5d05vZ2NsZmdLbFd4cHplUjZMckRMeExCYUZpaHp1T2VFa0JFQktsNXB6SVN1S29GSg?oc=5",
       "source_name": "포인트데일리",
-      "press_event": "esg:2026:고려대",
-      "press_kind": "esg",
-      "press_art": 4,
-      "press_day": "2026-12-22"
-    },
-    {
-      "id": "external-d60db836e0da4900c17e",
-      "title": "고려대, ‘대한민국ESG경영대상’서 기후에너지환경부 장관상 수상",
-      "published_at": "2026-12-22T05:23:16Z",
-      "section": "ESG·지속가능",
-      "source_key": "esg_award",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMndKcGlXUVlPWlJxZC1VMGVFVTNlblphX1I5MUl4OEx1NHB1OHAzcGJ0ZzQ0SGI5c0VVS2phRnpPSWxncFVOVE5Sd1VFQ3JicnNaM25hRjdJZDRoM2VvZnVWeUt0ZDV0dUVONjYzemRvZzdqd29PQWV2ZEpYM2lXeA?oc=5",
-      "source_name": "이데일리",
       "press_event": "esg:2026:고려대",
       "press_kind": "esg",
       "press_art": 4,
@@ -100373,6 +100373,118 @@
     }
   ],
   "headlines": [
+    {
+      "id": "external-99b15e37b734c76731ff",
+      "title": "[차정인 위원장에게 듣는다] 국가교육발전계획 시안 발표",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbFl1T0YzN0s1OHd5QzRLaVQyLVBtNWcyMVFFZ2ducWFYQWxrc1ZSVEJvNGdrQTRzNm1pS0FWMTZlZTJISnNjR2EzMHNORk80a3JOWEZ6NXNEMHA5bjVFMTRRbzdiUlNDc3NLZmNwZWVneTVrQ3p0WXRwcXllWkZGM3NzUjRrWDNtbEpRODZSamhpQmI5Q3pOSUhaSQ?oc=5",
+      "source_name": "EBS",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T15:26:04Z"
+    },
+    {
+      "id": "external-6f43d473ba048d032d08",
+      "title": "영동중학교, 이스포츠 결승 피파 1학년 4반·롤 3학년 2반 1등",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mWUZXYVBZdzA2dTB3Y1FZRnlZbFdoS2k4eHRTWHNXSWFVc0pEZTd3by1PZk1heHZyS2J4WkJMR2VqS0FWc1NEUV85T3RrMmtS?oc=5",
+      "source_name": "뉴스미터",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T14:23:20Z"
+    },
+    {
+      "id": "external-1796c5be832d44d4ff16",
+      "title": "경기도교육청, 2027년 생활임금 1만2천990원 확정…최저임금 대비 121%",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNXzhRWnVMR1dMTkt6b2E1NWFaZTJ1R0xyWVpPeWJlTjl5aXdwMkVGdmxtbXJvZDFha0ZEcXdJclZVRnR0SklzTEF5Wk9EQUdUWURackJhY1dFV2NLd3NaaGlDMDZqam5kdGVvM3RMRQ?oc=5",
+      "source_name": "기호일보",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T14:22:49Z"
+    },
+    {
+      "id": "external-4844bf16396fa54f651c",
+      "title": "하이퐁시는 유네스코의 글로벌 학습 도시 네트워크에 가입하기 위한 로드맵을 적극적으로 준비하고 있습니다.",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNGVlSG8zaElmOWdKMndBMVBtdEpSM0FhZHc4TW1WMXhsUk9ldzB4M0NQNDVoa1FzYmZEV2tnYm9ITXlIS0JVQWFMY2FHWE1pMmR5SWFSRXlQWFN0NUlfbmlnY0xLanJ3d2F1eC1iZ3ZmQlpFTW1hN0lzNGdyQUFfNTd1SzZ2d2RNRjhRUDNKS3JmZzltRzBJM0NJTDAydXJoMEVYLTBCOFZMc2pxY1hJSGNsZVk4VHBTRk5n?oc=5",
+      "source_name": "Vietnam.vn",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T13:26:43Z"
+    },
+    {
+      "id": "external-eeaefddaf2030dc342d2",
+      "title": "하이퐁시는 글로벌 학습 도시 네트워크에 가입하기 위해 적극적으로 준비하고 있습니다.",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdFY5RWtwRjJXRkwzcXpGNHNwMUZsNE9xYlk3c1lkSHdSbVQ2aUQ0aEw0dXFNVS1UVmFMeHZzbHRtSHU3Z1lkekJPall2eWUyQTdGWVZDSW11LVRTQVBuTXo2dmJzYVl1RmpvcERaT3RLZmVZd245dktCQW9jZlVHSlBEU0h1aC1WOFpoWF9qYVFkWGFYUXF6R1Vma2lwT3Vq?oc=5",
+      "source_name": "Vietnam.vn",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T13:14:36Z"
+    },
+    {
+      "id": "external-7d352dcfc76be6594c62",
+      "title": "전북교육청, 지평선중·부안초, 전북 14·15호 IB 월드스쿨 인증",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KQXRFblpGd2dHWVVZaDJWZHA4Y0FvYTk1RXFPQmpiZmFzQXZlZ0gxcTQwVkRyME9oWTM1cTBnYWRlV3poUXpETVhaRTJhQmktOEFVTzlwZXdiWDJEV3Rpckx2eUpnVDRSN2xNUWdyNTlYa0xW?oc=5",
+      "source_name": "글로벌뉴스통신GNA",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T12:40:00Z"
+    },
+    {
+      "id": "external-615750f6db9a971b0c17",
+      "title": "강원 기후변화 영동·영서 ‘극과 극’…영서 강수량 늘고 영동 줄어",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ENjBtUThEVENDOE1kWjdGUEM2V0x4MDgxNFdEdjh3elNXQWNfdlhZaTV2WDlxMVBWamNtZnhkcGFCb2JFWTFBakJlamd6SEpscHdBZ0k5T1hTRFBqU2Jkc2Z5OTByRmo2?oc=5",
+      "source_name": "강원도민일보",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-30T08:34:24Z"
+    },
+    {
+      "id": "external-8938b683b8f7e560161c",
+      "title": "기상청, 최근 5년 기후변화 심화 분석한 종합 보고서 발간",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GcG51SE15bk1mSC1IQUMzSU83ZVgzUEdSeE9jUTJabS1JQkE2R2tMbUdpTGxpVFcybzlhdHJIalNSWUg5UnZveGdHQ01tSUVnN010WjQzck1CZw?oc=5",
+      "source_name": "서남투데이",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-30T07:36:44Z"
+    },
+    {
+      "id": "external-5054bbc568b67ad3adf4",
+      "title": "영산강유역환경청, 지역 상생형 재생에너지 확대 협력 강화",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lY0JuQUctazFrZDN0RlpjbWh5cDRCNC1XZFA3cmQ0NHB5d0I5VGVfWF9tSWJmaFA3QUdDbFJTXzllU05MbW5lS21iVTZVS3FXSGxONTJEY21IT2pZYUF6d1YzTGI?oc=5",
+      "source_name": "매일일보",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-30T07:13:58Z"
+    },
+    {
+      "id": "external-229be49d931c631ca5c5",
+      "title": "탄소중립으로 가는 길에…석탄발전 노동자 밀착 지원",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PQjJ5WEtOMHJOMzBMQ0ZlTzRJV3pjR0NxWjNSMW1GNDFaZ1BoOTVkUElzM1ZDZGpqSTNzNFFYUU9WbzNSVDR6dXMzWTEzVVJ6U2xKeQ?oc=5",
+      "source_name": "노컷뉴스",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-30T05:45:00Z"
+    },
+    {
+      "id": "external-c2b958efa82cafba4680",
+      "title": "경북교육청, AI 악용 사이버 공격 차단…교육정보 보안 강화 나선다",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfYUFmTXlZSUhMa053SGxQdW9SSURkSHgyUVZIQXVVdkdseU9yTHhMSEp5cGt0UEEtNXJPd0swY2ZrR0RjTnBxeV9RcU1BNkxIOFFNb3VWNnRiWW0wUmRKWnN4Z3lZNDg?oc=5",
+      "source_name": "이로운넷",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-30T03:23:50Z"
+    },
+    {
+      "id": "external-d9a56e3eb42aed058fb9",
+      "title": "초등학생부터 교사까지…정부, 학교용 '생성형 AI 활용 안내서' 3종 발표",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tTXhTY1FISk93b3BhZ1RNY3N3TXFhSTdMZ0c5TDNsQjJNZEtITWo2OHZEUWpBcDRxbFNiNGlGa0xSN2pUcmI1b0lOa0ZfaGlmMHB1N1pLWkRLaEVXNDBRUUd0Q2k2QmUwNDMyRQ?oc=5",
+      "source_name": "베이비뉴스",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T13:24:52Z"
+    },
+    {
+      "id": "external-b5980482081aed9f3d43",
+      "title": "경기도교육청, AI 와이즈 스쿨 추진…초등생 AI 전면 금지",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNOGlZODRXYUVMamdibFQ5MFpnM1hNeVZhLXppREhlYk1sN1ZKY2FGQzd2WTVqYUlYVVVUZmtzdXNiby1QNTJIcmhDZzRldzhqdGF3WThieElVd3lBVEtXWGlkUlNwUDZUall5c1B3?oc=5",
+      "source_name": "OBS경인TV",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T10:54:47Z"
+    },
+    {
+      "id": "external-2f44b279f871a9d0eed3",
+      "title": "교육부, '생성형 인공지능(AI) 활용 안내서' 배포",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tSHpxZVp3UTJOZGNlZWF5X1o2RWRKMEFybnpYV0FHZGlWSTg3Ymg0NVhGQTNsOS1FMHk2UDlRaTl2WGcwbVBSSDc2eUhRYnNMaENud0JkeENiUU5VXzZZZE5lTU9SWDREWjRidtIBcEFVX3lxTE1LR0FTOVBTaGx5WTF6U2k4M0pjTWNCNENkcHhRNE1ianFpVzhCYzlwRjhPa0JIZnItdHRCbVViX1FtQUN3RG5tTzdWN0hvRnFmVHZMR1FXOUNIZTFMSWhwdlQ2bkdOby1RT19TSzI5aXc?oc=5",
+      "source_name": "교육언론[창]",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T07:19:12Z"
+    },
     {
       "id": "external-4c8837fa6c984336db02",
       "title": "경기도교육청, 단기·초단시간 근로자 생활임금 인상… 내년 최저임금 대비 121.4% 수준",
