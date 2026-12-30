@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T02:37:33.760679Z",
+  "updated_at": "2026-12-30T02:41:58.557606Z",
   "items": [
     {
       "id": "external-392d82fbc98bef280961",
@@ -99752,7 +99752,7 @@
       "title": "학생 공약으로 점심시간 105분…경주 선덕여중, 아름다운학교대상 대표상",
       "published_at": "2026-12-21T07:07:24Z",
       "section": "아름다운학교대상",
-      "source_key": "beautiful_award",
+      "source_key": "beautiful_school",
       "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81dGNMVlN2MDFxQTBmMWJMTkZmUTB5a3hkajNOZjhVaVJYZHZVSklaU1V2ZW5OUV9tdGhwcFA4cGZTU2lYN3lzcW10OHNscTEyeXhMU3Rlc1pycFU0d19CT3lBYVlKak9BVlhOWDc5QQ?oc=5",
       "source_name": "경북일보",
       "press_event": "school:2026:선덕여중",
@@ -100373,6 +100373,118 @@
     }
   ],
   "headlines": [
+    {
+      "id": "external-512d00baaff7edd0d7a0",
+      "title": "경기도교육청, 2027년 생활임금 1만2990원 결정",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CQjhJbXhJZ2xKc1Fnb0tuOVJZZnpmWTl3RVMxcDRTbnlTNjZGX3c3YzBnWm11WE90NHdlc01CdnZVX29TUlJWS2lUUzMyVDAyNTNuZ1hsVlc0Si10NUFoNnVFV0tmS2J1?oc=5",
+      "source_name": "수도권지역뉴스",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T02:39:44Z"
+    },
+    {
+      "id": "external-3736d59860288f0c0c08",
+      "title": "인천광역시교육청, 평화·공존의 국제화 교육 교원 역량 강화 연수 실시",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qLUszeWZwWkFvVC1qaGNXclp4WTVzVHRWVmt3ck9JMlJTZnhaRzkyNFBYQ2JpcmE3TjBvQlpNbDlYWE1PdkZobU9sMkJ3WDRWcjlYSUFBVk54VHFTOFNYdGd4MTN1Q2d6cXphbWZR?oc=5",
+      "source_name": "세정포커스",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T02:35:50Z"
+    },
+    {
+      "id": "external-78bbf0d781212450d4ac",
+      "title": "인천광역시교육청, ‘인천교육종단연구’ 2차 연도 조사 완료…학생 성장 분석 본격화",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kYmlnQ3l2U21xa3lZZmVuNmdrU2pHTldTamJoODhBeTl5Wm9fOXRJUFY3TWo1LWlJN2ZZdWhSdGhLSzFfR21PcjVpRG5lM0oyWkJULTVKaVQwSGdnOG5JQ01veDFIVlY2eWhrTzdR?oc=5",
+      "source_name": "세정포커스",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T02:34:50Z"
+    },
+    {
+      "id": "external-8d5fa958d572c1d37aa8",
+      "title": "인천광역시교육청, 2026년 인천 도제도약지구 성과보고회 개최",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jZFE3ZGNpSGFwdWlnbnRWcEtLSTZKY2lZZ2I4X1U3eHFNNHo3dkVYWUdfZGsyVGxWaEhrMWNRYTZBOHQyQkJLYnlxbXZ6SkRkTVlIQlc2S1hSb25HcGpkR2hpS1A5dmdtRElYWDdB?oc=5",
+      "source_name": "세정포커스",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T02:33:43Z"
+    },
+    {
+      "id": "external-5c5594a5bd35bebf7eec",
+      "title": "경기도교육청, G마크 우수축산물 학교급식 ‘종이 없는 검수’ 전면 시행",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DRjVyUmpqVlB6czhlTnZPVlFqeFc0X2NBS1ZuX0Y1RVhVMXdCeTM4WnhpV2Ywbm9vdFQzbVRxbVYxVGx0dmd0OUFlejJvQ01mTVJsd1dpV09RWWhsM0NwM3V0Z1RXbTkzMncyT1NB?oc=5",
+      "source_name": "서프라이즈뉴스",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T02:32:26Z"
+    },
+    {
+      "id": "external-a036faa37cb4487173d0",
+      "title": "경기도교육청, 사립교원 권익 보호 해법 찾기...현장 실태부터 법령까지 종합 분석",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCNG9zd1JJQUM0dFc5UldHWXowZ1pEVHBCM3JlcnJ6eXhOMEZjZURPTmJCamFUOFliV2JwS2JzZ1NBc0dJbE1fN0ZIMUU2RVQ5b3Ffb0dGek12VUhXdVd0WG1pQWNrUW9NZjlSUzVR?oc=5",
+      "source_name": "서프라이즈뉴스",
+      "section": "정책·교육청",
+      "published_at": "2026-12-30T02:32:18Z"
+    },
+    {
+      "id": "external-e9fb511a1698fb4b17d0",
+      "title": "교육부·과기정통부, 생성형 AI 안내서 3종 배포",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SeHZZY3IyeFRPMVBiX0VfenljY0ptY3BVQWlKWVVLcnAzTm9kUFgwR2VGRlZhYnZuVlJjVTBtc2ZxMmxPQTFPOVg1d1haQQ?oc=5",
+      "source_name": "디지털포용뉴스",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T21:46:08Z"
+    },
+    {
+      "id": "external-c69550c7e5208515ef7e",
+      "title": "“기후위기를 넘어, 녹색미래로”",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xQmlfclB2YXdhZ01NT0xFNGh4NXQ2VDFzN2JKakhPWlVaaG44Z1hFX2EyT3FMZVRvVVdJd3R2Z0ZNLUpWbGNjUGFiT2Q5N3pUNlp4Wnd4ZEFYYmVqYUFpTi1Idm9wbmRTZHfSAW5BVV95cUxPYzVZcWcxcUx6MUZ5Q2p1Vm1UcTBuVUZsT0luOXlPWkViWldVdmtPT0R3RGlpalNKYnVPb3dkb2F6Q0hlVlh3dTNZdUVadHJmdjE1NXRKVU5hVzlYV3NObVhNM3hCb1NqVnh6STRSdw?oc=5",
+      "source_name": "넷제로뉴스",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-29T11:55:02Z"
+    },
+    {
+      "id": "external-7b0e8c77c809b1958edd",
+      "title": "기후부, 재생e 보급목표 달성 위해 태양광보급추진단 신설",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41dXFiQ1NBNXQwUHoxSS1ySFhUbkl3OUtDS3JPNjdWdkxwXzVlMEl1TnYwSi0zS1RZLWVqTkhpRW0yRkVndHBGa0RlYVBZaUxnNVVYMGszLWZvY1FXTnJZNnJxNjZqVk3SAWtBVV95cUxPdmtza2hsNmp6bGpGWWMyN2ZfLXc4YS0wdTBhN2x4dHVIS3AtX1k1bkEwNWd2VDlJOTBuYnNTMnhOTGc4OWh6dHY1V2p5dExiV3lFNDEyN1hxei1KODJVM1hvSERtNndwc01TNA?oc=5",
+      "source_name": "이투뉴스",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-29T11:54:56Z"
+    },
+    {
+      "id": "external-04ccfd53986044511adf",
+      "title": "기상청 기후변화 상황지도 확대…유역별 극한강수·온난화 수준별 전망 제공",
+      "source_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE0xVVRFWXJiVVBtb2ZGSzVCUVExekFROWgzSXdTNGZlemdnZGhQTkY2S1hGVi15c3NkOEx0QmdhaXlic1k?oc=5",
+      "source_name": "한국공공정책신문",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-29T10:28:17Z"
+    },
+    {
+      "id": "external-25f0483c56a946e04eb7",
+      "title": "교육부, 초‧중‧고등학교의 안전한 생성형 인공지능 활용을 위한 안내서(가이드) 발표",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PX3o2VGNWRlNIZzY5QnoyT3lJc1l6UGxvcnZmMzRkRmpXSVJwUTlLaUhWVlo3MGU5YzJVY1ZDYm53RDNmT19WUk5RcUVuSFNJQ19ralJhZnlPcUppbmlN?oc=5",
+      "source_name": "누리일보",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T08:50:41Z"
+    },
+    {
+      "id": "external-d53afee1bdc03a0efd46",
+      "title": "[신년사2027] 김석준 부산교육감 “AI 시대 인간중심 미래교육…학생 성장 지원할 것”",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrTHBSMWM4aG9nbVltVkE5c21nWVZ5d3dUb21iLTM5TUs5MlZIcHk4S3JLcVJBQnlSN3hjTlF0NE5lbjNmeHYxbXdBOEZrbjlpS3BTQlJsd0hoTXVQMEcwV0VnMUJnUlFFS0hzLS02dUTSAXRBVV95cUxPQ0xsYkhQZDNpQVFZSlBIRXZqSUN1SzdrMVVZVXViVWk5dXRRc001UzllSUpuSEZ5NXVGTDVudGRseEhlQ1lER2Z0UWJvdVJ3NzVmTFRjWW1tM09iVXN0OHRnQmU0RnB4N0hVazRReXN4WF95eg?oc=5",
+      "source_name": "주간한국",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T08:49:33Z"
+    },
+    {
+      "id": "external-e55933121b47ddf6c2eb",
+      "title": "기후부, 전력·태양광·순환경제 전담조직 신설…56명 증원",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4TkxJOC1EWmx0cE5nNDNyNGluQ3dvZlZkcU1WWEs5d2pKZ294YmRHZVRFZjRUam9NMF9KSG94REI3S3BHby02RVZIRjRMMjBSeXJHVWhnREFrbGswelVKbTdnU1o?oc=5",
+      "source_name": "디지털데일리",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-29T08:41:23Z"
+    },
+    {
+      "id": "external-3f93950454c7c4901cca",
+      "title": "전북교육청, 교사 임용시험 ‘AI 부정행위’ 원천 차단",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCVDRUQWcxc3Npd252dmc2YVFydDZ3SVRiRUpCN2ZKTVB1VGRKWEJiZnZiUFpmbzlybVhKQWtzMDREU2dnT24td2tQUGpkS1laZnB4UFNOdExpSWVSN2Qxek9zdk9KSVVHTlpYbGFCSHXSAXBBVV95cUxQQlQ0VEFnMXNzaXdudnZnNmFRcnQ2d0lUYkVKQjdmSk1QdVRkSlhCYmZ2YlBaZm85cm1YSkFrczA0RFNnZ09uLXdrUFBqZEtZWmZweFBTTnRMaUllUjdkMXpPc3ZPSklVR05aWGxhQkh1?oc=5",
+      "source_name": "전라일보",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T08:34:21Z"
+    },
     {
       "id": "external-2a723141fc3849d42f55",
       "title": "경기도교육청, 2027년 생활임금 12,990원 확정…전년 대비 130원 인상·최저임금의 121.4% 수준",
