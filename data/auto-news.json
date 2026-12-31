@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T06:55:47.438697Z",
+  "updated_at": "2026-12-31T17:23:17.982258Z",
   "items": [
     {
       "id": "external-392d82fbc98bef280961",
@@ -99475,6 +99475,19 @@
       "press_day": "2026-12-29"
     },
     {
+      "id": "external-26a62c4009cf795dfa53",
+      "title": "감성초, 아름다운학교대상 세종시교육감상 수상",
+      "published_at": "2026-12-29T04:15:33Z",
+      "section": "아름다운학교대상",
+      "source_key": "beautiful_school",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YUWFqVV9Oa1dxbUtFSENmTHllUUpoc2h3QTJDMWx5OU5pTHdyNWdsYVJTSWp3MmM5dEFwR3JieE95RDkyWFFSZTU2VkxvUF9MX3dLV3I5QWtEZFBQMjZDNE9QY1JWWkU?oc=5",
+      "source_name": "세종의소리",
+      "press_event": "school:2026:감성초",
+      "press_kind": "school",
+      "press_art": 0,
+      "press_day": "2026-12-29"
+    },
+    {
       "id": "external-873d04dbfaf16fccb168",
       "title": "감성초, 아름다운학교대상 세종시교육감상 수상",
       "published_at": "2026-12-29T04:08:43Z",
@@ -100386,6 +100399,118 @@
     }
   ],
   "headlines": [
+    {
+      "id": "external-fb9978f3411b35144108",
+      "title": "[2027 신년사] 고영선 한국교육개발원 원장 “정책연구·평가 역량으로 교육개혁과 제도 개선에 최선을 다할 것”",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45cW9YbTZyS0dsWFNib01SVkJaeThsX2htTE9TVnpkcXc0THd0OUNOa3lLS2swN2h5NFU0OFZWMS1jOG9kamd6R1ZhLUVXcVl1U0pTLWw4eDJvNWFObDRET3VMTkFDUQ?oc=5",
+      "source_name": "한국대학신문",
+      "section": "정책·교육청",
+      "published_at": "2026-12-31T15:05:00Z"
+    },
+    {
+      "id": "external-605847d61c732278123a",
+      "title": "[2027 신년사] 정제영 한국교육학술정보원장 “AI 시대, 대학교육을 새롭게 설계하자”",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tTHdqRk1YVGQzd0QzdzEzRmlYTmFvWTAtWGgtT0J6YndvemhmZm5kRkFQcFEzbDJlbjlaNXBmdThpbFdhVHlGZm5MWVR4NmNyTnYxUFUxbFVhRXlCenp1aGdxOVhSZw?oc=5",
+      "source_name": "한국대학신문",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-31T15:05:00Z"
+    },
+    {
+      "id": "external-32217d9d861b4dac664e",
+      "title": "[2027 신년사] 차정인 국가교육위원회 위원장 “아이들의 성장 돕는 수업·평가가 핵심… 국민들과 답 찾겠다”",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00ZExvVndvWmZBZDBYTUloeU5fZW5YWHowOXlBU19maHEtOHhrTXQwOHFsTlJXbXdDaTVlU2hXUDFHSllseDJSV2FoQ25vZkFjdzZ0Sm9YbWhyOTFhRnZuRkJlWXhlQQ?oc=5",
+      "source_name": "한국대학신문",
+      "section": "정책·교육청",
+      "published_at": "2026-12-31T15:05:00Z"
+    },
+    {
+      "id": "external-1c38c5505eeaba5cab70",
+      "title": "인천시교육청, 교육공무직원 보호 및 지원 조례 제정 추진",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Yb3BRMlpLY2dTQ20zMjdQN2thdWRvUGRPcWxORVJLVGM3bXZaNW1SdEo4bmVmQVNWNHFGNWQzVi0xVWFkb1VxMTdDdHhXZzhsRlNGdlJjbnFCN2VBS0NETFpqTXVOa1R6RGc?oc=5",
+      "source_name": "경기도민일보 미디어",
+      "section": "정책·교육청",
+      "published_at": "2026-12-31T14:58:59Z"
+    },
+    {
+      "id": "external-310a0327da83793eca63",
+      "title": "경기도교육청, ‘BTL학교 관리전환 행정업무 매뉴얼’ 제작·배포",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQWmpuSnFKQzRjX1M4cThCQno1dzJoUUd1V3FmR01CTjUtQ3FhdHVKdGM4UkRnY1U4T2hPZnlBU3hTR1d0OVloRFdKWXc1M3E4OGhsTlNXcEpOV2w5ZXQwZ2pBc1ZxR2lp?oc=5",
+      "source_name": "광교신문",
+      "section": "정책·교육청",
+      "published_at": "2026-12-31T13:50:30Z"
+    },
+    {
+      "id": "external-da1c372653db125fbb0e",
+      "title": "경기도교육청성남도서관, 책으로 만나는 경기교육 ‘벽깨기’",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94UHB1WDVQdm5XM0NjQ2ZDV2Z5a3hjV3dvY2tWY0hEaFNaOXZYaklpbVVRcVpRTHB5Q3dCWnByZkYwS2xGbHJVZTFwSVBQWFNJNTcyRTk2U1h6LUxyYy1tNlJ5QzNSZ2ZD?oc=5",
+      "source_name": "광교신문",
+      "section": "정책·교육청",
+      "published_at": "2026-12-31T13:47:03Z"
+    },
+    {
+      "id": "external-476d8bacc0ae4eca0ab8",
+      "title": "경기도교육청 소속 교육전문가, 학교와 유럽현장에서 찾은 교육해법 도서출간",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXZFRvSU1iVEdneW5DRUx4Mm9MejdBcmw2eUJ1MXlwcE9UTkk0ZmFBRkFQbnBlR3hsd0FYMThMdDEyVVJZZTU5SGNoeHE1UldFOG5iQWlwVTlPdUl0TW5WUDYxbTNwNGVBblFj0gFvQVVfeXFMUDY2RWc3MWFVMF9fNndPNkg1TDUyRGdPQWtLWHp2dGFTODdUUEdhdFk3Ump6SWQ1R2JNRUhYN0NZZVRhZzVKVmxFSUdWOWF3Y3kxYW5BMHAtODhuWGUwVkdzam5zUnZPaWpZdncyNnkw?oc=5",
+      "source_name": "한스경제",
+      "section": "정책·교육청",
+      "published_at": "2026-12-31T12:49:56Z"
+    },
+    {
+      "id": "external-aec6c8d527868076899d",
+      "title": "AI 비서가 건 민원 전화 어떻게?... 제주교육청 대응 기준 정립",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CbWt3R2pNV1dQMFZxYkVxaDdJVDlNeWx3WjRaYXdKWmxvZ04zc1RNT2M2UlZIMjFHZFFQNmw3TjFFR1YzVzkxc1hCVXdyRVJyRW5yNUVxc0pyM2NlLWVWZlI2Tk53MDEzTks4?oc=5",
+      "source_name": "제주의소리",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-31T07:32:34Z"
+    },
+    {
+      "id": "external-115fd16b2dbe63ebbd29",
+      "title": "교육부·문체부, 2027~2031년 인문학 진흥계획 발표…AI 시대 인문교육·독서교육 강화",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOT0MxWU5fSFlQdkplMkY3eHRWMXpIN2FNR3J0bFVuYnVjX0sxQ1FQOGRDWnZ3RDM5NVU3aXJhSTIyWG5keXVVTFlQZG1QMDVya0IxZzlxOWdCQmplMlcwUElOMUJkcGdxLUFJdEloUXk?oc=5",
+      "source_name": "한국강사신문",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-31T05:01:00Z"
+    },
+    {
+      "id": "external-59a0a709ef3831b7fd2d",
+      "title": "제주교육청, ‘AI 비서 전화 끊을 권리’ 선제적 행사…학생 개인정보 보호 강화",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rM3VhXzJ1NEtkVjlBY1RTQ2RLeERXZ3lpZmF5c3gyMExtaG5WX3hUMFUzUjRtel9PdE1QSVpJTXlxaTFfWUlqeGpoN2hVaFdwd1hsRkplOWsyNlFzRHhJR1hRUGVtSERuT3hJ0gFvQVVfeXFMT2RibS1tSTZyWEFvRERBUmZNLXFTRXdIcnE2X0FJUlktTVUxM3d1dW9EWF9ia3dLMXZjSlRlcGdBaHhMZmZOWS1SRHRIdjQtX0lyazhkM2pUb1dLSHpJeGFYT2h6Ml9pTHZHZUw5Q2F3?oc=5",
+      "source_name": "제주뉴스",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-31T03:16:19Z"
+    },
+    {
+      "id": "external-a32129e329ed162c0ee0",
+      "title": "기상청, '기후변화감시 종합분석 보고서 2021-2025' 발간",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00ekRHa2VHaHY3Xzk5LWlSWWUzbHBSdnpEVl9IZjRJM2xNeFBUOEhwVm1TTEc3S2w2MHkxeEI2MTl2aEh6cktfLWc2dEVCMlpkb3lUcDg4ZVhSQnBP?oc=5",
+      "source_name": "피디언뉴스",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-30T07:11:44Z"
+    },
+    {
+      "id": "external-2e59e0a622190c374994",
+      "title": "2026년 극한기상 24건 중 19건에서 기후변화 영향 확인",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BVXFxTjVsSkhVQ0ppRE5RUU5tTEdvbVU5b1JOZ3NKQWdhUHFYRW1WQzlLbXVFYlpYT2V6UTFkS2hNdzNaVUtualBhMUJ2LVVWLU1IY1RZOFdKdk5GQTMzbmxIaGNsRi1jUnVUaFR4TTNGVW8?oc=5",
+      "source_name": "ESG비즈니스리뷰",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-29T15:25:45Z"
+    },
+    {
+      "id": "external-650d28573f9beb54190f",
+      "title": "기후부, 태양광 전담과 1→4개로 확대…첨단산업전력공급과도 신설",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HMmJrVXBGanZBTE9tMXFYQ1BEdlNHb3ZuazRha09seE1LSkJhVjhCbU93dkgtSG5laTlJSV9sMi1OWXJ5YUFHZ2g1Z0E0aGE1ZXfSAVNBVV95cUxNQ2l2TWVMQUxxRl9LdEM5Z0U0dHl0eXB4dGIwY2ZUUUVNSk5TYkxpNE1DOFZ0X3F5VFM1WEZSenNTTDRFWjZCVHRZUm1ydFdDWXY1VQ?oc=5",
+      "source_name": "서울경제",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-29T04:32:27Z"
+    },
+    {
+      "id": "external-feb4b1dcfc9437f694ad",
+      "title": "기후부 첨단산업 전력·태양광·순환경제 전담 조직 신설",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BeVpDMEVqLXpmUHlPcjFSTTA3Yjl2eUhvVGUzUjYzS3hLTzg0eG9SUUpYaXJzUWhIWlpSU2plaVVUcXJDTTd2OEdZVkRMY0FQSTNXY1I1ZWo1MEdMTjFQR0Y2T1VOM1VaSnV1WGJB?oc=5",
+      "source_name": "중소기업신문",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-29T04:19:54Z"
+    },
     {
       "id": "external-755bf77d05352691da4e",
       "title": "인천광역시교육청, 국제 바칼로레아(IB) 후보학교 4교 월드스쿨 인증 최종 단계 돌입",
