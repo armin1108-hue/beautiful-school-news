@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T17:23:17.982258Z",
+  "updated_at": "2026-12-31T23:45:52.868807Z",
   "items": [
     {
       "id": "external-392d82fbc98bef280961",
@@ -100099,6 +100099,19 @@
       "press_day": "2026-12-18"
     },
     {
+      "id": "external-e5ad4b286bd1005767d6",
+      "title": "호서대, 대한민국 ESG경영대상 조직위원장상 수상",
+      "published_at": "2026-12-18T00:55:16Z",
+      "section": "ESG·지속가능",
+      "source_key": "esg_award",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMMDRsZG96Z3ZXRFlMWmQ1TE9HTmtjMmx0VG9fT2FQa2dQVE5KUUg1LTcwWEd0OFhSVGhlajhyeVdrNlA3SFVZb1ptYkEyYVNpem1JQTNLZVBTV1hCeXpmVGZWZnF0ZDF1TUdBZEFxanBYMGhvbnNiVVJB0gF_QVVfeXFMUDl3M0tuS0ZXeTFWeVBjYzFuNm1QUjY0SFlxU2JFSno0eGl2QnRhMjR2OGttTVFKQVVpVWZ5TzVaVHIySDE1RHFfU2ZSM3oybThMUnVqLU5qXzhQeVJyeHE1cDVKQW42MHpwQjFad2w3SUhnd0w4REFVeGoxdmRrRQ?oc=5",
+      "source_name": "뉴데일리 충청세종",
+      "press_event": "esg:2026:호서대",
+      "press_kind": "esg",
+      "press_art": 7,
+      "press_day": "2026-12-18"
+    },
+    {
       "id": "external-286d4fcab6b64587e70e",
       "title": "호서대, 대한민국 ESG경영대상 수상…지속가능한 대학경영 성과",
       "published_at": "2026-12-18T00:51:24Z",
@@ -100399,6 +100412,118 @@
     }
   ],
   "headlines": [
+    {
+      "id": "external-7a0b7fd956b4827b2da2",
+      "title": "[2027 신년사] 기후부 장관 “기후위기 대응은 국가적 전환이자 도약의 기회”",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUnFLR1A4UmJScmZFZVVEUGQ3UnplVmlFa1g2d2lIRUp3MlpSMVp0amF4ZldDQ2JUOGJVR3dlTW9MTlpnR2I3MDZ6TmFkTVU1YTBXZmI4Q2RmXzg3b0xvbGNidm9xVGRXLXNLMGtwNDRyQW41WHYtcENyV3dfQlRvUDR6MEs2Z9IBmgFBVV95cUxPZHY1SEpFejZfNWtZSzhuTWVfQ2VTblhKU2xKTTV2d2xQandYM2E4UTFfQnZ1cnYtMm42WTNFeVlOekpOQWxvOU9IX0NQaXU4S2tMTVQ4SEEzanFfa3Zpa1g4dzctemRfWllzSVRDX1pfWUJkTVY4aTFBSG90Y3ozOXdsWU9DX29xTzBoWGM0WHJwWGJfUkZ5OTBR?oc=5",
+      "source_name": "Chosunbiz",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-31T21:03:18Z"
+    },
+    {
+      "id": "external-5ac566f12e5fe5b03686",
+      "title": "[신년사] 김성환 기후부 장관 “재생에너지 대보급으로 에너지 대전환 가속화”",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13bTlsenJXYzBIYk1NVS1ncExpTk1ubGV6ZGtWR3VZR2ZsM242LVhDZUl1LVBiVHl4NGpNUTR6RVR2WjF6TXJaZVVKSlZyaWNGN2VYSTZCck1XSnd4TE44SzBaWk54QWxGNlVodGdR?oc=5",
+      "source_name": "아시아투데이",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-31T21:00:30Z"
+    },
+    {
+      "id": "external-a4f85bd92ae09c14f22f",
+      "title": "[2027 신년사] 김성환 기후장관 \"12차 전기본, 재생에너지·원전 조화\"",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42UDIxV0hkLUxOZU5PbDJkZ2tIcHhkcUNFTzFfd3FXUE5iUmtseWV3VFc5WURpVHVkQTdva09yWmk3R1BpQy1Iakd4RVVQU3ZfV2dfT203OWVoSWxBMk9zQ0dYaFRUZ05rV0ZwbXdpb3MzUQ?oc=5",
+      "source_name": "KB Think",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-31T21:00:02Z"
+    },
+    {
+      "id": "external-9db72f57be6dacb0e4e1",
+      "title": "김성환 기후장관 “재생E 대보급·K-GX 통한 사회 전반 탈탄소 전환 속도”",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OUUlQencySFNQR3RGM3lzcHNta2hudi1SMnpxNnplbHhtRjZLUFRYdWNWbE9qcDF0YUFOMkJwY21JdkVTZW9pb1V2eGEyOUN4b2ZqaXZPVUhtUnozejY3QUcwZzQ5T0tuYjNHadIBcEFVX3lxTE1QYzRGSVlMME1MRVR3QmxDZ1I4VHV6UWZLZTE2OXNQeHZqeHRVN3hPMjAyNmxINUU4SW9zR2xFVHpJR3RZVlFSTnhZcnpZM3ZIbjVyNFYtRk1TU2pBaWlkekxrVmFvMlQ2c011LThGRGk?oc=5",
+      "source_name": "전기신문",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-31T21:00:00Z"
+    },
+    {
+      "id": "external-871e79c500eb24f558f2",
+      "title": "[한국경제, NEXT 20] 대학 교육이 평생 갈 수 없는 시대…인재 육성의 대전환 이뤄내야",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BUTEwcDVmb05RRkNERlNubVdBbDM0ZGhBZGdSS2FjTmZqeW81SmRrR0lnZ0F3UXAzM0F1eHk4SFVvcW9DRDhEZ3BZQjlSZlZsbzM1QU93Znhmdw?oc=5",
+      "source_name": "아주경제",
+      "section": "정책·교육청",
+      "published_at": "2026-12-31T20:00:00Z"
+    },
+    {
+      "id": "external-bfefe8e8d42a40177fe6",
+      "title": "“AI가 걸어온 민원 전화, 끊어도 된다”…제주교육청, 선제적 대응 나섰다“AI가 걸어온 민원 전화, 끊어도 된다”…제주교육청, 선제적 대응 나섰다",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlV3Fhbk41REJYcWNZWWJLSHdNQTlZckpocHQ1R1NSOVpYeVNaYTZ2TGR6V0w0MTVDNGFWWlNPZkdOT1h4YzNKbjlCVndsY1dPZEhZaDZfLW1GakI2RDRwYkpGWE05UkU3ZzZTNg?oc=5",
+      "source_name": "뉴스N제주",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-31T19:31:42Z"
+    },
+    {
+      "id": "external-8be294468147e6f372be",
+      "title": "제주에서 아프리카까지, 최정숙의 교육 정신을 잇다",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMTU5CRmxMVk9MUG1rZjAyS1ZaMVNIbE02eGNsY280TFJqVmRXV0h1WjVlMXZDSnVmd2EwUUF1aU0taTZlVkNQS1BjWTZLUUJNOThfLWZZTWRPVXNvNHpWT2ZfdnJremM?oc=5",
+      "source_name": "뉴스N제주",
+      "section": "정책·교육청",
+      "published_at": "2026-12-31T19:16:59Z"
+    },
+    {
+      "id": "external-af5f0008252146a8426a",
+      "title": "경기도교육청, 학교경영·유럽 교육 사례 담은 도서 2종 출간",
+      "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0xTFBRemFwS0dxZ1hfVEppWHFYenhvOG45YXFfWW81OGpsZDhkaDZZZW1idXppSEdlSUJpeGZwUmdPZEtj?oc=5",
+      "source_name": "오늘뉴스",
+      "section": "정책·교육청",
+      "published_at": "2026-12-31T14:15:05Z"
+    },
+    {
+      "id": "external-c7c9da7bf8b7faf730ea",
+      "title": "경기도교육청, ‘폰프리 스쿨 성과평가회’ 개최",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDd3psVVN6cHNMejd6WHlMXzJxYUNzcVIyNmRKeUk5elROMTBOUWpFNnpqaTllU1RvazZLZ2R6TmhWTVQ0YUwzdHloekFPbVl5MFZoYnNZLV9JTUd4eHBjb1M1UE8?oc=5",
+      "source_name": "경기인저널",
+      "section": "정책·교육청",
+      "published_at": "2026-12-31T12:20:52Z"
+    },
+    {
+      "id": "external-febb15c038023259fc4c",
+      "title": "유네스코한국위, 9개국 초청 '교육개발협력' 브릿지 워크숍",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1NTJEWmJuY2Z6Yl9fanlUUmFsRnBwTk1wN3F0dGMxQ1BLZU1aTW55ZktiVnUxSVVmUTZQMW5YT2ZqUFFGdzZOaHEydFJvRFNZSEE?oc=5",
+      "source_name": "매일경제 마켓",
+      "section": "정책·교육청",
+      "published_at": "2026-12-31T11:43:44Z"
+    },
+    {
+      "id": "external-846d85d0fbc7d89b055a",
+      "title": "경기도교육청, 학교장 실천 사례 25편·유럽 3개국 교육 탐방 기록 책으로… 교육 현장 개선 방안 제시",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QQ1VSekVtZkZaZjZfUnV0SHBQZGR0VTZ0Uk42T01TQXZvZDJBanJibTdUc2xONlU4aV9fS1lodG5IVUdBeVQ1aVZuNjFXNkdqUVRNNFN1cS0zWTBLZGpKYmE2cWZxOFdmVXBqM2xsWEtKN0RvXzZB?oc=5",
+      "source_name": "로이슈",
+      "section": "정책·교육청",
+      "published_at": "2026-12-31T11:28:10Z"
+    },
+    {
+      "id": "external-52cd0df135398439ae68",
+      "title": "초·중·고등학교를 위한 생성형 AI 안전하고 올바르게 활용해요! - 전체 | 카드/한컷 | 멀티미디어",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcGZtRHJwSU1RaEFHLXc3MVg1Q2RJRFJLRm1ia0dGMW40dVR5UE5FSWtRWklIbnFMeUVFSlBmeVUtaDZHc09idGIwV1Nid1hpdWwwNldMM1Jacl9NZ1JSOGtkb2JhTU1KMmRvRkM0LWM1ZVhhcUNCMnJNWEg2eFdocXdfU1I1SGhTOEVr?oc=5",
+      "source_name": "대한민국 정책브리핑",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-31T02:42:36Z"
+    },
+    {
+      "id": "external-86da9b5376dc96fb1f29",
+      "title": "제주교육청, 'AI 비서 전화 끊을 권리' 선제적 행사한다",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKTTlMNE9kUW1Ja0Nzd19ob3l6dkdzZU1HdnBKNEVhRjR1VlZrdE9GVklNc3N4NVBwSndOOGVjZ3VYbVdiUDFBUmR0VGdsYzRwbHZOTUlhR0MzeTRHNnI3RXduRFFLdkVXNGU1b2pGTTNBZw?oc=5",
+      "source_name": "헤드라인제주",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-31T01:56:28Z"
+    },
+    {
+      "id": "external-95267db5c957bccce2c1",
+      "title": "전남정보문화산업진흥원, 창의융합교육원 AI·디지털 교실 교육 성료…초·중생 576명 참여",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6Z2t4eEV6MEY0bnpEMG9VSl9MMFlUTmNGeUFLblN4UFJfQWVsaklQU0VkRElzZVNHUEJYOWNWM21TcFpEd3E3RmpMQXJWQQ?oc=5",
+      "source_name": "전자신문",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-31T00:44:56Z"
+    },
     {
       "id": "external-fb9978f3411b35144108",
       "title": "[2027 신년사] 고영선 한국교육개발원 원장 “정책연구·평가 역량으로 교육개혁과 제도 개선에 최선을 다할 것”",
