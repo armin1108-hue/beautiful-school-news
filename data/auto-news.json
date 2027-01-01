@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T07:19:07.589101Z",
+  "updated_at": "2027-01-01T17:37:12.402957Z",
   "items": [
     {
       "id": "external-392d82fbc98bef280961",
@@ -99826,6 +99826,19 @@
       "press_day": "2026-12-20"
     },
     {
+      "id": "external-66413b63e07d1ee3e173",
+      "title": "증평 도안초 아름다운학교 교육부장관상 수상",
+      "published_at": "2026-12-20T08:00:00Z",
+      "section": "아름다운학교대상",
+      "source_key": "beautiful_school",
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NY3dTQUZycnEzQnJQS01pY3AzRXlUWHBfVmtQczhUektvT2dIZ21paWs1TnREYmM3cUFEc3R5SF81QkY5bGliektmWEpUbUtXQTJRM3VUSkFReUplOUV3MUxR?oc=5",
+      "source_name": "충북일보",
+      "press_event": "school:2026:도안초",
+      "press_kind": "school",
+      "press_art": 5,
+      "press_day": "2026-12-20"
+    },
+    {
       "id": "external-16f0f2f354c289e6d420",
       "title": "증평 도안초, 제27회 아름다운 학교대상 교육부장관상 수상",
       "published_at": "2026-12-20T05:15:09Z",
@@ -99833,19 +99846,6 @@
       "source_key": "keri",
       "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XSno5S1NTNHpxc2tCbm9EZkcxY1RzTUZKaGQzMWVjOEo0VGlDcnpKXzZldloyWGJnRnlPVzlTa0NCU0dDMHhQRDJhaGJtQjNEU3A1b1lBV3BPWE5yV215aEQwQ2VfSnQtbnc?oc=5",
       "source_name": "충청매일",
-      "press_event": "school:2026:도안초",
-      "press_kind": "school",
-      "press_art": 5,
-      "press_day": "2026-12-20"
-    },
-    {
-      "id": "external-66413b63e07d1ee3e173",
-      "title": "증평 도안초 아름다운학교 교육부장관상 수상",
-      "published_at": "2026-12-20T05:10:46Z",
-      "section": "아름다운학교대상",
-      "source_key": "beautiful_school",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NY3dTQUZycnEzQnJQS01pY3AzRXlUWHBfVmtQczhUektvT2dIZ21paWs1TnREYmM3cUFEc3R5SF81QkY5bGliektmWEpUbUtXQTJRM3VUSkFReUplOUV3MUxR?oc=5",
-      "source_name": "충북일보",
       "press_event": "school:2026:도안초",
       "press_kind": "school",
       "press_art": 5,
@@ -99943,6 +99943,19 @@
       "press_day": "2026-12-18"
     },
     {
+      "id": "external-c14def42670541bf8404",
+      "title": "호서대, 제5회 대한민국 ESG경영대상 조직위원장상 수상",
+      "published_at": "2026-12-18T08:00:00Z",
+      "section": "ESG·지속가능",
+      "source_key": "esg_award",
+      "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5MV2J6TjZrQ1FsX1YzSDY4Y3luUHhxN1o2RVZMUUJsTjNTZktldEZ5SjVKMktLRm1CT3BaMUJvLUlzN1E0Rmc?oc=5",
+      "source_name": "뉴스파고",
+      "press_event": "esg:2026:호서대",
+      "press_kind": "esg",
+      "press_art": 7,
+      "press_day": "2026-12-18"
+    },
+    {
       "id": "external-bcae0c1f0137d20f44f4",
       "title": "호서대, 대한민국 ESG경영대상 수상",
       "published_at": "2026-12-18T07:29:03Z",
@@ -100028,19 +100041,6 @@
       "source_key": "esg_award",
       "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PZzlHMEtISXA5ZHFpLVZuX1FmZFpIeVItN3Q5WVpQYVhUN1o1SGNCNHg2Z0YtM3pSdC0tbW9tN0NzejBQVzlPZnJRSjZqemZFZU9TQnJXUG5KM3lXZVM0Rmg0a0dobHk4SDVrWnhB?oc=5",
       "source_name": "뉴스타운",
-      "press_event": "esg:2026:호서대",
-      "press_kind": "esg",
-      "press_art": 7,
-      "press_day": "2026-12-18"
-    },
-    {
-      "id": "external-2d2978ae8f22fada0ea7",
-      "title": "호서대, 제5회 대한민국 ESG경영대상 조직위원장상 수상",
-      "published_at": "2026-12-18T01:28:00Z",
-      "section": "ESG·지속가능",
-      "source_key": "esg_award",
-      "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBpNUJ6MUpPM0M4MXZpWFBiZksyU1o4R3RjcEdGanV4WlpxU0lGOEROcnZ5dFJQa1NKcGxqcFUwMFZfRjBX?oc=5",
-      "source_name": "뉴스파고",
       "press_event": "esg:2026:호서대",
       "press_kind": "esg",
       "press_art": 7,
@@ -100425,6 +100425,118 @@
     }
   ],
   "headlines": [
+    {
+      "id": "external-f751a39f05749b1f2f8c",
+      "title": "경남교육청, 2027학년도 학교회계 예산 편성 지침 안내",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ldWZYc1lKb3FNb1dXYW1sNk9iVHd4QmM3RVByWWFyMUFGVk4zd3lmV3JHZFdRT2VkVWh0OFktandrdEd6UXl1NXZ3SWcxb0lZMmxrQWhlVlJ6cXNwQmFhM19xYTVabzVrUGRhYWZKY196dw?oc=5",
+      "source_name": "웹이코노미",
+      "section": "정책·교육청",
+      "published_at": "2027-01-01T15:05:05Z"
+    },
+    {
+      "id": "external-5f061c9cf9737a62882e",
+      "title": "충남대·공주대 통합신청서 냈지만…교육부 “평의원회 가결 필요”",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RTTdMTU5kb2J0Slp0S1dnbldMZ3ROaGd2dnFKU25oSFlqSVdXSjF6Vl9ZOXM3MENEbS1KamZpMkJoMDJzSkZ3R2RnS2R4bkJ5SHRwelJXRFBDOHNOb2N6V19rRDNZQXVYYzVBag?oc=5",
+      "source_name": "충청뉴스",
+      "section": "정책·교육청",
+      "published_at": "2027-01-01T08:27:57Z"
+    },
+    {
+      "id": "external-eddf7480896487741caf",
+      "title": "\"역사를 기억하는 당당한 주체로\"… 세배 온 제주교육감에 건넨 독립운동가의 당부",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ORWhYbFBJVmNteFQ5NUF5R3l0d2x3NWFmNFZGNWxiQjlNNmdjWlhGaDg4RXFiXzhxMDN0UG05c082ZVRQTVNnZmxfb0hVRFhyR185dW1vNDY5dw?oc=5",
+      "source_name": "파이낸셜뉴스",
+      "section": "정책·교육청",
+      "published_at": "2027-01-01T08:00:17Z"
+    },
+    {
+      "id": "external-6a2d3c6965542d6acf3b",
+      "title": "경남교육청, 2027학년도 학교기본운영비 단가 5% 인상… 안정적인 학교생활 지원",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DeWVGc3lSTTM0SXgybGlMazgtMm1Qb0g4a01Zd2trQUNoRV80UDNVX0lPcVJBSTU3QkZLWTVRRExQemlvRXVXb2I3TnV4eDRyZUl0YWRBb0xHYkFpTFF4T29tOHVDOFlj?oc=5",
+      "source_name": "더쎈뉴스",
+      "section": "정책·교육청",
+      "published_at": "2027-01-01T07:39:59Z"
+    },
+    {
+      "id": "external-0130bb6a8f7b794d07a9",
+      "title": "경기도교육청 교육전문가 참여 교육서 2종 출간",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vQ1BNSDdJUG1yUmRPYi1XQVUwcHpVT3dXTjhFMWVCUXVWc09aUEx4cTFaMXB6d2Q3cW5fRmozcS1QUXRWYjM3T0MxRnp1REhqdWpnVTRjaU5CcmlDdm5NY1JjaHpzcXJ0bkx4ZtIBcEFVX3lxTE02Q2RmaEpiRUVaZ2VxX05lU0U4NUxjMmx1MVZnaXMwX094UGY1WHZfdlZUSlNLVU10cFA3elNoOHN2YXJjQ0VFOFZ4aXkzYVJ4TVAtT1ZNMUk2WDZwWmRzWGhZdFNyWHdUbWNQa0RUNFc?oc=5",
+      "source_name": "내외뉴스통신",
+      "section": "정책·교육청",
+      "published_at": "2027-01-01T07:26:46Z"
+    },
+    {
+      "id": "external-06c3ed7b4f108f639db1",
+      "title": "고의숙 교육감, 새해 첫 행보는 ‘역사’…“새로운 제주교육으로 빛나는 역사 잇겠다”",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50QUFLWS1IT2NxbzlUeXdfWnVDRkR4UHBMV3FkdGVlMk5ybGF3V29VMGtZS3A1aVNTQ3ViZ1hISmdGNmJaQ0hFRm1QbDJ3THZaYmdaRUx4UHZGc0RadkROY2dhemFaQUk?oc=5",
+      "source_name": "뉴스N제주",
+      "section": "정책·교육청",
+      "published_at": "2027-01-01T07:23:00Z"
+    },
+    {
+      "id": "external-e114fc4caa69fb5d2f89",
+      "title": "종이팩 회수·재활용 흐름도. 자료 출처 : 기후에너지환경부",
+      "source_url": "https://news.google.com/rss/articles/CBMisgZBVV95cUxQTWVWbDNwR3hUSy1GcGlmV0pjTWhLN0ljU0RnQVRGZ0RnYTZtV2s0SHk3OEhKdTJud01EblZzYkJVUFQ3Qjg0cmwtMk50aHBMN01hT0MtSVhCTmdPM1pkLTNkZVI0enFkNnF6NXBlR0lIZnA1b21zd3UwR0lqR1gyMXFVSHZsYjUxbnM4Y2NFT1hael84Z1JFal8yUVotNmFjbzVldDRPZXFxYzJ4Q3BVeU1KYlB4dVJlRGwxdUFiTUZGVTRTLTNBdV9qMGxMSmdmVXFIUmUtU05VN0lPdjg2Z2NlMnc0M0EwakNCbFVBQ1ROM3FCa1JKcDJNcDFrQlFIOVJkaGZKNGR4b1BqSXdodXd0NTlRWS1DRUJhQTEtRjVJR3NzODAxemZEZ24zc3dCalg1Zy15YjV2S0p5UjBZZWh0UW0wXzNYZkVYa1lrVzBiNml4ak1kVndPZnFTVlBBSlBJODVveVp6YUJmMy1KZHByYlpZN2t4SE1tRG5PanFvYzhvaUFobTNGUktxLVJlbFNkdGQwSGc1ZFBkb0F4NXBRQ1hUU3RKb3pwWGZfYk03RmYxZC1LZ19IdjNER3FtMTFQSWFDWEJvdWYyQXp6cjhsb2FrUF96ZGNWTWlHeHp0cXk2ZHJBeW9UM0xNOGhYQVRETE1oQzJjU3JabUVlYjl5alRPOEhyN0dwZG00aURERnc0dFppaGt2Vm93QzNKeW15NVp4ZTFJMGFfLU10OGtOaU5sZEF1OVJrdmpjVWZOXzVCQXJnQUo3YXFMQVhqci1WRkNncDVMaWdjS05HSTZWR0NidU1fd2lGbVJZMEZ5WWxvU1V4ZGpPVzdQVW1NV0dlcTRHSkF5UEV0VzI2WWNWVDdnWnFPLWx1U0xqMGNocENsaVoxdmZCeDNObEE5U282UnlVZ1hhVUcteFIwNXRNc1NPUG43d1Ztd1J4cmNERTlIVFdqX0N0cUlKbXZic25TUElvbC1kZmdTNTl2d09GRGs0d3FaSllPczhyVEZfTlo0WEpIWWxDNFB4UzQzeUI3ZW5mNTFDRlZUM2I4NEFVWWtzOG9raG1kMWZSRHBsUQ?oc=5",
+      "source_name": "전자신문",
+      "section": "ESG·지속가능",
+      "published_at": "2027-01-01T06:09:11Z"
+    },
+    {
+      "id": "external-53efe7c1c329fdffa7d9",
+      "title": "[신년사] 김성환 기후부 장관 “12차 전기본에 재생에너지·원전 조화…2040년 석탄발전 폐지”",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxZjFRR21yaFlnZjZpNFp5V0N4OF8zVTI0N0s5Z01ZaGlyUVVEN21pRnRWenIxaGt1MmNSaVZuYkhCOGVrMEYzYThRb1pHQQ?oc=5",
+      "source_name": "전자신문",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-31T21:00:00Z"
+    },
+    {
+      "id": "external-eed210bb84713408e0fc",
+      "title": "기상청, '기후변화감시 보고서 2021-2025' 발간…최근 5년 기온 0.1℃ 상승",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MVWhRd0xDWWlnbHFoandyZVI4T1BLR3ZuelFDU2JzNzRuMWEyNy1DdEl6c0VrdkIyZFR5QjVQaG9nOTMzU3UtRVN6dWY4dy1HOGVSTmMyX0Y3a0FPbWc?oc=5",
+      "source_name": "충청뉴스큐",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-30T07:11:43Z"
+    },
+    {
+      "id": "external-8c9023fd71cdf3bc7c63",
+      "title": "AI가 써준 숙제, 그대로 내도 될까?…교육부 가이드라인 마련",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wcEhPaGVjeWZsMVNWenZuRjNzazBYbGttZkcyVUdpUDNLWUxpVDV5aVB3akt2WFZFMVpLaEtWMWtMLUpqM1NMay1EZlFNcGRmMWQwd1M3djM4QjZrRTlv0gFfQVVfeXFMT3BwSE9oZWN5ZmwxU1Z6dm5GM3NrMFhsa21mRzJVR2lQM0tZTGlUNXlpUHdqS3ZYVkUxWktoS1Yxa0wtSmozU0xrLURmUU1wZGYxZDB3Uzd2MzhCNmtFOW8?oc=5",
+      "source_name": "경향신문",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T03:22:00Z"
+    },
+    {
+      "id": "external-63e8a504c5d423fb370f",
+      "title": "초.중.고등학교의 안전한 생성형 인공지능 활용을 위한 안내서(가이드) 발표",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTVtLUl1MU5wRnY0SWRmc21tWG5PUy1GQktEdXRCWGpNVmwwTm93VVJ5VHljYUVfTTV3NmZCVUFzU1lKM1ZOV21Ud1ZUei1VMXlqVU9FeDVDd3hFY3JDejVBWkN3RDF2MFJoUVJ0MnpmWnlBUmd0aWs2eWlYekM3LUNOOVJuUDlPNEw0?oc=5",
+      "source_name": "대한민국 정책브리핑",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T03:10:00Z"
+    },
+    {
+      "id": "external-beb03f46a48adbea7b3d",
+      "title": "교육부 조직개편 ‘청년지역인재지원관’ 신설… 인공지능인재기획관 ‘미래대응기금’ 총괄",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jTWVrNEtiSlVVSk1jeExKU1kxcWdfdlFMU1dOVGc2RmpIdDZaZ2g4aVp6akUxRzE2X0RJZ0xva19XU3ZsVTFYcFBEZlhIUkVRUzhQanRPZnkzOEd1ZVRfSGNOb25ZUQ?oc=5",
+      "source_name": "한국대학신문",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T03:08:04Z"
+    },
+    {
+      "id": "external-28a98e1dd806ef73cbbd",
+      "title": "\"AI 활용여부 솔직하게 밝혀야\"…학교 '안전한 AI' 안내서 배포",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMdkpfZ2VHZ1RiSHRhQk1qaEFkSE5XN0ZzOFpId2pKcnR1QTdfLXg2UmtFRnhfbHRfSXRFOFVhSVh4VHU5MkF2SlFqNHlXQUppcXVSUXJCZDlpNFXSAWBBVV95cUxQTFROZjRIRmJnWnlibnFuS1dib0l5WU1GNG5vMEZveF9LT2pMZHF4anBlRTlzZTFXUFdkNm15aTg5WXc5ZXFNelhUSW9ONWNnYXotRE8tNEluVEh1TjlhM0k?oc=5",
+      "source_name": "연합뉴스",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T03:00:22Z"
+    },
+    {
+      "id": "external-5076b3d8281c4969db6f",
+      "title": "기상청장, 기후장관에 내년 업무계획 보고…\"기후위기 대응 최선\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxZl9JRmtnbnM4M3YxbHkwMkNVMXdxeWlKWjhRd21lczEwZ2JOQ3FqelYxXzVOOUJvQnZXczQtek9GaG5YVlY3ekljblcwV3JxRWV5YTQwMGRuQktQMTJvU9IBeEFVX3lxTFBDUERPSzJJWTB4YmhnNzZBaWVfYUtSVTFka1dUVGp3RkFxSjBDUTB0ZW1jOVg1WEJhd1hHb0NzTUVIMElUaG9MM18zNEdyOTIyUU5CbGZUQV9RVUNBU014elZ1eHE4bE9LQlJvSDhsUDhDeFFHRGRsYg?oc=5",
+      "source_name": "뉴시스",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-28T03:43:28Z"
+    },
     {
       "id": "external-c307a8115371662f486f",
       "title": "부산교육청 교직원 연수 정보 한곳에서 확인",
