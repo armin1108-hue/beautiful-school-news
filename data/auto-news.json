@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T17:37:12.402957Z",
+  "updated_at": "2027-01-01T23:54:14.213031Z",
   "items": [
     {
       "id": "external-392d82fbc98bef280961",
@@ -99908,7 +99908,7 @@
       "title": "도안초, 제27회 아름다운학교대상 교육과정 부문 ‘교육부장관상’ 수상",
       "published_at": "2026-12-18T14:27:46Z",
       "section": "아름다운학교대상",
-      "source_key": "beautiful_award",
+      "source_key": "beautiful_school",
       "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50NFNZQ1ZoWm9LeGYzM1l5M0hxQjlBVXJJS3plb2t4TFdRelVTdnBDMnlJeHR3V08wMXl0ZFNFYThYX2F3RnJnaFBrdnBzZTh1elphUE54YnRmOXRTV2N1WU5TdWdmQ0pOY1ItZ1hR?oc=5",
       "source_name": "괴산타임즈",
       "press_event": "school:2026:도안초",
@@ -100425,6 +100425,102 @@
     }
   ],
   "headlines": [
+    {
+      "id": "external-8efd5ad0e51e3d615ab8",
+      "title": "국방부, '12·3 국민주권의 날' 앞두고 군 장성단 대상 민주주의와 헌법수호 교육 실시",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObXJXbWswVUhMZl9VYnVBWlZJUVRlMVkzd1FMOGhCcXVVdTM5cDlOdjBENW43SkFIX09zRkxPWTYzd0czc05xaE56R3haQXU0ZWFxb3gxU1VNR3I1VUYzcmljSGRIdnRobGtJSV9xNVV2b1Z4OWFMcVFKSVpuODl6V1RMbDNPaFZvYldYWmRMUGRQYXV3QVVWSmVEdVRndXNiQjVMTlNYeW91OVVtVHdxbEttUjZLd1N2X1hyM3UweTBabWVLVm1uaHJITFhoTFFSNldaM3dsVzY?oc=5",
+      "source_name": "대한민국 정책브리핑",
+      "section": "정책·교육청",
+      "published_at": "2027-01-01T12:40:16Z"
+    },
+    {
+      "id": "external-522344d631f79d6929ad",
+      "title": "천호성 전북특별자치도교육감 신년사",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NX0ZVYVp2TlZxOHdKV09Qc2RkOXpBN193Q1BoQklYNmIzRFl4VVVjR0RGVl93ZmQwVGF5eFVQVTE2RkVuUUp4azBVVjBFRnZ1RUEtcjJaUno?oc=5",
+      "source_name": "교육연합신문",
+      "section": "정책·교육청",
+      "published_at": "2027-01-01T06:31:00Z"
+    },
+    {
+      "id": "external-cb6a44857f76e8505b5f",
+      "title": "지역 국립대학(치과)병원 보건복지부 이관 완료 지역의료를 책임지는 국가 핵심병원으로 도약",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0JhQjBETnNBcHZJYnl1QlNEVldES0M3UWp6UDNFZFFnS2FUZC1zc3d5cEhKdkViUDl4WWpCN0VPMnAtaWthMVlDblhwUXlQSmI0a3dmNDFTYU93bVBKYzZ5UTlab1BTdHRPTkFyRFVmcVdDWUVQU1BYcktmM01oQnFkZ1lwWVRETW0zWHdzNA?oc=5",
+      "source_name": "대한민국 정책브리핑",
+      "section": "정책·교육청",
+      "published_at": "2027-01-01T06:18:58Z"
+    },
+    {
+      "id": "external-b18f8027498817ac0144",
+      "title": "전북교육청, 올해 학생예술동아리 438팀으로 35.5% 확대… 신규 위탁학교 운영",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwZmw3b29EYWtJQnQ2MVU1dGlaLUpMa0laU2lLM0NBTGJfOWx6TjgxbDZsRDhDYm1HdUt4U1FlSkxIZ1p1clRoMkZWQWRXbzB2U2tVRERGYjRCZUhiQkVMN3JQMndfNzBXSXo1OA?oc=5",
+      "source_name": "베이비뉴스",
+      "section": "정책·교육청",
+      "published_at": "2027-01-01T02:12:00Z"
+    },
+    {
+      "id": "external-683677f187aa32d316f2",
+      "title": "전북교육청 ‘함께하는 도전학교’ 378개교 신청… 도내 전체 학교의 51.2%",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHb1NqLVhOQ0NrR0RidllEXzRtNDNPb0otRXFJZTZZTFJvQVpDaU9HNWZSNXhLVjlYWjFMWEppcTdueGpxdUlQeENzcTdVQl9rQVhGQnRMU3JYYnl5MmlyY21ZUDNRYXh3TFcydg?oc=5",
+      "source_name": "베이비뉴스",
+      "section": "정책·교육청",
+      "published_at": "2027-01-01T02:07:00Z"
+    },
+    {
+      "id": "external-b116b1418de6d44f0627",
+      "title": "경북교육청, 유초등 교사 임용 2차 시험 스마트글래스 등 전자기기 부정행위 차단 강화",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OTk5qemlaWUpaS0E1czg1bnVuc2I0Tm9fWEE3ZE1iRUtoYnhIa2V1UG5kWHlNWkFObnRJNjdSYmFGS21DRHBSdzBrWmRiWEdSNHNyUWxjWDRlNmpsUnNybG5zU2lpODdKLW1qTw?oc=5",
+      "source_name": "베이비뉴스",
+      "section": "정책·교육청",
+      "published_at": "2027-01-01T01:58:00Z"
+    },
+    {
+      "id": "external-d289554771c40e15e41d",
+      "title": "교육부, 초중고 AI 활용 가이드 마련…최종 검증·판단은 사람이",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81eWdBb0Zad0F5eS1pdXNnRVFQNU9iWjZNbHRvNlZkbENVbTc3Mm92Ylh3Z2h5U3dtb1FWMzdXc3ZJNnNNUnJKX1BwZ0FmQQ?oc=5",
+      "source_name": "전자신문",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T03:00:00Z"
+    },
+    {
+      "id": "external-c55654b98c58f6053071",
+      "title": "교육부, 초중고 생성형 AI 활용 지침 마련…수행평가 핵심 과제는 학생 '스스로'",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nSkdEZWlhS0J4amxfNXItbVUwUVgzY2VQWG5fc2lFS05vSWFJYlB6ZjhJWUV4Z0V2LURPUVM3NFdZZlJHNU9aZXZoOTNMNGU5QTFucEFvSURVY0dF?oc=5",
+      "source_name": "뉴스핌",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T03:00:00Z"
+    },
+    {
+      "id": "external-7df2096bacb25822caa0",
+      "title": "디케이아이테크놀로지·부천시, AI·IoT 통합돌봄 실증사업 업무협약 체결",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxZ0FLeDhsVXhaYUxqMkk3Q1FGc0ZjWTcwTHludl80Ny1uMEp2WF9qd2VGRW83dUh2VHNKbFBBd2tLbEdUMTZjdzBxazl1VW9XV2NzbWpn?oc=5",
+      "source_name": "헤럴드경제",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T02:07:22Z"
+    },
+    {
+      "id": "external-d9c8ae545eecdb13c603",
+      "title": "교육과정 개발부터 전문강사 양성까지…전남정보문화산업진흥원, AI·SW 교육 기반 강화",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83NkpiOUVfdEhzMERvcUhYTjN0ZXBlam53b29IV2JINEIyVVJBRVZtUkR3aGw0VWFVMzI4X2czR29ORHk5Z1BJS2I4eURXUQ?oc=5",
+      "source_name": "전자신문",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-29T01:35:41Z"
+    },
+    {
+      "id": "external-bac101e95948273b11e0",
+      "title": "최악의 기후위기, COP31 합의 실패…지구온난화 골든타임 지나간다 · 향후 전망은?",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtYl9EbWpKemFETmQycXlEOEdYazdheTdILS11M0ExY2FCWTd4V2E1dkhaTTg5djlTUndtVVFPbVNSXzZ0c2tXMlZILTl0cERHY21XcENzZTVwSEd0?oc=5",
+      "source_name": "서플 뉴스",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-26T21:40:06Z"
+    },
+    {
+      "id": "external-3e805fa75a27c4e29240",
+      "title": "학교 10곳 중 9곳 환경교육 계획…전담교원은 19% 뿐",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ERWV1MHNTSnN3UmU5WVU5Z1RzeVJfeVEwVzZMZjFtTWszbTlMejBlWC1hV01VbUotU0VHc01jbFdXMWloaUFkQ1g0aExBNzZIb2pqbnVidExET3pCc1BrddIBeEFVX3lxTE9kWTRrV05GLThmeDZYYTJDVmVLQXA3RXBGRlJ3Y1EtYi1ERndjdFROR0JSY2ZmU2M0U29KZ2Z4ZGU0T2lPdjNQWWdrUE1WVU9XRTVIY21xSzd2Y2U5YWJKM1BicWFmQlAzOVVONzdZT19JZWFhd1IyLQ?oc=5",
+      "source_name": "뉴시스",
+      "section": "ESG·지속가능",
+      "published_at": "2026-12-26T21:05:00Z"
+    },
     {
       "id": "external-f751a39f05749b1f2f8c",
       "title": "경남교육청, 2027학년도 학교회계 예산 편성 지침 안내",
