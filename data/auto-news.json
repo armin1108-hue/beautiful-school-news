@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T23:54:14.213031Z",
+  "updated_at": "2027-01-02T06:49:59.781723Z",
   "items": [
     {
       "id": "external-392d82fbc98bef280961",
@@ -99774,6 +99774,19 @@
       "press_day": "2026-12-21"
     },
     {
+      "id": "external-df4c60eebcbdd3aeda12",
+      "title": "선덕여자중학교, 2026 `아름다운학교대상` 수상",
+      "published_at": "2026-12-21T08:00:00Z",
+      "section": "아름다운학교대상",
+      "source_key": "beautiful_school",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xQXRfZUxsdHAteVBScWRtbHgxT19ldjN4Zkxya2RSOWFVdFVWUnR1bVlJTURqa1JHUWhjUHJ3eUlKVXJ5VEFjS3lQREwtSmZ0TFo0eFBoTW5fTWd4N2V1VVUtRkM1NHhOMzl1a0daSVdST2M?oc=5",
+      "source_name": "CBN뉴스",
+      "press_event": "school:2026:선덕여중",
+      "press_kind": "school",
+      "press_art": 2,
+      "press_day": "2026-12-21"
+    },
+    {
       "id": "external-280e3a341029080b8606",
       "title": "선덕여중, ‘아름다운학교대상’ 대표상 수상",
       "published_at": "2026-12-21T07:15:55Z",
@@ -99781,19 +99794,6 @@
       "source_key": "beautiful_school",
       "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJYk9CME9VbU1jci1vX0RldnhJeDZ6blh5bWdzeER1cmhSYWF2UTI5ODNNaWNub3BRXzFDR0JmZERIQlAwcl9OSk5NYmNzOG9yOENmbU9ZVC1mUQ?oc=5",
       "source_name": "경주신문",
-      "press_event": "school:2026:선덕여중",
-      "press_kind": "school",
-      "press_art": 2,
-      "press_day": "2026-12-21"
-    },
-    {
-      "id": "external-b4a8138c0edb6338fa3f",
-      "title": "선덕여자중학교, 2026 `아름다운학교대상` 수상",
-      "published_at": "2026-12-21T05:38:04Z",
-      "section": "아름다운학교대상",
-      "source_key": "beautiful_award",
-      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2Ujh5OUk4S2xrODc3eEFrWXlfOS0wUkxTM2V3QjJ2YnlkRUFyOWc3czV6YkFIZUY2OEFjcFd3RFB6N0xkSzhzR0hhR1lwMHZjVzIw?oc=5",
-      "source_name": "CBN뉴스",
       "press_event": "school:2026:선덕여중",
       "press_kind": "school",
       "press_art": 2,
@@ -99841,7 +99841,7 @@
     {
       "id": "external-16f0f2f354c289e6d420",
       "title": "증평 도안초, 제27회 아름다운 학교대상 교육부장관상 수상",
-      "published_at": "2026-12-20T05:15:09Z",
+      "published_at": "2026-12-20T08:00:00Z",
       "section": "정책·교육청",
       "source_key": "keri",
       "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XSno5S1NTNHpxc2tCbm9EZkcxY1RzTUZKaGQzMWVjOEo0VGlDcnpKXzZldloyWGJnRnlPVzlTa0NCU0dDMHhQRDJhaGJtQjNEU3A1b1lBV3BPWE5yV215aEQwQ2VfSnQtbnc?oc=5",
@@ -100425,6 +100425,86 @@
     }
   ],
   "headlines": [
+    {
+      "id": "external-1b0660a32e2f43d6e9ce",
+      "title": "대학 4년 나왔는데 고졸보다 54만원 덜 번다?… ‘그냥 대졸’은 끝, 명문대만 남았다",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWc2NiVGs1eUhQenJwY0pieDdxalkzYTVjZ3JiWFRmUF96Z1h1SXhvY0s3UVk0Q0I1cFhMdU5EUDRtblI4MXcwRm5odS04RnROeDJPTHMyZGpfQVd5dDFiZm1lM2Jndw?oc=5",
+      "source_name": "교육을 비추다",
+      "section": "정책·교육청",
+      "published_at": "2027-01-02T06:00:00Z"
+    },
+    {
+      "id": "external-b37b52140b14165d7785",
+      "title": "경남교육청, 초·중·고 잇는 인공지능·디지털 리터러시 교육과정 및 교과서 개발",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05RVNvQklfaElYZ3I4WmpoVkpETUVUUFdSTEdCcDVHd1IyNVZtbDJlajk5bUE1U3NLWldwZzFRMDhmUnMySmliNGtzNA?oc=5",
+      "source_name": "더코리아",
+      "section": "AI·에듀테크",
+      "published_at": "2027-01-02T03:18:11Z"
+    },
+    {
+      "id": "external-204b808016947c9ccb89",
+      "title": "빠른 손보다 공평한 기회, 경남교육청 직원 연수 추첨제로",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DS2pDRHpzb084cHJlQVZwV0xhRDJ1NkpJTVRRMzVRUFZrLS1qLVRNOUJlZTI0enV0ZGVuYTZNZUVmUEFNV1JiMWhwMFpkUkFuV1JQTmphR3psOWRFaXVwUzN4ODJNZDVnNFhV0gFvQVVfeXFMTjlZMUZkOWl6N3lvS25kalRQZEcxYWpqMW5lVHgxSXcxanhhX2Mwd0w1NENfcDRISEt0aW5KUzBtcWx0bGpwTFBRMEpEYTRfMV9xVjdkV25lWXZqQjZWNHpDMGo1YnhZaHNoamNTcFc4?oc=5",
+      "source_name": "한스경제",
+      "section": "정책·교육청",
+      "published_at": "2027-01-02T03:06:50Z"
+    },
+    {
+      "id": "external-54ab0f0536c8d47dddd9",
+      "title": "경기도교육청, 교육전문가 참여 도서 2종 출간…학교 실천·유럽 교육 담아",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rQTRCcmJZSGVjbS0wS2psUWlxNW1VSDJIZFZTOGNRWUI5Q1BVaVVvN1pJZHdlUGVmY2cwWF9SZE9yU0hwWWVweDg4azI0VFZ5MWJkdFJFYlBwUmZoNlF6TTRETTh6bC11c1NV?oc=5",
+      "source_name": "팔당유역신문",
+      "section": "정책·교육청",
+      "published_at": "2027-01-02T02:45:29Z"
+    },
+    {
+      "id": "external-61ca66391c62e9026865",
+      "title": "전북교육청, 올해 '함께하는 도전학교' 본격 운영",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGbmt3YkZldlhkZ2JMakpwUFIwM3hSbWg1ZkY2a1BvQUVyRlJ6ME1LTEtybTk1REFUQU5CUzZBeDNqX1U4TTBxSEh1WXJnLUFwbmhXdW1nSGt0UQ?oc=5",
+      "source_name": "아주경제",
+      "section": "정책·교육청",
+      "published_at": "2027-01-02T02:21:43Z"
+    },
+    {
+      "id": "external-7753705cf583f8a3338d",
+      "title": "[1월 대형사업 평가동향] 5단계 스쿨넷 333억 최대, 교육학술정보원 대구센터 운영 281억 뒤이어",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rWWI4THN1Skk0cDVwcWhKSks3WHZzUmRocFY0clhoVlUzZ1ltX0JBalozeVhiOVZURTBwX1dNazh3eEJMUXRnam1oWGVYdVVVR2ZVNEluWXYyblIxQ1AyRFdUeDBxZHlNTHhCbXBB?oc=5",
+      "source_name": "조달경제신문",
+      "section": "정책·교육청",
+      "published_at": "2027-01-02T00:00:00Z"
+    },
+    {
+      "id": "external-58ff8f168863982e23ec",
+      "title": "전북교육청, 2027년 학교예술교육 지원 대폭 확대",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EWlhKeGxWdW9VVDZXdmhRbDdCbTNZTDVIakZvSTlib3Q4T0NiRnNQdWh2SmNzUU1hUTJ6VmM4SldLS3FSWVp3M1RORnppZzBHVVdXZTU5eE5TMlFUQk5VbzlRWXVUc0Fpck50ONIBcEFVX3lxTE9ES1dIS0dCNS1ObjdDRksweUdCbFRoT3dkRlZMRlVza3NhZ0xnTFNJd3VUTGdLRHh5WGhDLTlyaWpldDNJYXBpUzhUcGpSRF9JcF9SZzRKeEJBY25ZU3JFYjVfYUZyZkw5LVBjQjROMk0?oc=5",
+      "source_name": "교육언론[창]",
+      "section": "정책·교육청",
+      "published_at": "2027-01-01T22:28:48Z"
+    },
+    {
+      "id": "external-3ef7b8d095f593cf07c1",
+      "title": "제주교육청, ‘AI 비서 전화 끊을 권리 선제적 행사\"",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSRWhTUnNqclJNMEt0UmxkY0hJQXpmWXp6SUhUZW5tLXZtRldOeHJ4QVhHRVhISnBMelJHRlNFdEpjUXpIV0ZPRjU4REtZMGg5cjZlOXc1SUpGVTJROU1EMmotTUhOelViU3p3Rw?oc=5",
+      "source_name": "교육언론[창]",
+      "section": "AI·에듀테크",
+      "published_at": "2027-01-01T22:14:07Z"
+    },
+    {
+      "id": "external-58b0a14e582105b201b8",
+      "title": "경북교육청, 사람중심 AI 교육대전환 본격화…학교 현장 실천 방안 찾는다",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9waGtVa2lfMERLcjZWOW5YTVpJcXhNZjJac3A2ZXQzU2IyUV81N21YUTU2T0s5azk4ajVxQ3VfRUxLc1Z6bjl5M1FQRUE3SlhpSkZmNURSZG5neXlvVVFkc0tBZVByWm8?oc=5",
+      "source_name": "이로운넷",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-28T06:38:54Z"
+    },
+    {
+      "id": "external-348ab0c8b15ca9c49aa1",
+      "title": "국가교육위, AI교육·평가혁신·교원제도 담은 국가교육 10년 개편안 공개",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yWUsweTZ1bTN4T1FKSDhXcFluc1o5Ym9yM2JfZHdIeWM3RWp6X210ZUlzQkNWZm9hdHdrR2RUWDR0Q1FXMmhLYmlzaU9JM0ljZkozZ2FB?oc=5",
+      "source_name": "헤럴드경제",
+      "section": "AI·에듀테크",
+      "published_at": "2026-12-28T04:44:47Z"
+    },
     {
       "id": "external-8efd5ad0e51e3d615ab8",
       "title": "국방부, '12·3 국민주권의 날' 앞두고 군 장성단 대상 민주주의와 헌법수호 교육 실시",
